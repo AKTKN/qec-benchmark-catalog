@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+
+# Preserve pinned original bytes and their SHA256 digests on every platform.
+src/qec_benchmark_catalog/_vendor/** -text
+src/qec_benchmark_catalog/data/artifacts/** -text
+src/qec_benchmark_catalog/data/licenses/** -text

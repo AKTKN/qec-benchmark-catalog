@@ -1,0 +1,507 @@
+{
+  "method": "Stim canonical text equality with pristine upstream modules in isolated Python processes.",
+  "stim_version": "1.16.0",
+  "sources": {
+    "clorco": "c407dd3c8cbac1ace62dcf39d42b7df364461673",
+    "gong": "05d6b1f478f2b044effdc7477278647dfb99db07",
+    "nvidia": "8eaf5797cf578e770af631ca422f79dc2d71a6ca",
+    "color_code_stim": "0eb35935c1e5ff30ba3db9def30a9d35bca2f16d",
+    "blue": "c6c97a9e23918fe561c54e916ebadd396897c728"
+  },
+  "case_count": 29,
+  "cases": [
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "6835f0e72c29fb9223786c54a4790e4b4f8f3900fff3b0f71c35f5d2f9b69e75",
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "9e8d37dbc71b0d5afa436620982d2c2f8f784132cedf6f279b6b95e232673493",
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "b4285858e45ec8ef6766d868d741893d45e7ceef8aef45040fc4db1be8773a23",
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "aee3de1fbd9fb12f909c64dd547b8e1e0eba7a55773959b3618e16fbee893616",
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "e1262b0b7aba8d69ac7061317947edcd3c3fc4cd829ccb4f7dbf5775afb645be",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "c91e1ff75c78f47fcaf880d5d117a4b69e46736257390ea70fa88441ce52abd3",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "590ec0378fe6ac4fa385553bc43729ef723c64e2cf0105bbe7c3fa3bdaa23f38",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "be204cc526b52043003febf976d6f41cb80df3996835aeec621d12db4d2181c7",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "90f901c5e01f4c05fe6093231c32f685b902c40cf03cd5efb63b4ef5a0a98be8",
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "7409457a658bdd8b2c06095708d8729b59d306b408bcf9e94adcef26e5e56e32",
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "ed7807279501e03a98de5653ab734951374872e052979279c997fdbd402afa55",
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "clorco",
+      "sha256": "38cf73f2db9dcca1d8413f8bc408945f07a4a067887117512519a588571949fe",
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "n": 9,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "147c27bb784dccb69364249c3a3b70b0275dfe13213a9986ae6f3917bd1ec258",
+      "num_qubits": 144,
+      "num_detectors": 144,
+      "num_observables": 12,
+      "n": 72,
+      "k": 12,
+      "d": 6
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "854d7dd76fc9b21de497a0082b7a1868cc37d580620ff07dd2c2e56ad62060be",
+      "num_qubits": 144,
+      "num_detectors": 144,
+      "num_observables": 12,
+      "n": 72,
+      "k": 12,
+      "d": 6
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "0b6abc3b6cd446c6fa89d41e314b965a0bfa1bb7cf4bff28daff97db0bb175b1",
+      "num_qubits": 288,
+      "num_detectors": 288,
+      "num_observables": 12,
+      "n": 144,
+      "k": 12,
+      "d": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "8e709b1af7d60c64ace2406d611ad43de678f61e5fddb3ea581e3cac61288667",
+      "num_qubits": 288,
+      "num_detectors": 288,
+      "num_observables": 12,
+      "n": 144,
+      "k": 12,
+      "d": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "63969876c8affc728ceee685ce44f23828f62c52a9cf651cd222a1bd5758b599",
+      "num_qubits": 576,
+      "num_detectors": 576,
+      "num_observables": 12,
+      "n": 288,
+      "k": 12,
+      "d": 18
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "343a7e6f25e5e0e28499d1294ddf85a9d55992fccf8cf68709c99bc6988e6c53",
+      "num_qubits": 576,
+      "num_detectors": 576,
+      "num_observables": 12,
+      "n": 288,
+      "k": 12,
+      "d": 18
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "ac22456398dbecc9c224dad7e93c818a0999cb9acd0426f2dfba27c47e9fcf77",
+      "num_qubits": 144,
+      "num_detectors": 216,
+      "num_observables": 12,
+      "n": 72,
+      "k": 12,
+      "d": 6
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "51e5ee6666cccbd8a6c611cb963d970d70f668d31072e473ba56deace42e735f",
+      "num_qubits": 144,
+      "num_detectors": 216,
+      "num_observables": 12,
+      "n": 72,
+      "k": 12,
+      "d": 6
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "01ce058cbc371ca79c3ce6d2ff66c7768eae80718e065e65acea04a6dacfe00a",
+      "num_qubits": 288,
+      "num_detectors": 432,
+      "num_observables": 12,
+      "n": 144,
+      "k": 12,
+      "d": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "8fb4d3d6ed5003f94d849ecd3983576a46c841f94d5074dac7b9f3b6d22cc988",
+      "num_qubits": 288,
+      "num_detectors": 432,
+      "num_observables": 12,
+      "n": 144,
+      "k": 12,
+      "d": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "fc184277bb31136cba53ba44b2b9a5036a650a7dcac55351ee2f4438acc4e0fc",
+      "num_qubits": 576,
+      "num_detectors": 864,
+      "num_observables": 12,
+      "n": 288,
+      "k": 12,
+      "d": 18
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "gong",
+      "sha256": "71f82a14b2148f56d33d5000e593906f278c1893f7d536f3d194f8638c33a88d",
+      "num_qubits": 576,
+      "num_detectors": 864,
+      "num_observables": 12,
+      "n": 288,
+      "k": 12,
+      "d": 18
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "nvidia",
+      "sha256": "98d3028a0dafe966caacc5c615ff86605b6105017ed34fd860b8180c23abfe9a",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "nvidia",
+      "sha256": "264015f2630a28bd43f7ad1f74db33fddb533a896a32ff7c157f67b129d0eee2",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "nvidia",
+      "sha256": "8c3793ae147c3ff8976fe724b69d8c090ea3730291b98cf00dd284cd7247c0c0",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "color_code_stim",
+      "sha256": "c42fef1c8c26c8e63b63f85aa7ccf7ff7a75f4b8bb926d42d8251917427c029a",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "upstream_source_id": "color_code_stim",
+      "sha256": "0e1b341609e1b277411df49fddb0967300a1dbab8b8b5046faa868044e590e15",
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1,
+      "n": 7,
+      "k": 1,
+      "d": 3
+    }
+  ]
+}

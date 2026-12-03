@@ -1,0 +1,111 @@
+{
+  "package_version": "0.0.0",
+  "schema_version": "0.1.0",
+  "validation_date": "2026-12-03",
+  "python": "3.12.16",
+  "snapshot_id": "tier-s-0.0.0",
+  "snapshot_sha256": "2045d34feef4dbe1c66f3657c13cf76fb882c39cc58cb4e66b0a7dbe355a1400",
+  "inventory": {
+    "sources": 12,
+    "recipes": {
+      "artifact": 11,
+      "reference": 2,
+      "generator": 12
+    },
+    "indexed_fixed_artifacts": 60,
+    "bundled_fixed_artifacts": 58,
+    "remote_only_artifacts": 2
+  },
+  "commands": [
+    {
+      "command": "python -m pytest -q -m 'not network'",
+      "status": "passed",
+      "tests": 183,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "by_module": {
+        "tests.test_artifact_integrity": 89,
+        "tests.test_core": 31,
+        "tests.test_generators": 55,
+        "tests.test_resolution_integrity": 8
+      }
+    },
+    {
+      "command": "python -m ruff check src/qec_benchmark_catalog tests examples tools",
+      "status": "passed"
+    },
+    {
+      "command": "python tools/build_schemas.py && python tools/build_catalog.py",
+      "status": "passed",
+      "check": "all three generated JSON document byte hashes unchanged",
+      "schema_file_sha256": {
+        "metadata.schema.json": "05cbd9488e44a9cd6565e8a9b8b63692a6b49087bc096033c20d5e4948b548b8",
+        "catalog.schema.json": "2e94eec912e5698d0a9a39828b4247233bf8d6e7bca4824f24d11161bd38fc29"
+      }
+    },
+    {
+      "command": "python -m build",
+      "status": "passed",
+      "outputs": [
+        "qec_benchmark_catalog-0.0.0-py3-none-any.whl",
+        "qec_benchmark_catalog-0.0.0.tar.gz"
+      ]
+    },
+    {
+      "command": "python -m pip install -c requirements-validation.txt dist/qec_benchmark_catalog-0.0.0-py3-none-any.whl",
+      "environment": "independent CPython virtual environment without system site-packages",
+      "status": "passed"
+    },
+    {
+      "command": "python -m pip check",
+      "status": "passed"
+    },
+    {
+      "command": "python tools/check_installed_distribution.py --network --output docs/distribution_validation.json",
+      "working_directory": "outside the repository; imported installed site-packages",
+      "status": "passed",
+      "generated": 12,
+      "bundled": 58,
+      "remote": 2,
+      "offline_portable_replays": 72
+    }
+  ],
+  "documentation_examples": {
+    "standalone_scripts_passed": 5,
+    "readme_and_getting_started_python_blocks_passed": 14
+  },
+  "distribution_contents": {
+    "wheel_bundled_stim_files": 58,
+    "vendor_ledger_and_notices": "included",
+    "schemas": "included",
+    "sdist_authoring_manifests_and_json_test_fixtures": "included",
+    "excluded": [
+      "unlicensed Blue source",
+      "remote-only IonQ circuit bytes",
+      "local environments",
+      "scratch staging"
+    ]
+  },
+  "scientific_evidence": {
+    "fixed_artifact_ingestion": "artifact_validation.json",
+    "generator_supported_cases": 184,
+    "generator_report": "generator_validation.json",
+    "pristine_upstream_comparisons": 29,
+    "upstream_report": "upstream_equivalence.json",
+    "source_limitations": "source_limitations.json"
+  },
+  "test_warning": {
+    "origin": "host anyio pytest plugin",
+    "category": "PytestRemovedIn10Warning",
+    "message": "CallSpec2 alias deprecation; no catalog test failures"
+  },
+  "ci": {
+    "configured_python_versions": [
+      "3.11",
+      "3.12"
+    ],
+    "execution": "workflow provided; GitHub-hosted run not performed in this local release preparation"
+  },
+  "scope": "Circuit retrieval, metadata, provenance, structural and strict raw DEM compatibility; no decoder logical-error-rate benchmark."
+}

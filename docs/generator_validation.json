@@ -1,0 +1,7543 @@
+{
+  "purpose": "Source-preserving adapter validation; no logical error rates are estimated.",
+  "case_count": 184,
+  "passed": 184,
+  "cases": [
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "1b1823f321a7a6663e97b12be58fa8bc6f2be44209a74b2b67334ea62a9d978b",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "17d71e5e76deb26610fbf52ee34fd281339e4dbcd8f0d17bcc34f8676f980eda",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "c20c117473cdee562a373d0985f17fe0e4fb024944611eec0b47ef8d94baf20e",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "6835f0e72c29fb9223786c54a4790e4b4f8f3900fff3b0f71c35f5d2f9b69e75",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "9324c369f626ec95b62b3546281e5bee28b6a3aac4a772e14425a5c555aad04e",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "71ab182121285ec864c16ad8d0b40d738c735c88f7a3e81476a200c3fb2c0afa",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "9f465bf309944566ecb66f06c6f008bbd84ea86f92a979157bedb81a99e80743",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "9e8d37dbc71b0d5afa436620982d2c2f8f784132cedf6f279b6b95e232673493",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "2c6159a1fd2fbbb0ba4a3239d42970c4e70025c948ca2287884526e69e2228e1",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "5385b444c6fae6bdbad2a6db9b456db61cb9d11e930198a20501abb423de10cc",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "6d8482d52e6a20273a924d3741d72b7b372acf1dddaccb24cacfca8fbb73595c",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "f75e317adf52c0f9ea894561c886da102bc15aaa2dd566d2c3b21490e80e02a8",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "f61c4a4d8b9ae70daa8af1e889484c6b2d5f8d58b325c792c7cc05308f7d3914",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "8cd005b0f8c641ec63d2b9d2e158d9788dafe1787e40666bd122864be7614a38",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "657e9557bd6e8efac24c3b4147324fea010383f3095e80d3edacfba1a3fe413e",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "76072a74e4dc213f2838c094ecc6fd3e7fbf2d23b61303c8279c5cab62fe2d19",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "e9d10e59ee40b02a00a7f7bc34595f2763ade98f30340e0bc06070161711af1f",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "db81f241047954a3953034d57fdce610dbc5c6c60dafdda5ebff9e53d9a69de6",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "5528470c3fa7e33292be6bf049d9c7c02fa073172b3ab3a83fd9ee9d295cd7f9",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "b4285858e45ec8ef6766d868d741893d45e7ceef8aef45040fc4db1be8773a23",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "b1929f445841b8923021b7c5edb3e715eaddaec8e72fd54d2208488fe24a82c6",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "20a99590d2d8f87fc6d4dde620e781023fdf0b73fe3922b06bb8aa8fc21499c7",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "921b8437ca637c1da09094082cf0ef21499ba32cc686e104a5be19768391b342",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 16,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "aee3de1fbd9fb12f909c64dd547b8e1e0eba7a55773959b3618e16fbee893616",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 17,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "408f5d2a8e90f6e1203256bfed99d9578b5d5bf68aecfb63bf65c213f6459295",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "f792ef075984b7123f6a0f7af4c084768916111c100dfbbdd0b7dbf87aa5a978",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "c5877965d320685a0edfde99b0e46ada279ac03df4ed4937ecc98a3910626eb8",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "ece6045914540ef91f5c07be6fc846fc9389b06ffa686533d5854b58df7797fe",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "aace5dfc1aa0b53c1ce8bfe66590f552260bf3e3382d73c3ff355a046f96d479",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "a02d193e8cafe5dead06d56358eefd98808128de912d4bfd00ff6a4efd2afd42",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "994295212cde55769892002fc0d4230354dc20c42c3e93c202166359ff928ce6",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 48,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "564f3cf440337a78831d911431066c0982f9f092e2495285c3cc9bf76be833de",
+      "n": 25,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 49,
+      "num_detectors": 72,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "c4be92e612b68bb547ea09c63112b12516b407f69520950f6942684c18fdfd89",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "c93767ff56fe939ce07785ed6545c7ac8ed1593964593fcfdcf1e91bec4c63f4",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "49d774ee296823e8936506ef98f6d0d6896d450bcb2ca5d0ac91b3b6fd9eaa00",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "e1262b0b7aba8d69ac7061317947edcd3c3fc4cd829ccb4f7dbf5775afb645be",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "134b7629df88c9aa1b688ded033ff1de17d9ba87cd9d10249c2235fd1bfcb147",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "7771687126104c6d5078778a0484f1ecdf9d67b1e442ef74ab9e97d89d127d15",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "abebdac8e23b3ec3237f5905072817b57097d51258ba4d2e3aa86882c4cb27a4",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "c91e1ff75c78f47fcaf880d5d117a4b69e46736257390ea70fa88441ce52abd3",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "7c12b5cfa8dcf88b06ec2fb3e46e365ebfea1176c4469f9e8b4b438b3e200890",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "a9cd71d6fdcc74b3f49b02527b5ce868d85b125ee86a1532a8becd549236bc68",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "7b377895a0965247c7e7b9dd7f4e8d88d85e3d16269bf106082991ae8e73a820",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "3c4b95477c609c40a4d311c29d9ed9a9bab731977e309063d6553a2331fd29bd",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "78c996bca7023e9fc038492eaceae46c685057a2cef8b3305594a03dd78613a3",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "0b617283d31627cf4122bc8f1b557ef5d5d81cca50f5be77c0fca29e4016d773",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "4ee1b2c7bb975e3a818e62e24b0ff3ac6755e306da1a40c834cd684087e572cc",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "a5400951ac2369db2de67f1a6842c9e2c82605de90f51228e2e1acb9dfe866a0",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "16e0a693774f592b5e582f0ea5b51b450aab7d5ca9be6edbe3e93fc81e68b4c5",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "a71746bdbb6e4b0d50a2c70c6c4021b2132abf6f37a9ce43cf169ede2531afa5",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "9b8cd859e620b3736d74a06b524637a8f1eae41ae7b77d5a40861ce10c5679ae",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "590ec0378fe6ac4fa385553bc43729ef723c64e2cf0105bbe7c3fa3bdaa23f38",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "4dfd5d323bbedaf4807c62e00c237e40b6b0575cf7a1bd68129f21fe5b7036c8",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "b46693cad0dbc6ea143e5e51c277d1cd049b7055560a998fbeefa8e902f1e024",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "bf9c25a18d98f017a4255e4ec41ec5d486f978c24b5f02410f521e9a32feba50",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "be204cc526b52043003febf976d6f41cb80df3996835aeec621d12db4d2181c7",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "7aba52b136a7837590fb5064ec0eab314e7d95b0a2690e5b171eef5846adcb16",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "ab6985c13fcf51387072aa6e3dadbe1b5b4d73e6537168ec6c622d4a4573d916",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "8f40bc8308cea530b4a74a4198edcb7216bd103fae1a1ff393e57e00ecfa722a",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "d40471feb460b12d4ad6c3b4b4c1bd0ddf0bfe9d2ebeecc12c0adc8ebfe83928",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "b407dc28f75b5412b85473cf60c9e0acdf1e86aba6e13ed189c549b70d0ecb9b",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "c1008221c952cdb41450c08c322946b275e04ce531bbd03e23be51015f4b902d",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "df9032c2cce3076d136a9bda91f480071adbfe6875ba1924cd1375ad642d563d",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "9e862b89af4d9ee98c0607da31efa02c2fe1752a0aa4405b5b341109c28eb770",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "89531a123d63695e7556fd85e5721f99a23da8bf797655325c02a219fad76c77",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "8fae788157564e15f23724d9767dcbdbc20cc87f40e2fc3799ae2bc109cdbdfa",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "68627487c0f515c17b3bf97fadd3864551b157e8ecdfd414c68eb1ecc1edcfd9",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "90f901c5e01f4c05fe6093231c32f685b902c40cf03cd5efb63b4ef5a0a98be8",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "46a02dd5fc002153da55a56c48712d9f08f99c956fc6cbeb73e25d8bdfe4fdf8",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "7393135893b2110652a0822712f6c05e981697a5731caf93ed31617b034b5691",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "6b959798676f8b3af47d0e6b8c4f197adb27b73b39eaa85841dec0c1b218c288",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "7409457a658bdd8b2c06095708d8729b59d306b408bcf9e94adcef26e5e56e32",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "38a86260cfc86c1ce2cd310edefc5423b480240e75297d27b4c4351b207e8c31",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 23,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "704b7f6928c686a9614d01abfacbc0b5f27dedb5b8148b32fb4b1b37914e9d09",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 67,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "daa68dc12b1249c02cd355e7f18e7c5e0b057a758007b0aaac977cc886d1611d",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 23,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "26e63db3fcfc7851ba194b2b1f900826d9085c295d7ba2b1a05bc3ade64470fe",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 67,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "28b7b24c1095d78cb4c55caecee7796825571fb9650af0421a10a1b6ca8641b8",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 21,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "acb7895c3f59ff323a1959c42f0e76befab5108dc0ee881a94d896b40f882361",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 65,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "e7253bfead8edf4b3650b8df4508a9f7539b14f1c74d7610380bb9f00e8628e1",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 21,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "4d045e3c9849b249c9f2d51020b77624f5f6ba9e0a903238dc1523e947084cf2",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 65,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "c7223847b427c42f000bfdf2379d75a0742d749caeec88aaadf54fe2eb2fb784",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "2f1399e353ddc8f75f17a835a3908b2bec1b1d9a7090b1b0fe50496095849256",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "2a5eb3097ab147f299666ddf03821cdfba463a60aab091cd5a77ab5dd4084868",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "ed7807279501e03a98de5653ab734951374872e052979279c997fdbd402afa55",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "0e3ebd2e68fa43a7ef99490ede302f86664679c9f091860e77debe4b86f27f63",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "431e784b7acf49af2a37f5782ca2d365ef0add9842c2f85505bf5cb8fd11a8b3",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "daabf97fa64e25e795c392c8e9e1431f072f57547aeb8ef91f220f0f53b5c0fc",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 8,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "38cf73f2db9dcca1d8413f8bc408945f07a4a067887117512519a588571949fe",
+      "n": 9,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 9,
+      "num_detectors": 24,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "d38e238623b380daba5f594d10f6ccd2aa1cb40bf627909445dba2e95385415f",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 23,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "b37c9d74870453d9599c095d9b3bb841e4a2879b77b852934d1fc381c2fe4c17",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 67,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "577bcc99ca5b134381e1f741b327cbbcc846eaefb3264cabe7718497b92a2ad1",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 23,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "e63f881ed812e820e6e3c1ae712302667f459a966ccb79cf0895eaefa7a9d3d1",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 67,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "b6484b3aed59c6ed5500b663fa9dcb4c835d3a25101234644f16695a7e50fec6",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 21,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "e267415cc76c49c5b72083f16d86baa8a3a3f1753fd03b5c849cb30d448a3ff5",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 65,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "8f07ecfcbb5afc62020567ac13cf87a1b21fab0f35dc40ada7fad86e9e54b41f",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 21,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "557fec00f127b6926ac3a57fe05795820427f76bb8a5e4f08f3ebe957aa27884",
+      "n": 23,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 23,
+      "num_detectors": 65,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "6e69f0996f8bc6bd4a987867fda55c21120161d13365ec198308f682d7c474f4",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "bd596652db46a7803e2b6ce804da5fceb483147f026d4b0bb25f0d1defbaa74b",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "62c697fa3e8e4e44552ae1d50ce62338f2bf50f34300832e05fcedc6cffb0e7e",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "147c27bb784dccb69364249c3a3b70b0275dfe13213a9986ae6f3917bd1ec258",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "ea5070a5df11ac7acafebd1ea32c62cfe54c36d0db773b1aba0d05f1dce1d84e",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "5cc23769cf1ca7166f121c6ad1bb916eb52ffda5e43ec29e92a94690cadaa12c",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "5f17ee82eace3508bcbfac8cb9a88d07f4e66e301ecfc7f42d36a23c0690b674",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "854d7dd76fc9b21de497a0082b7a1868cc37d580620ff07dd2c2e56ad62060be",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "4455bfed9b69b074e874fcf2050273a4c0bbf2414ec0ef782450ed1b18d2c93e",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "a41788f150f50bdbd79066f6b99f80212c196d63bac5164357d20bf7ad4a2a25",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "e297f0347f8af5d785a11dc933e1b3215cb35557d91241b74e439c3b8fddfda2",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "0b6abc3b6cd446c6fa89d41e314b965a0bfa1bb7cf4bff28daff97db0bb175b1",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "c3f538fb5ffecb3a11d60081cea6a0d3254fbd6a3fceffc2d87bf2ac0e0ac6eb",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "639d4c07961b27d28ddce8a54adf68f6d1ee4eab80e32fd2f259a951e3b76620",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "cb2fbc796f1a33bb7cb8f89d252eb4dc3e039c455905a2439d239cf209dc3a24",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "8e709b1af7d60c64ace2406d611ad43de678f61e5fddb3ea581e3cac61288667",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "ec1868cfc1439a372a37c3779fa4ba367212ea6e4d32ac45826a8611e31bc804",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "df5e1bd35d7035467641829b03478d605ec0c349a7df81b9230db324225df2ea",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 576,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "6a696b4bf527f31310e436ac126b38d802326d2b19bbc1570ee822b1bb198abd",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "63969876c8affc728ceee685ce44f23828f62c52a9cf651cd222a1bd5758b599",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 576,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "a6e5d38cbe0cd51d09186255c806bab0d6df359463e1ca45fc9ebbb70f358747",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "86f0f19b5b8032d852ded8af865b24de15f0d586527ee2bb8f88df0e8ecffa97",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 576,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "ff1f2ef3e13b9e84b8ac7acb0a7d650a92aea6151e825306d5468f1480f0ed2a",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "343a7e6f25e5e0e28499d1294ddf85a9d55992fccf8cf68709c99bc6988e6c53",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 576,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "6e69f0996f8bc6bd4a987867fda55c21120161d13365ec198308f682d7c474f4",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "8bb507b3a839af5d96e4a206ce64d4dab433861cbfb107b30726ad8a6be33e9a",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 216,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "62c697fa3e8e4e44552ae1d50ce62338f2bf50f34300832e05fcedc6cffb0e7e",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "ac22456398dbecc9c224dad7e93c818a0999cb9acd0426f2dfba27c47e9fcf77",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 216,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "ea5070a5df11ac7acafebd1ea32c62cfe54c36d0db773b1aba0d05f1dce1d84e",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "d7d95b9cbdca867e6ba8e34535fb2f6e2d5dac7704c5125a42c0f0c36572bd2e",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 216,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "5f17ee82eace3508bcbfac8cb9a88d07f4e66e301ecfc7f42d36a23c0690b674",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 72,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb72",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "51e5ee6666cccbd8a6c611cb963d970d70f668d31072e473ba56deace42e735f",
+      "n": 72,
+      "k": 12,
+      "d": 6,
+      "num_qubits": 144,
+      "num_detectors": 216,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "4455bfed9b69b074e874fcf2050273a4c0bbf2414ec0ef782450ed1b18d2c93e",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "2e1b27040f3bec615b5ffb741ca504260272cb66ec110a5eb1f22d0db322bdff",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 432,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "e297f0347f8af5d785a11dc933e1b3215cb35557d91241b74e439c3b8fddfda2",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "01ce058cbc371ca79c3ce6d2ff66c7768eae80718e065e65acea04a6dacfe00a",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 432,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "c3f538fb5ffecb3a11d60081cea6a0d3254fbd6a3fceffc2d87bf2ac0e0ac6eb",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "93feecc8f398fde2362ed0eeae33f5dc0d622e72d60064a43f6565d9d6b61c83",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 432,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "cb2fbc796f1a33bb7cb8f89d252eb4dc3e039c455905a2439d239cf209dc3a24",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 144,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb144",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "8fb4d3d6ed5003f94d849ecd3983576a46c841f94d5074dac7b9f3b6d22cc988",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "num_qubits": 288,
+      "num_detectors": 432,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "ec1868cfc1439a372a37c3779fa4ba367212ea6e4d32ac45826a8611e31bc804",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "2d37367be6acd96f04ed15288a933475c68cfc93cb71f05f3b20f5498ab11e2b",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 864,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "6a696b4bf527f31310e436ac126b38d802326d2b19bbc1570ee822b1bb198abd",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "fc184277bb31136cba53ba44b2b9a5036a650a7dcac55351ee2f4438acc4e0fc",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 864,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "a6e5d38cbe0cd51d09186255c806bab0d6df359463e1ca45fc9ebbb70f358747",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "3b47779cb7eadc5a0de9650278be03d6fcfad1a2828ab2ff8bf5c1dd9dab166b",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 864,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "ff1f2ef3e13b9e84b8ac7acb0a7d650a92aea6151e825306d5468f1480f0ed2a",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 288,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "code_instance": "bb288",
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "71f82a14b2148f56d33d5000e593906f278c1893f7d536f3d194f8638c33a88d",
+      "n": 288,
+      "k": 12,
+      "d": 18,
+      "num_qubits": 576,
+      "num_detectors": 864,
+      "num_observables": 12
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "bf184c5b182107f3a5183c52111ed7cf12430d62feb1d6802d5598ef82d1c2ff",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "fe5743b5e0a44712b7e7e1717493ddc6179a6862faa01799bf6719918860d94a",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "ce6c1b4a0e49c368ad1ef4fb1645a756f41572668e3cccdcb019617fa95e1271",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "98d3028a0dafe966caacc5c615ff86605b6105017ed34fd860b8180c23abfe9a",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "e282fc5c41c03e663bcbeff7512600ec4d870e395388984948b90d8203e32745",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "a092a756cc64ad241225863038238bfafc32f8141a355ad9cceee15af5589287",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "a98028c95f6d97dc8b112c26a4327503a19cbe19576e5622719859ac2e1978f8",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "264015f2630a28bd43f7ad1f74db33fddb533a896a32ff7c157f67b129d0eee2",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "4c1e3cbb1973e5b6acf36eb50d4d2a42a890c0c7d6b1db574d127b030fc6978a",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "6007ce249ba814ee24d5047914b376047b1a9699dacaeb91c778e5cea11f0bfb",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "c32d0248662cf4af3af61941a601b85861c5039bc020df72787d2a79d3eb4333",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "65e287160bb8b7c64fba237029c28174b99b8800d7c92736f60cadb6b322d37b",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "bdfd133ca665a8a422fc9fe4587c25d649166184ba400c67acf6c36ccef69a01",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "c89879ae2a79fe6b5b099c6d7dd22d135e9ce1ec5207d8d27d8bdaa064033b35",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "dbed192b30955530512e6250eb2ced04029147e5665a15d31518b3d897c45ae3",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "9a2f2c9efa139c044c454f48bd0734a5678b5d7e656077b2f5c4956f38c9b069",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "bbef41321e1da129f34fa331fdec7dd1809a63615263397e09284dd9125fddb7",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "5df68ce4f8ea6ee52b868e7ed086ec6d5daac1b2bff55c21860437bfe6a58853",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "541bccb773252d2489458bb3bdfbf28fca26bcae2436bfa20d712944d5d66b0f",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 12,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "8c3793ae147c3ff8976fe724b69d8c090ea3730291b98cf00dd284cd7247c0c0",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "56a24db0da1a0fe0d4ac20d1265ef1ad4f5774896671126d3408ba8a8d89ce0b",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "0732680dc93eecce683eb30a06f08ff4b49665f92e87f66b8fd0d1bf8e20148a",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "de031fdfc3a4a94a0ad3f170a9f6cb6f44001cec5e27566687d0a6c7e0271637",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 36,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "daee151531bcf6f8e000f4e3e06e4c88eb61e10307bc49c99dd03ffe320a7eb7",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "bcd7f0f0bc8d99da5e031f4908783ff0d75119b3e238ff7924446907264f469b",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 6,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "e434c6b01bfe10e6ed20b4f642b28bae90217bbcc1109a93ff4a4b98848cae4c",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "ea3e6fd45aca9153092c429d9cad74302ebd6cd1e9d46c17b0cf6918729e4ac7",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 6,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "c42fef1c8c26c8e63b63f85aa7ccf7ff7a75f4b8bb926d42d8251917427c029a",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "90ca68dac7b4d1ff87dfb8249fc21f497884210e7f800b8eef315a52d5efb85d",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 6,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "0b103d9d7e278d622ce1e36b494898913959a8ce58300c95fb0723321755ae92",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "08a5b1d665284d1868c0f15738b44005a6d6e0fe77dc5e64a7e36add14761a7e",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 6,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "0e1b341609e1b277411df49fddb0967300a1dbab8b8b5046faa868044e590e15",
+      "n": 7,
+      "k": 1,
+      "d": 3,
+      "num_qubits": 13,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "59a345cdd15df52fab0bb0560b40d9cdaf27c4dbe598225dd8211288199305ed",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "f5ec9a6b8c04a746d24f2aa8ec980bd276bfc9338527d01a801005d3de599b6d",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "e4ba2bb56a49e035e1fbe145abc57feb60ab8729333dc6ccb8a003e18d13d39e",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "0af000acdb0139ce60de0b947940d698329bb0ebd38fde27c983108ef860c16d",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "752e2b994a9b156136563bca27e1844a1ba7ca3e318949047ac232141bce4a4e",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "noiseless_detector_and_observable_samples",
+          "status": "passed",
+          "shots": 8
+        }
+      ],
+      "sha256": "d611db27a486def9605e0a088358c1d28a8001f36478f05b0da7bb21b20f56f1",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "6d8edb59cff6cc6dff6e157fe16f889acabab32127fb13598a3652e730a5c850",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 18,
+      "num_observables": 1
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "passed",
+      "checks": [
+        {
+          "name": "stim_parse",
+          "status": "passed",
+          "stim_version": "1.16.0"
+        },
+        {
+          "name": "structural_metadata",
+          "status": "passed"
+        },
+        {
+          "name": "strict_raw_dem",
+          "status": "passed",
+          "options": {
+            "decompose_errors": false,
+            "approximate_disjoint_errors": false,
+            "allow_gauge_detectors": false
+          },
+          "stim_version": "1.16.0"
+        }
+      ],
+      "sha256": "f683bd6485f66666ef71a0af839982a532b33d9a95c028f25eb947201a733d3c",
+      "n": 19,
+      "k": 1,
+      "d": 5,
+      "num_qubits": 37,
+      "num_detectors": 54,
+      "num_observables": 1
+    }
+  ],
+  "validated_environment": {
+    "stim": "1.16.0",
+    "sinter": "1.16.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pygltflib": "1.16.5",
+    "igraph": "1.0.0"
+  },
+  "parameter_coverage": {
+    "surface_and_color_distance": [
+      3,
+      5
+    ],
+    "bb_code_instances": [
+      "bb72",
+      "bb144",
+      "bb288"
+    ],
+    "memory_basis": "X and Z where supported; NVIDIA long-range is Z only",
+    "rounds": "Minimum supported rounds and3 for each recipe",
+    "p": [
+      0.0,
+      0.001
+    ],
+    "sample_shots_per_zero_noise_case": 8,
+    "scope": "Representative regression cases, not an exhaustive verification of every allowed parameter combination."
+  },
+  "audit_date": "2026-12-03",
+  "reproduction_notes": "Provider fixtures are in tests/data/generator_fixtures.json; source snapshots and file hashes are in src/qec_benchmark_catalog/_vendor/UPSTREAM.json.",
+  "independent_code_invariants": [
+    {
+      "code_instance": "bb72",
+      "n": 72,
+      "css_commutation": "passed",
+      "gf2_dimension": 12,
+      "logical_check_commutation": "passed",
+      "logical_pairing_gf2_rank": 12,
+      "distance_verification": "Distance retained as the reported named-construction label; no distance search performed."
+    },
+    {
+      "code_instance": "bb144",
+      "n": 144,
+      "css_commutation": "passed",
+      "gf2_dimension": 12,
+      "logical_check_commutation": "passed",
+      "logical_pairing_gf2_rank": 12,
+      "distance_verification": "Distance retained as the reported named-construction label; no distance search performed."
+    },
+    {
+      "code_instance": "bb288",
+      "n": 288,
+      "css_commutation": "passed",
+      "gf2_dimension": 12,
+      "logical_check_commutation": "passed",
+      "logical_pairing_gf2_rank": 12,
+      "distance_verification": "Distance retained as the reported named-construction label; no distance search performed."
+    }
+  ],
+  "semantic_review": [
+    {
+      "provider": "clorco",
+      "finding": "Surface metadata uses make_xtop_qubit_patch, the actual patch constructor used by the memory factory, rather than the separate make_surface_code_layout helper."
+    },
+    {
+      "provider": "clorco",
+      "finding": "Middle-out n counts the expanded-code data geometry with boundary spurs. No static X/Z ancilla partition is declared; public full-cycle rounds map to twice as many upstream half cycles."
+    },
+    {
+      "provider": "gong",
+      "finding": "Detector selection and order depend explicitly on use_both and memory basis. The source final data measurement is noiseless. Logical indices remain in upstream logical-matrix row order."
+    },
+    {
+      "provider": "nvidia",
+      "finding": "n_rounds includes preparation and terminal extraction cycles. Final boundary noise placement and source feedback inlining are preserved. Long-range X is excluded due to the audited source failure."
+    },
+    {
+      "provider": "color_code_stim",
+      "finding": "The source facade graph/noise/builder sequence is retained. Its detector-coordinate Pauli encoding0=X,1=Y,2=Z is parsed separately from the clorco/NVIDIA color-plus-basis encoding."
+    },
+    {
+      "provider": "all",
+      "finding": "Generated circuits were compared against pristine upstream generation. The package exposes source snapshots with explicit arguments, not claims of reproducing historical numerical figures."
+    }
+  ]
+}

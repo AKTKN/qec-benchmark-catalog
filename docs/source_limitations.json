@@ -1,0 +1,307 @@
+{
+  "source_failures": [
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.0,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "rounds": 1
+      },
+      "status": "failed",
+      "error": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/clorco.py\", line 51, in build\n    circuit = make_circuit(noise_model=noise_model, **args)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/_make_circuit.py\", line 78, in make_circuit\n    noisy_circuit = construction(params)\n                    ^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_keyed_constructions.py\", line 239, in _chunks_to_circuit\n    circuit = make_superdense_color_code_circuit(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py\", line 261, in make_superdense_color_code_circuit\n    assert rounds >= 2\n           ^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6 7 8 9\\nthe following detecting region vs dissipation anticommutations occurred\\n    D6 vs stim.target_z(6)\\n    D7 vs stim.target_z(6)\\n    D8 vs stim.target_z(6)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6 7 8 9\nthe following detecting region vs dissipation anticommutations occurred\n    D6 vs stim.target_z(6)\n    D7 vs stim.target_z(6)\n    D8 vs stim.target_z(6)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6 7 8 9\\nthe following detecting region vs dissipation anticommutations occurred\\n    D6 vs stim.target_z(6)\\n    D7 vs stim.target_z(6)\\n    D8 vs stim.target_z(6)\\n    D12 vs stim.target_z(6)\\n    D13 vs stim.target_z(6)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6 7 8 9\nthe following detecting region vs dissipation anticommutations occurred\n    D6 vs stim.target_z(6)\n    D7 vs stim.target_z(6)\n    D8 vs stim.target_z(6)\n    D12 vs stim.target_z(6)\n    D13 vs stim.target_z(6)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6\\nthe following detecting region vs dissipation anticommutations occurred\\n    D6 vs stim.target_z(6)\\n    D7 vs stim.target_z(6)\\n    D8 vs stim.target_z(6)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6\nthe following detecting region vs dissipation anticommutations occurred\n    D6 vs stim.target_z(6)\n    D7 vs stim.target_z(6)\n    D8 vs stim.target_z(6)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 3,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6\\nthe following detecting region vs dissipation anticommutations occurred\\n    D6 vs stim.target_z(6)\\n    D7 vs stim.target_z(6)\\n    D8 vs stim.target_z(6)\\n    D12 vs stim.target_z(6)\\n    D13 vs stim.target_z(6)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6\nthe following detecting region vs dissipation anticommutations occurred\n    D6 vs stim.target_z(6)\n    D7 vs stim.target_z(6)\n    D8 vs stim.target_z(6)\n    D12 vs stim.target_z(6)\n    D13 vs stim.target_z(6)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 2
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27\\nthe following detecting region vs dissipation anticommutations occurred\\n    D22 vs stim.target_z(18)\\n    D24 vs stim.target_z(18)\\n    D26 vs stim.target_z(18)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27\nthe following detecting region vs dissipation anticommutations occurred\n    D22 vs stim.target_z(18)\n    D24 vs stim.target_z(18)\n    D26 vs stim.target_z(18)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.0,
+        "rounds": 3
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27\\nthe following detecting region vs dissipation anticommutations occurred\\n    D22 vs stim.target_z(18)\\n    D24 vs stim.target_z(18)\\n    D26 vs stim.target_z(18)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27\nthe following detecting region vs dissipation anticommutations occurred\n    D22 vs stim.target_z(18)\n    D24 vs stim.target_z(18)\n    D26 vs stim.target_z(18)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 2
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\\nthe following detecting region vs dissipation anticommutations occurred\\n    D22 vs stim.target_z(18)\\n    D24 vs stim.target_z(18)\\n    D26 vs stim.target_z(18)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\nthe following detecting region vs dissipation anticommutations occurred\n    D22 vs stim.target_z(18)\n    D24 vs stim.target_z(18)\n    D26 vs stim.target_z(18)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "distance": 5,
+        "memory_basis": "X",
+        "p": 0.001,
+        "rounds": 3
+      },
+      "status": "failed",
+      "error": "ValueError('While running backwards through the circuit, during reverse-execution of the instruction\\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\\nthe following detecting region vs dissipation anticommutations occurred\\n    D22 vs stim.target_z(18)\\n    D24 vs stim.target_z(18)\\n    D26 vs stim.target_z(18)\\nTherefore invalid detectors/observables are present in the circuit.\\n')",
+      "traceback": "Traceback (most recent call last):\n  File \"staging/generators/audit_generators.py\", line 28, in <module>\n    output = builder(parameters, recipe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/providers/nvidia.py\", line 27, in build\n    built = MemoryCircuit(**args)\n            ^^^^^^^^^^^^^^^^^^^^^\n  File \"src/qec_benchmark_catalog/_vendor/nvidia/memory_circuit.py\", line 1684, in __init__\n    self.stim_circuit = self.stim_circuit_raw.with_inlined_feedback()\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: While running backwards through the circuit, during reverse-execution of the instruction\n    RX 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18\nthe following detecting region vs dissipation anticommutations occurred\n    D22 vs stim.target_z(18)\n    D24 vs stim.target_z(18)\n    D26 vs stim.target_z(18)\nTherefore invalid detectors/observables are present in the circuit.\n\n"
+    }
+  ],
+  "resolution": {
+    "clorco_superdense_rounds_1": "Excluded from catalog domain; pinned source asserts rounds>=2.",
+    "nvidia_long_range_X": "Excluded from catalog domain; pinned source raises invalid-detector/reset anticommutation while inlining feedback."
+  },
+  "source_logic_modified": false,
+  "decision": "Exclude invalid source parameter combinations in catalog schemas and retain original source algorithms.",
+  "included_domains": {
+    "clorco_surface_and_superdense_rounds": ">=2",
+    "clorco_middle_out_catalog_rounds": ">=1, translated to2*rounds source half cycles",
+    "nvidia_long_range_memory_basis": [
+      "Z"
+    ]
+  },
+  "audit_date": "2026-12-03",
+  "reproduction_notes": "Provider fixtures are in tests/data/generator_fixtures.json; source snapshots and file hashes are in src/qec_benchmark_catalog/_vendor/UPSTREAM.json."
+}

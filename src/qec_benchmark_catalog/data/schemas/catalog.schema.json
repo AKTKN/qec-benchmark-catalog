@@ -1,0 +1,485 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QEC benchmark catalog catalog 0.1.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "catalog_id": {
+      "const": "qec-benchmark-catalog"
+    },
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision_kind": {
+            "enum": [
+              "git_commit",
+              "package_release",
+              "dataset_release"
+            ]
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1
+          },
+          "license_file": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "naming_rules": {
+            "type": "string"
+          },
+          "provenance_notes": {
+            "type": "string"
+          },
+          "references": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "relation": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "url",
+                "relation"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "entrypoints": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "extensions": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "url",
+          "revision",
+          "revision_kind",
+          "license",
+          "provenance_notes"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "revision_kind": {
+                  "const": "git_commit"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "revision": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "recipes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_/-]+$"
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family": {
+            "enum": [
+              "surface",
+              "color",
+              "bb"
+            ]
+          },
+          "extraction": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "generator",
+              "artifact",
+              "reference"
+            ]
+          },
+          "parameter_schema": {
+            "type": "object"
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider_config": {
+            "type": "object"
+          },
+          "code": {
+            "type": "object"
+          },
+          "experiment": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "const": "memory"
+              },
+              "round_unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "boundary_protocol": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "kind",
+              "round_unit",
+              "boundary_protocol"
+            ]
+          },
+          "noise": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "level": {
+                "const": "circuit"
+              },
+              "definition": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "level",
+              "definition"
+            ]
+          },
+          "references": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "relation": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "url",
+                "relation"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "artifacts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "parameters": {
+                  "type": "object"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "size_bytes": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "locator": {
+                  "type": "object",
+                  "properties": {
+                    "url": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "upstream_path": {
+                      "type": "string"
+                    },
+                    "archive": {
+                      "type": "object",
+                      "properties": {
+                        "member": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "header_offset": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "compressed_size": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "crc32": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "archive_checksum": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "member",
+                        "header_offset",
+                        "compressed_size"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "url"
+                  ],
+                  "additionalProperties": false
+                },
+                "bundled_path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "metadata": {
+                  "type": "object"
+                },
+                "license": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "redistribution": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_blob_sha1": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "validation": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "id",
+                "parameters",
+                "sha256",
+                "size_bytes",
+                "locator",
+                "metadata",
+                "license"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "validation_profile": {
+            "enum": [
+              "parse_and_structure",
+              "strict_raw_dem"
+            ]
+          },
+          "paper_protocol_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "transformations": {
+            "type": "array"
+          },
+          "unavailable_reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "extensions": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "id",
+          "revision",
+          "title",
+          "description",
+          "family",
+          "extraction",
+          "source_id",
+          "kind",
+          "parameter_schema",
+          "experiment",
+          "noise",
+          "references",
+          "validation_profile"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "generator"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "provider"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "artifact"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "artifacts"
+              ],
+              "properties": {
+                "artifacts": {
+                  "minItems": 1
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "reference"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "unavailable_reason"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "catalog_id",
+    "snapshot_id",
+    "release_version",
+    "created",
+    "description",
+    "sources",
+    "recipes",
+    "notes"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,61 @@
+{
+  "sources": [
+    {
+      "id": "ibm",
+      "name": "IBM BivariateBicycleCodes original implementation",
+      "url": "https://github.com/sbravyi/BivariateBicycleCodes",
+      "revision": "fa77e3333d3ec44c79d8f914dd24c040d1da471b",
+      "revision_kind": "git_commit",
+      "license": "Apache-2.0",
+      "license_file": "licenses/ibm-LICENSE.txt",
+      "license_url": "https://github.com/sbravyi/BivariateBicycleCodes/blob/fa77e3333d3ec44c79d8f914dd24c040d1da471b/LICENSE",
+      "entrypoints": ["decoder_setup.py", "decoder_run.py"],
+      "naming_rules": "Original custom NumPy-based syndrome/error-propagation implementation; no Stim artifact filename contract.",
+      "provenance_notes": "Original BB reference implementation inspected at the pinned commit. Its custom circuit representation is not exposed as a Stim generator by this catalog release.",
+      "references": [
+        {
+          "id": "arxiv:2308.07915",
+          "url": "https://arxiv.org/abs/2308.07915",
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "relation": "original_code_construction_and_implementation",
+          "evidence": "The author repository provides decoder_setup.py and decoder_run.py for the original BB construction, syndrome schedule and numerical simulation."
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "bb/bravyi/ibm-original-reference",
+      "revision": "1",
+      "title": "Original IBM BB circuit and simulation implementation reference",
+      "description": "Original reference for the selected BB72/BB144/BB288 constructions and syndrome schedule. The source implements custom NumPy simulation; no conversion into Stim is implemented in v0.0.0.",
+      "family": "bb",
+      "extraction": "bravyi_interleaved",
+      "source_id": "ibm",
+      "kind": "reference",
+      "parameter_schema": {"type": "object", "properties": {}, "additionalProperties": false},
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "original implementation rounds; no materialization contract",
+        "boundary_protocol": "Preserved as an implementation reference; use the source-qualified executable BB recipes for Stim circuits."
+      },
+      "noise": {
+        "id": "ibm_original_circuit_noise",
+        "level": "circuit",
+        "definition": "Original custom simulator circuit-level error propagation; this record does not materialize it."
+      },
+      "references": [
+        {
+          "id": "arxiv:2308.07915",
+          "url": "https://arxiv.org/abs/2308.07915",
+          "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+          "relation": "original_code_construction_and_implementation",
+          "evidence": "Pinned author repository decoder_setup.py and decoder_run.py."
+        }
+      ],
+      "validation_profile": "parse_and_structure",
+      "paper_protocol_status": "reference_only",
+      "unavailable_reason": "The original implementation uses custom NumPy simulation and has no Stim provider in this release. No source code or generated circuit is redistributed for this record."
+    }
+  ]
+}

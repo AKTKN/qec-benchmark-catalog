@@ -1,0 +1,33 @@
+# Runtime dependency versions used for the v0.0.0 release validation.
+# Recreate with: python -m pip install -c requirements-validation.txt .
+# Validated on CPython 3.12.16; project supports Python >=3.11.
+# Dependency licenses are provided by their individual distributions.
+attrs==26.1.0
+contourpy==1.3.3
+cycler==0.12.1
+dataclasses-json==0.6.7
+Deprecated==3.0.1
+fonttools==4.61.1
+igraph==1.0.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+kiwisolver==1.4.9
+marshmallow==3.26.2
+matplotlib==3.10.8
+mypy_extensions==1.2.0
+numpy==2.3.5
+packaging==26.4
+pillow==13.0.0
+pygltflib==1.16.5
+pyparsing==3.3.2
+python-dateutil==4.0.0
+referencing==0.37.0
+rpds-py==2026.6.3
+scipy==1.17.0
+sinter==1.16.0
+stim==1.16.0
+texttable==1.7.4
+typing-inspect==0.9.0
+typing_extensions==4.16.0
+tzdata==2026.6
+wrapt==2.5.2

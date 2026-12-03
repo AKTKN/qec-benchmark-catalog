@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qec-benchmark-catalog"
+version = "0.0.0"
+description = "Versioned, source-qualified Stim circuits for quantum error-correction benchmarks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0 AND MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "src/qec_benchmark_catalog/data/licenses/*", "src/qec_benchmark_catalog/_vendor/*/LICENSE", "src/qec_benchmark_catalog/_vendor/*/NOTICE"]
+authors = [{name = "qec-benchmark-catalog contributors"}]
+keywords = ["quantum-error-correction", "stim", "dataset", "benchmark", "provenance"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+  "stim==1.16.0", "sinter==1.16.0", "numpy>=1.24", "scipy>=1.10",
+  "jsonschema>=4.18,<5", "referencing>=0.28,<1", "pygltflib>=1.16,<2", "igraph>=0.11,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build>=1", "ruff>=0.8"]
+
+[project.scripts]
+qec-catalog = "qec_benchmark_catalog.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qec_benchmark_catalog = ["py.typed", "data/**/*", "_vendor/**/*.txt", "_vendor/**/*.json", "_vendor/**/LICENSE*", "_vendor/**/NOTICE", "_vendor/README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = ["network: opt-in live public-source verification"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["src/qec_benchmark_catalog/_vendor", "staging"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

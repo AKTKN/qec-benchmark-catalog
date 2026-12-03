@@ -1,0 +1,748 @@
+[
+  {
+    "name": "chromobius",
+    "repository": "https://github.com/quantumlib/chromobius",
+    "revision": "c407dd3c8cbac1ace62dcf39d42b7df364461673",
+    "revision_role": "Audited source snapshot; not asserted to be the historical paper revision.",
+    "license": "Apache-2.0",
+    "license_path": "chromobius/LICENSE",
+    "files": [
+      {
+        "path": "chromobius/clorco/__init__.py",
+        "upstream_path": "src/clorco/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/__init__.py",
+        "upstream_sha256": "b50a5bb15b18efa1b48d380fbc4df93a925f30f1cb4578f43d0ab070b6c882f1",
+        "vendored_sha256": "b50a5bb15b18efa1b48d380fbc4df93a925f30f1cb4578f43d0ab070b6c882f1",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/clorco/_make_circuit.py",
+        "upstream_path": "src/clorco/_make_circuit.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/_make_circuit.py",
+        "upstream_sha256": "b2641493471dd3061f628c821298b5a9bf71339f9e121ab07560b4327672141f",
+        "vendored_sha256": "a70528f2c60cd0cde48d3a6a9e26890330a74d5d39bd19cb6ab44cbb89906403",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/_make_circuit_params.py",
+        "upstream_path": "src/clorco/_make_circuit_params.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/_make_circuit_params.py",
+        "upstream_sha256": "3f7f0795422c59ab62321ac95426939fe9f64aeef0b20bbe18007a8c356729ce",
+        "vendored_sha256": "cac77923c9ed64f064fdf76ce5941aa03d8ea0337a0612c647b4a03e3606dd97",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color2surface_code/__init__.py",
+        "upstream_path": "src/clorco/color2surface_code/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color2surface_code/__init__.py",
+        "upstream_sha256": "de87f1de2b0effcb19d3d01607ff29383e0df628413ebcc375933ce0a7d17854",
+        "vendored_sha256": "de87f1de2b0effcb19d3d01607ff29383e0df628413ebcc375933ce0a7d17854",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/clorco/color2surface_code/_color2surface_layouts.py",
+        "upstream_path": "src/clorco/color2surface_code/_color2surface_layouts.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color2surface_code/_color2surface_layouts.py",
+        "upstream_sha256": "14474b4ab013360f1002c31c7535391f7b746fe5de0ecf89e0d4b3755497dab0",
+        "vendored_sha256": "6b5226f8268ccaeb51cc851bd5f086621e3e2c1cb153eb93a67b138161f1cbce",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color2surface_code/_draw_mobius_graph.py",
+        "upstream_path": "src/clorco/color2surface_code/_draw_mobius_graph.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color2surface_code/_draw_mobius_graph.py",
+        "upstream_sha256": "442f9ecf6be279d6c00ca371eb7231cefc4dbcec7c3fe21fc00b2a953090bb69",
+        "vendored_sha256": "226f6d071e31740515b19c7175e1a3d46429f8858a6386f7049a04e5ba6b7b5f",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color2surface_code/_keyed_constructions.py",
+        "upstream_path": "src/clorco/color2surface_code/_keyed_constructions.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color2surface_code/_keyed_constructions.py",
+        "upstream_sha256": "4056f55456388a7f91e5c6a3a3baa2c0be5a9f3b826c18e1556102f8bb570354",
+        "vendored_sha256": "d265065ade3dbe90dd7b72cc056ca6eb1fe4b00bc656bf1731b4a777c5e5c3cc",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color_code/__init__.py",
+        "upstream_path": "src/clorco/color_code/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color_code/__init__.py",
+        "upstream_sha256": "c7b6085ecd701817fc06d0b564f5cce96c627c06dba99557ffaad7fdac10a5a7",
+        "vendored_sha256": "c7b6085ecd701817fc06d0b564f5cce96c627c06dba99557ffaad7fdac10a5a7",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/clorco/color_code/_color_code_layouts.py",
+        "upstream_path": "src/clorco/color_code/_color_code_layouts.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color_code/_color_code_layouts.py",
+        "upstream_sha256": "7cdc1d1ebc96f5181adaa93d3d7ab51e49a2cf52ea74e2ea56609038595044a8",
+        "vendored_sha256": "0e950263b1a651d2619934756470251668751b2a1911dbe2663bb3da501084d6",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color_code/_keyed_constructions.py",
+        "upstream_path": "src/clorco/color_code/_keyed_constructions.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color_code/_keyed_constructions.py",
+        "upstream_sha256": "d75ca60d70091f06dc96d3b49036d25c0e5c99d9f7013cc99f050cd0473f834f",
+        "vendored_sha256": "4723a1d8bb9377d15ce09d559e7084af115ccc73be7001c1b53512f2051aec65",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color_code/_midout_planar_color_code_circuits.py",
+        "upstream_path": "src/clorco/color_code/_midout_planar_color_code_circuits.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color_code/_midout_planar_color_code_circuits.py",
+        "upstream_sha256": "d484d817e0dbc4a312e139163dacd8e9e1295dc986fa8dfb283999a512b260f1",
+        "vendored_sha256": "2b5d37c48d4fe33bd981df5ef8fd721779f7a48405bdcaa77e4b3a239d3f5a23",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color_code/_mxyz_color_codes.py",
+        "upstream_path": "src/clorco/color_code/_mxyz_color_codes.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color_code/_mxyz_color_codes.py",
+        "upstream_sha256": "3645787b397f8c9ac98840095ab69f6380e5d0d1aeace41cfbc15a3db8574dd5",
+        "vendored_sha256": "e3159d5dc3756d3b857682937c2247c0755b24a46458b1309f6ae01952152627",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color_code/_superdense_planar_color_code_circuits.py",
+        "upstream_path": "src/clorco/color_code/_superdense_planar_color_code_circuits.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color_code/_superdense_planar_color_code_circuits.py",
+        "upstream_sha256": "edf0bb912cfb874f3dc79104834df03329171ae0f0d7ee51b3139db682237b2c",
+        "vendored_sha256": "6d9c0ae63f87a6903b2628119a14841cb766b13cb4b4d95a5b151b89dcfd208a",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/color_code/_toric_color_code_circuits.py",
+        "upstream_path": "src/clorco/color_code/_toric_color_code_circuits.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/color_code/_toric_color_code_circuits.py",
+        "upstream_sha256": "37896e4fab8f5ff7d2dd8a40116a6c18b650c0d9f2394c915a15d947345ac13b",
+        "vendored_sha256": "b7365e16d1a3496afbf1a852bf231254a4efeee6abd534c9b57a1d65612a63c4",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/pyramid_code/__init__.py",
+        "upstream_path": "src/clorco/pyramid_code/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/pyramid_code/__init__.py",
+        "upstream_sha256": "b50a5bb15b18efa1b48d380fbc4df93a925f30f1cb4578f43d0ab070b6c882f1",
+        "vendored_sha256": "b50a5bb15b18efa1b48d380fbc4df93a925f30f1cb4578f43d0ab070b6c882f1",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/clorco/pyramid_code/_keyed_constructions.py",
+        "upstream_path": "src/clorco/pyramid_code/_keyed_constructions.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/pyramid_code/_keyed_constructions.py",
+        "upstream_sha256": "3d4ab36147dcb5934d049ecf05f9cfd051317497ec08b53af1389e1b829bcae1",
+        "vendored_sha256": "e18338045e876204cd28e17b9a5ee19bc87dcffb9a10aebe8b30b3cc54d10128",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/pyramid_code/_pyramid_code_layouts.py",
+        "upstream_path": "src/clorco/pyramid_code/_pyramid_code_layouts.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/pyramid_code/_pyramid_code_layouts.py",
+        "upstream_sha256": "4ee3c3a1f2ce7f2ebaa0b1e95b7249e47cae55c186621443b8281b34a80ca26f",
+        "vendored_sha256": "fdace5f69677b1ba8226e6601fde1e74141257bcd4275573fd01e2467e4799f1",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/rep_code/__init__.py",
+        "upstream_path": "src/clorco/rep_code/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/rep_code/__init__.py",
+        "upstream_sha256": "a34eb22e9cea2f177c8d138dd6fb3e185588d6b1a045cc96d0bcbaff6c1ccef0",
+        "vendored_sha256": "a34eb22e9cea2f177c8d138dd6fb3e185588d6b1a045cc96d0bcbaff6c1ccef0",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/clorco/rep_code/_keyed_constructions.py",
+        "upstream_path": "src/clorco/rep_code/_keyed_constructions.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/rep_code/_keyed_constructions.py",
+        "upstream_sha256": "c528a92b3f952c01797155579224198bddcc893a9945cfd29d2da5bc31157b6c",
+        "vendored_sha256": "c1ee1ce5f744e4f7c9d921cea7d34e7ccc14c2b33454a77f2e2a34da3d46025f",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/rep_code/_rep_code_circuits.py",
+        "upstream_path": "src/clorco/rep_code/_rep_code_circuits.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/rep_code/_rep_code_circuits.py",
+        "upstream_sha256": "451bf96a260a8f49f3b364267fb45e1d44d4016a310d86dd7517b38833dfa903",
+        "vendored_sha256": "0aaac1dcf50587af3ae671a4e932654f1eec5b6abe154d6bcbc4721af31d23f3",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/rep_code/_rep_code_layouts.py",
+        "upstream_path": "src/clorco/rep_code/_rep_code_layouts.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/rep_code/_rep_code_layouts.py",
+        "upstream_sha256": "0adadc9166c4ae1956f41d0ae32c22fab91e7a227c9aba8962380fe358ebeba2",
+        "vendored_sha256": "a127ccb6d116e2122943dcb483ff8c250167c435425d5f25dc570c7b1c0f2bb4",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/surface_code/__init__.py",
+        "upstream_path": "src/clorco/surface_code/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/surface_code/__init__.py",
+        "upstream_sha256": "51fb9d1ddc3abece1d7b2f40035103325a90e156e5e0c233c122aa698b680de7",
+        "vendored_sha256": "51fb9d1ddc3abece1d7b2f40035103325a90e156e5e0c233c122aa698b680de7",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/clorco/surface_code/_keyed_constructions.py",
+        "upstream_path": "src/clorco/surface_code/_keyed_constructions.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/surface_code/_keyed_constructions.py",
+        "upstream_sha256": "9b00aff446611c524b8c06a6e8aa3cf50ec3e6734ccec0e5413eb5040fe76cd8",
+        "vendored_sha256": "21e2954c87966ae154a80afab2f5407f5b8083d9a34c831c1760298e28fdaf16",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/surface_code/_surface_code_chunks.py",
+        "upstream_path": "src/clorco/surface_code/_surface_code_chunks.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/surface_code/_surface_code_chunks.py",
+        "upstream_sha256": "6bd75c6509a5ef1f02d590aa2b83813a7587b1b3505f6707e955bd2cdeefa9b7",
+        "vendored_sha256": "0fb1557ee569f5d88ae61eb868d6badf5abe7eb523caac220f6d5a6b6b3d437c",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/surface_code/_surface_code_layouts.py",
+        "upstream_path": "src/clorco/surface_code/_surface_code_layouts.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/surface_code/_surface_code_layouts.py",
+        "upstream_sha256": "3f93deb025cf8c34ef200938baae42c500fe03b144931a3d10a351c58e73dbda",
+        "vendored_sha256": "0a862dc24a455560cffaca6fb6c1513824597f4757530f250dbd0ae337b73d99",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/surface_code/_surface_code_patches.py",
+        "upstream_path": "src/clorco/surface_code/_surface_code_patches.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/surface_code/_surface_code_patches.py",
+        "upstream_sha256": "3fd2f92c36fea6addb8c2c51a2cfba9951e01123ab0329eecaafbf605c473d16",
+        "vendored_sha256": "c2e31a3e747b618575561909b1dd398421f48e1d7e8c960e25b6ecdcb4997c9e",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/surface_code/_transversal_cnot.py",
+        "upstream_path": "src/clorco/surface_code/_transversal_cnot.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/surface_code/_transversal_cnot.py",
+        "upstream_sha256": "6a4cd648f3d429c154abf5a789808e37b2271b163084d135962b611c52185d26",
+        "vendored_sha256": "e1c56c0e4fdb21d1f7c2a4e040ab4a015dc663871abd788177287d52680ae373",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/clorco/surface_code/_xz_surface_code_memory_circuits.py",
+        "upstream_path": "src/clorco/surface_code/_xz_surface_code_memory_circuits.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/clorco/surface_code/_xz_surface_code_memory_circuits.py",
+        "upstream_sha256": "b3c70a7c2193aadb248d6967fdfede37fcce558d92d64e0cafb65c6585b13079",
+        "vendored_sha256": "51f836051721ed77e6597e6546ee9da915f9b21497fc335d07352a88279e8e8c",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/__init__.py",
+        "upstream_path": "src/gen/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/__init__.py",
+        "upstream_sha256": "6adf2bcab03127724d34fbe4a62960c9fb9f6e786df744fbc73f232958d8321a",
+        "vendored_sha256": "8dfedf67571f9995522729e6bc6fe1746454b70db4e50a5a0f64147ccd19a5bd",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_circuit_util.py",
+        "upstream_path": "src/gen/_circuit_util.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_circuit_util.py",
+        "upstream_sha256": "140aa2d007ecb321c8ec76110244f2e6d362fea6e122de4c8d74421af59dc199",
+        "vendored_sha256": "d4f5aa55aa047e27575b737965d8ecc832a27151bb54b82ea5da8e7b0744a663",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/__init__.py",
+        "upstream_path": "src/gen/_core/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/__init__.py",
+        "upstream_sha256": "65cdbc9c1204ec8be0e8ba2d68d5c6c937aea09a383a55bde544155532895c9a",
+        "vendored_sha256": "f5352e00ce743a42d6cea40887ba41f75c6bcd5166fbbc697aaecbc1e367eaa1",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/_builder.py",
+        "upstream_path": "src/gen/_core/_builder.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_builder.py",
+        "upstream_sha256": "855a68d330c6d2ff55a0b399d8406594a9c6c2531668c81d0b2c0a985cb9f7bf",
+        "vendored_sha256": "5ea9c1ee6d5900f7e40f58bb9d63dac7ec74f03ec30de199ed45b2dd294ed534",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/_keyed_pauli_string.py",
+        "upstream_path": "src/gen/_core/_keyed_pauli_string.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_keyed_pauli_string.py",
+        "upstream_sha256": "761e817d57bdbec0d4b43a223764c46050999486eaf905d0b8c913481dbcb7af",
+        "vendored_sha256": "317c0f023bf6efaa42d284d5f52db1a7e1d4fe61a2462e6d07380edb06c01caf",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/_measurement_tracker.py",
+        "upstream_path": "src/gen/_core/_measurement_tracker.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_measurement_tracker.py",
+        "upstream_sha256": "9f09c7d9aa0f123dbb768ccb545eea92ec9db79c1836a7dc88344d32b153cd93",
+        "vendored_sha256": "9f09c7d9aa0f123dbb768ccb545eea92ec9db79c1836a7dc88344d32b153cd93",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_core/_noise.py",
+        "upstream_path": "src/gen/_core/_noise.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_noise.py",
+        "upstream_sha256": "436595b1d90e8447e24ca0361c091f084beada1e053943c8be4d0c077595c996",
+        "vendored_sha256": "436595b1d90e8447e24ca0361c091f084beada1e053943c8be4d0c077595c996",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_core/_patch.py",
+        "upstream_path": "src/gen/_core/_patch.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_patch.py",
+        "upstream_sha256": "17d943cbf873f63533a8c16b8059b107ca423efd5e168dd0da5098bf47f65148",
+        "vendored_sha256": "a7d6301a9a7b9d7c4d77caa5ef982bd2c62ff2d2bb5ed0b78582ffecab3dd143",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/_pauli_string.py",
+        "upstream_path": "src/gen/_core/_pauli_string.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_pauli_string.py",
+        "upstream_sha256": "810136e749ed6dd2f640fe8a2e52c170cdf455363adcb1b817ec50c188753861",
+        "vendored_sha256": "7f7a8bdd55a5c63f7f8ca44c029cef922439fa0f5926433bf87ea6a9ec10a7d5",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/_stabilizer_code.py",
+        "upstream_path": "src/gen/_core/_stabilizer_code.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_stabilizer_code.py",
+        "upstream_sha256": "1ebf47e2d1af6b9f9277a00c947df26dc869f101940b19a499dc6c6762c17ff3",
+        "vendored_sha256": "2c672578238f70f7c54103ff8d900dfdd9b6a2cd2b71332b755cbbb17d8bd878",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/_tile.py",
+        "upstream_path": "src/gen/_core/_tile.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_tile.py",
+        "upstream_sha256": "016a44db71e7e2ece1c9eb3ee689b82b44d1d84ec44fb48f4ddace2492a0aaab",
+        "vendored_sha256": "bee7eb0a496899a295043d62b276a282d0f723884f175877f36e8cdd303da257",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_core/_util.py",
+        "upstream_path": "src/gen/_core/_util.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_core/_util.py",
+        "upstream_sha256": "a2a9ef8d869da660989c2f036e4fbb9697a93e6c279e0dcdda63d4f4d537281f",
+        "vendored_sha256": "a2a9ef8d869da660989c2f036e4fbb9697a93e6c279e0dcdda63d4f4d537281f",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_flows/__init__.py",
+        "upstream_path": "src/gen/_flows/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/__init__.py",
+        "upstream_sha256": "a6fdb4e4e5d101cdb70f15bb938d1b531ee6a006fec83911955e2d7cfdc4a864",
+        "vendored_sha256": "cb5b6e1cc5dae9790b0f5c0f8555d612e2e03619c4074d07b1ada1626ead84c3",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_flows/_chunk.py",
+        "upstream_path": "src/gen/_flows/_chunk.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_chunk.py",
+        "upstream_sha256": "0696da41f0f7da2a784ddbb45004f8f84faa177a3bba68b958edd88a57087504",
+        "vendored_sha256": "e3cbd0a7a863b131c62e6b17219bb8643358feb2c4658f3c0d2197e57bc1f081",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_flows/_chunk_interface.py",
+        "upstream_path": "src/gen/_flows/_chunk_interface.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_chunk_interface.py",
+        "upstream_sha256": "299d64a66388d1cdfaafc975e5eb29cdea2a74e00190edb0a657fc52dcb24587",
+        "vendored_sha256": "35e34d2581843e1aac0474acd85e54500cbf1b4487f9985837c724bf385b7fb4",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_flows/_chunk_loop.py",
+        "upstream_path": "src/gen/_flows/_chunk_loop.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_chunk_loop.py",
+        "upstream_sha256": "aad8b323381239ca7697e81d6393218873b83b48623020049ad742e12f971998",
+        "vendored_sha256": "f78599e675fdf09e022cea3a1aaa18cd809475483229dd84cac331113834d410",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_flows/_chunk_reflow.py",
+        "upstream_path": "src/gen/_flows/_chunk_reflow.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_chunk_reflow.py",
+        "upstream_sha256": "4253e539569c41ce2db232fd93f4b25a808b600725812626753f9d93b0d4b614",
+        "vendored_sha256": "4025cdcb8708b2ac32a7a830b35cbea1205993c4bc9b90b0673c88dcbc19ade9",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_flows/_circuit_util.py",
+        "upstream_path": "src/gen/_flows/_circuit_util.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_circuit_util.py",
+        "upstream_sha256": "804f49ab02b6a9dad98d4ba90154331094240c07fdc0fea418cd9d18e7a55550",
+        "vendored_sha256": "804f49ab02b6a9dad98d4ba90154331094240c07fdc0fea418cd9d18e7a55550",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_flows/_flow.py",
+        "upstream_path": "src/gen/_flows/_flow.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_flow.py",
+        "upstream_sha256": "7e6f170168a3513d654e18a3a2fc4c9c504640bb276661a4649d4e61bf2a5c65",
+        "vendored_sha256": "fb103347ded91295f52069c086da564efeb9f3201c3714eae03d4b83ad276ff6",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_flows/_flow_util.py",
+        "upstream_path": "src/gen/_flows/_flow_util.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_flow_util.py",
+        "upstream_sha256": "9451fc38b3fcbbfbaf1f4a6d8961cfbf0d3745d9e15475c99c93f761aa874335",
+        "vendored_sha256": "e40ae55efc95fe403939389c58c8927a392c1fbb1d37a9e5b1d0d60e2549a36e",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_flows/_test_util.py",
+        "upstream_path": "src/gen/_flows/_test_util.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_flows/_test_util.py",
+        "upstream_sha256": "c4e15e0bee499634b9620c879fe13e355f75b812fa99be2f475cc4e53cb28ec5",
+        "vendored_sha256": "c4e15e0bee499634b9620c879fe13e355f75b812fa99be2f475cc4e53cb28ec5",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_layers/__init__.py",
+        "upstream_path": "src/gen/_layers/__init__.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/__init__.py",
+        "upstream_sha256": "9c56d5df915ce1f01c6dbda436beec65533834f77ff70038c009d5250050ab6d",
+        "vendored_sha256": "b7611b249bfd169ff53a55881ec81457c1c3654330ddad9ac078816f93e305b0",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_data.py",
+        "upstream_path": "src/gen/_layers/_data.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_data.py",
+        "upstream_sha256": "979612ddc1b5b4057c1b1f8a9ff3a0aac60d1eb807b011019139cbc80e994151",
+        "vendored_sha256": "979612ddc1b5b4057c1b1f8a9ff3a0aac60d1eb807b011019139cbc80e994151",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_layers/_det_obs_annotation_layer.py",
+        "upstream_path": "src/gen/_layers/_det_obs_annotation_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_det_obs_annotation_layer.py",
+        "upstream_sha256": "125b8db2ae88d6566e7a6e681f0ec1a9888023a9392cea1017faa575356a893b",
+        "vendored_sha256": "1e6db265faa5f7c4fa1de3650796ddb0ac7103e247f60838d4120a33e8685bee",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_empty_layer.py",
+        "upstream_path": "src/gen/_layers/_empty_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_empty_layer.py",
+        "upstream_sha256": "495bfe1045cffe6446e930325c6c3bb71ca1ea43bd80236f113d637e9e65dd40",
+        "vendored_sha256": "f8a5ef922cc40d16f18f17360c51afabdc99d71a3bc8406de800562c9e1b125d",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_feedback_layer.py",
+        "upstream_path": "src/gen/_layers/_feedback_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_feedback_layer.py",
+        "upstream_sha256": "3b5bb014a183b2e6fff1a672671f3c42ecd156a81363befb7ed88880761ab745",
+        "vendored_sha256": "30a5ca23d3f5975bab49caa9bf2fa65822aca7e7314f3db31c4d43833b16016d",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_interact_layer.py",
+        "upstream_path": "src/gen/_layers/_interact_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_interact_layer.py",
+        "upstream_sha256": "c1e5be2e693f9f265d113db5e12f70db47f115c482a1789f125043b9b09250a8",
+        "vendored_sha256": "d71608c07dab4fff6f0270542596e09c3c47f00ca02eeca70d0e3ec6dd774d51",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_interact_swap_layer.py",
+        "upstream_path": "src/gen/_layers/_interact_swap_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_interact_swap_layer.py",
+        "upstream_sha256": "9f74d562d92c96a4f9b3749d8fdb33a8b87d93df3ea4551206c2058230914869",
+        "vendored_sha256": "b2eccb115161ace6b38c0152f5df031871513e3e0ce49794ed07ec0b317d345a",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_iswap_layer.py",
+        "upstream_path": "src/gen/_layers/_iswap_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_iswap_layer.py",
+        "upstream_sha256": "4d2ae142d8726d371defd7c5ae11c250473d64e91462b6b28633fe95e8892eee",
+        "vendored_sha256": "6299e66e62754d78ea3e36ab21e74fbf2d413f766062395222480d75cbfffda0",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_layer.py",
+        "upstream_path": "src/gen/_layers/_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_layer.py",
+        "upstream_sha256": "caf5a71d8a7da5e1d5f53cd4eac712bd4cef5a4c986abb2dd5f995f9067e94f3",
+        "vendored_sha256": "caf5a71d8a7da5e1d5f53cd4eac712bd4cef5a4c986abb2dd5f995f9067e94f3",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_layers/_layer_circuit.py",
+        "upstream_path": "src/gen/_layers/_layer_circuit.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_layer_circuit.py",
+        "upstream_sha256": "b79b8bc8d923dbd72a6b91d90552661f51edb576518c54362e8c879010731fff",
+        "vendored_sha256": "497982ab3d1f8c38fb8ca496eb08128bccec461baa1b2c5437ac890f1a51f11e",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_loop_layer.py",
+        "upstream_path": "src/gen/_layers/_loop_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_loop_layer.py",
+        "upstream_sha256": "a7f3df42f5f25af96666b66b2c1577b8a0a384b43057e813533c2703eef93712",
+        "vendored_sha256": "824000e0997af4049160b9d581934753f4866959e40921836712d8424d97be6e",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_measure_layer.py",
+        "upstream_path": "src/gen/_layers/_measure_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_measure_layer.py",
+        "upstream_sha256": "4858004eab4b99db86c1a6b9537c76d0120e6e09c357c45f4ef4a84b70af62d8",
+        "vendored_sha256": "e0506444217c71306685354bef056db31d2599d9fec4c9a11fc4250aa3076626",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_mpp_layer.py",
+        "upstream_path": "src/gen/_layers/_mpp_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_mpp_layer.py",
+        "upstream_sha256": "e301b777548fe5b7f684e00dc61d3eac7153a1367429670fe5b8b71357e2aa6b",
+        "vendored_sha256": "4bcb44d721004e1271ac7f0fb28d0722d712a4734ec4e4bcbb0579ee337fe5a5",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_noise_layer.py",
+        "upstream_path": "src/gen/_layers/_noise_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_noise_layer.py",
+        "upstream_sha256": "2ff2f928521287e6cec28044ae2219f8da14a0c12732785828d24c683a494dc7",
+        "vendored_sha256": "1178b7d1bb79fffd4cd76a9d103e347bf42d0860cb856e7d83c0abf667af1416",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_qubit_coord_annotation_layer.py",
+        "upstream_path": "src/gen/_layers/_qubit_coord_annotation_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_qubit_coord_annotation_layer.py",
+        "upstream_sha256": "a7c940f0151ab5c5ad8a8d10cc3dcfba77a65113fce575ab80add4b921497a42",
+        "vendored_sha256": "48a2152335c871d34cec11af02d21132279d757c82c76d0d491d322b8486309f",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_reset_layer.py",
+        "upstream_path": "src/gen/_layers/_reset_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_reset_layer.py",
+        "upstream_sha256": "cbc548e3946bd09768e24996e721dfdc2f9baff180ff57b075049cba406931ff",
+        "vendored_sha256": "5abd70ed36f0e3f6522baa7c90965e41a395cd670bcd74b84626369131a295d3",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_rotation_layer.py",
+        "upstream_path": "src/gen/_layers/_rotation_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_rotation_layer.py",
+        "upstream_sha256": "f8343b344124039a18b20ca4913d816e7f4e25e0f6553ff8792a9ca1a787ea09",
+        "vendored_sha256": "089881241d29fc45d1222c1b2e0d463ff33d5ea72fdece4465b13d17c709cd19",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_shift_coord_annotation_layer.py",
+        "upstream_path": "src/gen/_layers/_shift_coord_annotation_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_shift_coord_annotation_layer.py",
+        "upstream_sha256": "5b5ab60aa855fc1a1585ad3821cbb20f3e7762b19abfcf7aef3f42fc77174153",
+        "vendored_sha256": "5038c9af0f41e84b72686cb0de14ed0ca4b5b39fd2f18130aa9e7502ef736f48",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_sqrt_pp_layer.py",
+        "upstream_path": "src/gen/_layers/_sqrt_pp_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_sqrt_pp_layer.py",
+        "upstream_sha256": "33578caf4360340aca61081d4ddae357b99ea7bf7b178faa611d5524a2b810d5",
+        "vendored_sha256": "9c451f52f4ebf75dbe695f26cc516f3efd3d22feb237f69e855345d0ebba95fe",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_swap_layer.py",
+        "upstream_path": "src/gen/_layers/_swap_layer.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_swap_layer.py",
+        "upstream_sha256": "e7dafa664e90286803defa29a1bab49fd7885e6b3240799f57554d61ff25d3c9",
+        "vendored_sha256": "bf95161bef2de1791c76c2bb710a99388a1ef7b1b4b1a20ea3752000eb0421e1",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_layers/_transpile.py",
+        "upstream_path": "src/gen/_layers/_transpile.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_layers/_transpile.py",
+        "upstream_sha256": "6056022458fdd999264e217dc1261d0ce23287bea0ccec8b1867e8285eb77641",
+        "vendored_sha256": "c0a72169a312791424649aef9b6b0369a0a56c7b57de5814df88e32ed3cd2194",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_util.py",
+        "upstream_path": "src/gen/_util.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_util.py",
+        "upstream_sha256": "14361a32c4e253bc55914dff8855077210364ce81179227a6ffdd9edde2ed91e",
+        "vendored_sha256": "14361a32c4e253bc55914dff8855077210364ce81179227a6ffdd9edde2ed91e",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_viz_circuit_html.py",
+        "upstream_path": "src/gen/_viz_circuit_html.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_viz_circuit_html.py",
+        "upstream_sha256": "bcefbc3a3ef0b4ecc29b71a1a4175ed0e6ac7af7e024d04512198c897b7e6bcb",
+        "vendored_sha256": "9d3ce59e8fd591dfdf2c2c6773f69d70700c3b0b6de2dd4d6b7c1098314ba848",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "chromobius/gen/_viz_gltf_3d.py",
+        "upstream_path": "src/gen/_viz_gltf_3d.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_viz_gltf_3d.py",
+        "upstream_sha256": "f724ce1a5fee572bfe047ba7569ff7603f9dc77ed673096410b2ede9e0ec9bdd",
+        "vendored_sha256": "f724ce1a5fee572bfe047ba7569ff7603f9dc77ed673096410b2ede9e0ec9bdd",
+        "modification": "none"
+      },
+      {
+        "path": "chromobius/gen/_viz_patch_svg.py",
+        "upstream_path": "src/gen/_viz_patch_svg.py",
+        "upstream_url": "https://github.com/quantumlib/chromobius/blob/c407dd3c8cbac1ace62dcf39d42b7df364461673/src/gen/_viz_patch_svg.py",
+        "upstream_sha256": "88462aafb7e7f1b857b2ce7de4984fe20e4eb1bc1c1cb326bd143b023295bce0",
+        "vendored_sha256": "6f000a89c2cb2110d52e58afa86638474754ee4d7a5b3b5a1ad0a3046f88e210",
+        "modification": "private import namespace and modification notice only"
+      }
+    ],
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "notices": [],
+    "catalog_added_files": [
+      "chromobius/__init__.py"
+    ]
+  },
+  {
+    "name": "gong",
+    "repository": "https://github.com/gongaa/SlidingWindowDecoder",
+    "revision": "05d6b1f478f2b044effdc7477278647dfb99db07",
+    "revision_role": "Audited source snapshot; not asserted to be the historical paper revision.",
+    "license": "MIT",
+    "license_path": "gong/LICENSE",
+    "files": [
+      {
+        "path": "gong/build_circuit.py",
+        "upstream_path": "src/build_circuit.py",
+        "upstream_url": "https://github.com/gongaa/SlidingWindowDecoder/blob/05d6b1f478f2b044effdc7477278647dfb99db07/src/build_circuit.py",
+        "upstream_sha256": "ba0e867dd6d59035fc41fc2e35b5158a69001c3616e4b62d8f86c4a5abacdb74",
+        "vendored_sha256": "ba0e867dd6d59035fc41fc2e35b5158a69001c3616e4b62d8f86c4a5abacdb74",
+        "modification": "none"
+      },
+      {
+        "path": "gong/codes_q.py",
+        "upstream_path": "src/codes_q.py",
+        "upstream_url": "https://github.com/gongaa/SlidingWindowDecoder/blob/05d6b1f478f2b044effdc7477278647dfb99db07/src/codes_q.py",
+        "upstream_sha256": "7b201d6fb3d7337105406bf436f340bbf321b86d40d8341627121fa1fbf82166",
+        "vendored_sha256": "7b201d6fb3d7337105406bf436f340bbf321b86d40d8341627121fa1fbf82166",
+        "modification": "none"
+      },
+      {
+        "path": "gong/utils.py",
+        "upstream_path": "src/utils.py",
+        "upstream_url": "https://github.com/gongaa/SlidingWindowDecoder/blob/05d6b1f478f2b044effdc7477278647dfb99db07/src/utils.py",
+        "upstream_sha256": "cd5b68e39868a8d0e3758f2fc8a8c4f4c2fe88848da54d796ce631995b2a6d87",
+        "vendored_sha256": "cd5b68e39868a8d0e3758f2fc8a8c4f4c2fe88848da54d796ce631995b2a6d87",
+        "modification": "none"
+      }
+    ],
+    "license_sha256": "52e3675de20c322d3944f7b5a331feb764986ce61e80c8c0142da26c90862131",
+    "notices": [],
+    "catalog_added_files": [
+      "gong/__init__.py"
+    ]
+  },
+  {
+    "name": "nvidia",
+    "repository": "https://github.com/NVIDIA/Ising-Decoding",
+    "revision": "8eaf5797cf578e770af631ca422f79dc2d71a6ca",
+    "revision_role": "Audited source snapshot; not asserted to be the historical paper revision.",
+    "license": "Apache-2.0",
+    "license_path": "nvidia/LICENSE",
+    "files": [
+      {
+        "path": "nvidia/color_code.py",
+        "upstream_path": "code/qec/color_code/color_code.py",
+        "upstream_url": "https://github.com/NVIDIA/Ising-Decoding/blob/8eaf5797cf578e770af631ca422f79dc2d71a6ca/code/qec/color_code/color_code.py",
+        "upstream_sha256": "239c88cbd520c84097e5abf4410a6f63a7f66ced36ec66b74a5d1e95c5e2065b",
+        "vendored_sha256": "239c88cbd520c84097e5abf4410a6f63a7f66ced36ec66b74a5d1e95c5e2065b",
+        "modification": "none"
+      },
+      {
+        "path": "nvidia/memory_circuit.py",
+        "upstream_path": "code/qec/color_code/memory_circuit.py",
+        "upstream_url": "https://github.com/NVIDIA/Ising-Decoding/blob/8eaf5797cf578e770af631ca422f79dc2d71a6ca/code/qec/color_code/memory_circuit.py",
+        "upstream_sha256": "2205e3e1c133682d6d870396d7fcbb80f9698710f5d490c45d1c00185c5b5b1e",
+        "vendored_sha256": "880fefd9f28ddd4aaf90f1bbd6e3679263b762533a757ebc36c203a27d32da7c",
+        "modification": "private import namespace and modification notice only"
+      },
+      {
+        "path": "nvidia/noise_model.py",
+        "upstream_path": "code/qec/noise_model.py",
+        "upstream_url": "https://github.com/NVIDIA/Ising-Decoding/blob/8eaf5797cf578e770af631ca422f79dc2d71a6ca/code/qec/noise_model.py",
+        "upstream_sha256": "4d10b55e8122bb72724aa0a98838a3dc13b119aa8e44b3436ab3d179da40a0df",
+        "vendored_sha256": "4d10b55e8122bb72724aa0a98838a3dc13b119aa8e44b3436ab3d179da40a0df",
+        "modification": "none"
+      }
+    ],
+    "license_sha256": "d07c0367e2861e7fe70fa1b679f879f4fa2f9138ade4457d44ecf8b2e135bb45",
+    "notices": [
+      {
+        "path": "nvidia/NOTICE",
+        "upstream_path": "NOTICE",
+        "sha256": "c01695d212826df9bdc69a8257a53872d1c4ad3adeadfb01d58d10e609161854"
+      }
+    ],
+    "catalog_added_files": [
+      "nvidia/__init__.py"
+    ]
+  },
+  {
+    "name": "color_code_stim",
+    "repository": "https://github.com/seokhyung-lee/color-code-stim",
+    "revision": "0eb35935c1e5ff30ba3db9def30a9d35bca2f16d",
+    "revision_role": "Audited source snapshot; not asserted to be the historical paper revision.",
+    "license": "MIT",
+    "license_path": "color_code_stim/LICENSE",
+    "files": [
+      {
+        "path": "color_code_stim/circuit_builder.py",
+        "upstream_path": "src/color_code_stim/circuit_builder.py",
+        "upstream_url": "https://github.com/seokhyung-lee/color-code-stim/blob/0eb35935c1e5ff30ba3db9def30a9d35bca2f16d/src/color_code_stim/circuit_builder.py",
+        "upstream_sha256": "3e9bb7ff3ff7e98d3376ad7c2a25fede3fd21b5c2b4e28b7a1d676935188f834",
+        "vendored_sha256": "3e9bb7ff3ff7e98d3376ad7c2a25fede3fd21b5c2b4e28b7a1d676935188f834",
+        "modification": "none"
+      },
+      {
+        "path": "color_code_stim/config.py",
+        "upstream_path": "src/color_code_stim/config.py",
+        "upstream_url": "https://github.com/seokhyung-lee/color-code-stim/blob/0eb35935c1e5ff30ba3db9def30a9d35bca2f16d/src/color_code_stim/config.py",
+        "upstream_sha256": "0d225a9997fa856d8e629ad1fe97977337cb78d6c35c8a8da437a93f4ff2c261",
+        "vendored_sha256": "0d225a9997fa856d8e629ad1fe97977337cb78d6c35c8a8da437a93f4ff2c261",
+        "modification": "none"
+      },
+      {
+        "path": "color_code_stim/cultivation.py",
+        "upstream_path": "src/color_code_stim/cultivation.py",
+        "upstream_url": "https://github.com/seokhyung-lee/color-code-stim/blob/0eb35935c1e5ff30ba3db9def30a9d35bca2f16d/src/color_code_stim/cultivation.py",
+        "upstream_sha256": "97f1f9b239ca31b402a0d620a3af4c8a1f9cf41fbdf154a619be8110323c7b64",
+        "vendored_sha256": "97f1f9b239ca31b402a0d620a3af4c8a1f9cf41fbdf154a619be8110323c7b64",
+        "modification": "none"
+      },
+      {
+        "path": "color_code_stim/graph_builder.py",
+        "upstream_path": "src/color_code_stim/graph_builder.py",
+        "upstream_url": "https://github.com/seokhyung-lee/color-code-stim/blob/0eb35935c1e5ff30ba3db9def30a9d35bca2f16d/src/color_code_stim/graph_builder.py",
+        "upstream_sha256": "7bb07c9e4781e5b968e6a373b174eaa23d7021b2873341a492d1019c2f3fd9cf",
+        "vendored_sha256": "7bb07c9e4781e5b968e6a373b174eaa23d7021b2873341a492d1019c2f3fd9cf",
+        "modification": "none"
+      },
+      {
+        "path": "color_code_stim/noise_model.py",
+        "upstream_path": "src/color_code_stim/noise_model.py",
+        "upstream_url": "https://github.com/seokhyung-lee/color-code-stim/blob/0eb35935c1e5ff30ba3db9def30a9d35bca2f16d/src/color_code_stim/noise_model.py",
+        "upstream_sha256": "30c6f012b9d74afb4f8165c1968aa1947f0d143a79744ed39f981903f0567ce2",
+        "vendored_sha256": "30c6f012b9d74afb4f8165c1968aa1947f0d143a79744ed39f981903f0567ce2",
+        "modification": "none"
+      }
+    ],
+    "license_sha256": "cf0682b65de1e852a4d849475763262001dba2d952e85c54ba623f05684b38b3",
+    "notices": [],
+    "catalog_added_files": [
+      "color_code_stim/__init__.py"
+    ]
+  }
+]

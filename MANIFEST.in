@@ -1,0 +1,12 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md CITATION.cff CHANGELOG.md CONTRIBUTING.md AGENTS.md
+include requirements-validation.txt
+include .gitignore .gitattributes
+recursive-include .github *.yml
+recursive-include docs *.md *.svg *.png *.mmd *.json *.py
+recursive-include examples *.py
+recursive-include tests *.py *.json
+recursive-include catalog *.json
+recursive-include tools *.py *.md
+recursive-include src/qec_benchmark_catalog/data *
+recursive-include src/qec_benchmark_catalog/_vendor *.json *.md LICENSE* NOTICE
+global-exclude __pycache__ *.py[cod]

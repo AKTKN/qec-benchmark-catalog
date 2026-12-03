@@ -1,0 +1,1284 @@
+{
+  "sources": [
+    {
+      "id": "clorco",
+      "name": "Chromobius repository circuit builders (clorco/gen)",
+      "url": "https://github.com/quantumlib/chromobius",
+      "revision": "c407dd3c8cbac1ace62dcf39d42b7df364461673",
+      "revision_kind": "git_commit",
+      "license": "Apache-2.0",
+      "license_file": "licenses/clorco-LICENSE.txt",
+      "entrypoints": [
+        "src/clorco/_make_circuit.py:make_circuit",
+        "src/gen/_core/_noise.py:NoiseModel"
+      ],
+      "naming_rules": "Parameterized source factory; style={surface_code,superdense_color_code,midout_color_code}_{X,Z}, diameter, rounds, noise_strength. No upstream filename parsing is required.",
+      "references": [
+        {
+          "id": "arxiv:2312.08813",
+          "url": "https://arxiv.org/abs/2312.08813",
+          "title": "New circuits and an open source decoder for the color code",
+          "relation": "implementation_lineage",
+          "evidence": "Author-linked repository includes both selected color schedules and a surface baseline."
+        }
+      ],
+      "provenance_notes": "Observed source snapshot on 2026-12-03; not asserted to be the paper-specific historical revision. Pinned source subset is vendored with only private namespace import edits; see _vendor/UPSTREAM.json."
+    },
+    {
+      "id": "gong",
+      "name": "SlidingWindowDecoder BB generators",
+      "url": "https://github.com/gongaa/SlidingWindowDecoder",
+      "revision": "05d6b1f478f2b044effdc7477278647dfb99db07",
+      "revision_kind": "git_commit",
+      "license": "MIT",
+      "license_file": "licenses/gong-LICENSE.txt",
+      "entrypoints": [
+        "src/codes_q.py:create_bivariate_bicycle_codes",
+        "src/build_circuit.py:build_circuit",
+        "IBM.ipynb"
+      ],
+      "naming_rules": "Named code instances map to the exact polynomial exponent lists in IBM.ipynb; p and num_repeat are source parameters.",
+      "references": [
+        {
+          "id": "arxiv:2403.18901",
+          "url": "https://arxiv.org/abs/2403.18901",
+          "title": "Toward Low-latency Iterative Decoding of QLDPC Codes Under Circuit-Level Noise",
+          "relation": "implementation_lineage",
+          "evidence": "Author repository supplies build_circuit and IBM.ipynb with the named BB constructions."
+        }
+      ],
+      "provenance_notes": "Observed source snapshot on 2026-12-03; not asserted to be the paper-specific historical revision. Pinned source subset is vendored with only private namespace import edits; see _vendor/UPSTREAM.json."
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Ising-Decoding color memory generator",
+      "url": "https://github.com/NVIDIA/Ising-Decoding",
+      "revision": "8eaf5797cf578e770af631ca422f79dc2d71a6ca",
+      "revision_kind": "git_commit",
+      "license": "Apache-2.0",
+      "license_file": "licenses/nvidia-LICENSE.txt",
+      "entrypoints": [
+        "code/qec/color_code/memory_circuit.py:MemoryCircuit",
+        "code/qec/color_code/color_code.py:ColorCode"
+      ],
+      "naming_rules": "Parameterized MemoryCircuit; schedule nearest-neighbor or long-range. Public rounds map to n_rounds including preparation and terminal extraction cycles.",
+      "references": [
+        {
+          "id": "arxiv:2607.10058",
+          "url": "https://arxiv.org/abs/2607.10058",
+          "title": "Fast and accurate AI-based pre-decoders for color codes",
+          "relation": "implementation_lineage",
+          "evidence": "Paper links the NVIDIA generator; this record pins a later observed snapshot and explicit scalar-noise settings."
+        }
+      ],
+      "provenance_notes": "Observed source snapshot on 2026-12-03; not asserted to be the paper-specific historical revision. Pinned source subset is vendored with only private namespace import edits; see _vendor/UPSTREAM.json."
+    },
+    {
+      "id": "color_code_stim",
+      "name": "color-code-stim superdense graph and circuit builders",
+      "url": "https://github.com/seokhyung-lee/color-code-stim",
+      "revision": "0eb35935c1e5ff30ba3db9def30a9d35bca2f16d",
+      "revision_kind": "git_commit",
+      "license": "MIT",
+      "license_file": "licenses/color_code_stim-LICENSE.txt",
+      "entrypoints": [
+        "src/color_code_stim/graph_builder.py:TannerGraphBuilder",
+        "src/color_code_stim/circuit_builder.py:CircuitBuilder.build",
+        "src/color_code_stim/noise_model.py:NoiseModel.uniform_circuit_noise"
+      ],
+      "naming_rules": "Parameterized triangular memory, superdense_circuit=True, cnot_schedule=superdense_default. The graph/noise/builder sequence matches the source facade.",
+      "references": [
+        {
+          "id": "arxiv:2610.35735",
+          "url": "https://arxiv.org/abs/2610.35735",
+          "title": "Decoding with alternating weighted graph sparsification for quantum low-density parity-check codes",
+          "relation": "implementation_lineage",
+          "evidence": "Appendix A names color-code-stim for superdense circuit generation; exact historical arguments and commit are not supplied."
+        }
+      ],
+      "provenance_notes": "Observed source snapshot on 2026-12-03; not asserted to be the paper-specific historical revision. Pinned source subset is vendored with only private namespace import edits; see _vendor/UPSTREAM.json."
+    },
+    {
+      "id": "blue",
+      "name": "Blue et al. BB generator (reference only)",
+      "url": "https://github.com/jblue1/ml_bb_decoding",
+      "revision": "c6c97a9e23918fe561c54e916ebadd396897c728",
+      "revision_kind": "git_commit",
+      "license": "NOASSERTION",
+      "license_file": null,
+      "entrypoints": [
+        "circuit_gen.py:get_72_12_6_code",
+        "circuit_gen.py:get_144_12_12_code",
+        "circuit_gen.py:Code.create_syndrome_measurement_circuit"
+      ],
+      "naming_rules": "Author generator entrypoints for BB72 and BB144; not executed or redistributed by this catalog.",
+      "references": [
+        {
+          "id": "arxiv:2504.13043",
+          "url": "https://arxiv.org/abs/2504.13043",
+          "title": "Machine Learning Decoding of Circuit-Level Noise for Bivariate Bicycle Codes",
+          "relation": "implementation_lineage",
+          "evidence": "Author repository supplies circuit_gen.py and the paper figure notebook."
+        }
+      ],
+      "provenance_notes": "Observed source snapshot on 2026-12-03; not asserted to be the paper-specific historical revision. No redistribution license was found in the pinned repository tree. Reference only; code is not included."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "surface/rotated/clorco-uniform-cx",
+      "revision": "1",
+      "title": "clorco surface with uniform noise and CX gates",
+      "description": "Pinned source-native circuit generator with explicitly selected noise and physical-gate compilation.",
+      "family": "surface",
+      "extraction": "fixed_css_zn",
+      "source_id": "clorco",
+      "kind": "generator",
+      "provider": "clorco",
+      "provider_config": {
+        "style": "surface_code",
+        "noise_model": "uniform",
+        "convert_to_cz": false,
+        "rounds_multiplier": 1
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "surface",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full syndrome extraction cycle",
+        "boundary_protocol": "Source native initialization and data measurement; source noise model is applied without boundary rewrites."
+      },
+      "noise": {
+        "id": "clorco_uniform",
+        "level": "circuit",
+        "definition": "Source gen.NoiseModel.uniform_depolarizing(p): one- and two-qubit depolarization p, idle p, reset/result flips p, and source non-demolition measurement rules."
+      },
+      "references": [
+        {
+          "id": "arxiv:2312.08813",
+          "url": "https://arxiv.org/abs/2312.08813",
+          "title": "New circuits and an open source decoder for the color code",
+          "relation": "implementation_lineage",
+          "evidence": "Author-linked repository includes both selected color schedules and a surface baseline."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "n_definition": "data qubits excluding dedicated syndrome ancillas"
+      }
+    },
+    {
+      "id": "surface/rotated/clorco-si1000-cz",
+      "revision": "1",
+      "title": "clorco surface with si1000 noise and CZ gates",
+      "description": "Pinned source-native circuit generator with explicitly selected noise and physical-gate compilation.",
+      "family": "surface",
+      "extraction": "fixed_css_zn",
+      "source_id": "clorco",
+      "kind": "generator",
+      "provider": "clorco",
+      "provider_config": {
+        "style": "surface_code",
+        "noise_model": "si1000",
+        "convert_to_cz": true,
+        "rounds_multiplier": 1
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "surface",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full syndrome extraction cycle",
+        "boundary_protocol": "Source native initialization and data measurement; source noise model is applied without boundary rewrites."
+      },
+      "noise": {
+        "id": "clorco_si1000",
+        "level": "circuit",
+        "definition": "Source gen.NoiseModel.si1000(p) after source CZ compilation: two-qubit depolarization p; single-qubit/idle p/10; measurement-result flip 5p; reset flip 2p; additional idle depolarization 2p while waiting for measurement/reset."
+      },
+      "references": [
+        {
+          "id": "arxiv:2312.08813",
+          "url": "https://arxiv.org/abs/2312.08813",
+          "title": "New circuits and an open source decoder for the color code",
+          "relation": "implementation_lineage",
+          "evidence": "Author-linked repository includes both selected color schedules and a surface baseline."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "n_definition": "data qubits excluding dedicated syndrome ancillas"
+      }
+    },
+    {
+      "id": "color/666/clorco-superdense-uniform",
+      "revision": "1",
+      "title": "clorco color666/superdense with uniform noise and CX gates",
+      "description": "Pinned source-native circuit generator with explicitly selected noise and physical-gate compilation.",
+      "family": "color",
+      "extraction": "superdense",
+      "source_id": "clorco",
+      "kind": "generator",
+      "provider": "clorco",
+      "provider_config": {
+        "style": "superdense_color_code",
+        "noise_model": "uniform",
+        "convert_to_cz": false,
+        "rounds_multiplier": 1
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full syndrome extraction cycle",
+        "boundary_protocol": "Source native initialization and data measurement; source noise model is applied without boundary rewrites."
+      },
+      "noise": {
+        "id": "clorco_uniform",
+        "level": "circuit",
+        "definition": "Source gen.NoiseModel.uniform_depolarizing(p): one- and two-qubit depolarization p, idle p, reset/result flips p, and source non-demolition measurement rules."
+      },
+      "references": [
+        {
+          "id": "arxiv:2312.08813",
+          "url": "https://arxiv.org/abs/2312.08813",
+          "title": "New circuits and an open source decoder for the color code",
+          "relation": "implementation_lineage",
+          "evidence": "Author-linked repository includes both selected color schedules and a surface baseline."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "n_definition": "data qubits excluding dedicated syndrome ancillas"
+      }
+    },
+    {
+      "id": "color/666/clorco-superdense-si1000",
+      "revision": "1",
+      "title": "clorco color666/superdense with si1000 noise and CZ gates",
+      "description": "Pinned source-native circuit generator with explicitly selected noise and physical-gate compilation.",
+      "family": "color",
+      "extraction": "superdense",
+      "source_id": "clorco",
+      "kind": "generator",
+      "provider": "clorco",
+      "provider_config": {
+        "style": "superdense_color_code",
+        "noise_model": "si1000",
+        "convert_to_cz": true,
+        "rounds_multiplier": 1
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full syndrome extraction cycle",
+        "boundary_protocol": "Source native initialization and data measurement; source noise model is applied without boundary rewrites."
+      },
+      "noise": {
+        "id": "clorco_si1000",
+        "level": "circuit",
+        "definition": "Source gen.NoiseModel.si1000(p) after source CZ compilation: two-qubit depolarization p; single-qubit/idle p/10; measurement-result flip 5p; reset flip 2p; additional idle depolarization 2p while waiting for measurement/reset."
+      },
+      "references": [
+        {
+          "id": "arxiv:2312.08813",
+          "url": "https://arxiv.org/abs/2312.08813",
+          "title": "New circuits and an open source decoder for the color code",
+          "relation": "implementation_lineage",
+          "evidence": "Author-linked repository includes both selected color schedules and a surface baseline."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "n_definition": "data qubits excluding dedicated syndrome ancillas"
+      }
+    },
+    {
+      "id": "color/666/clorco-middle-out-uniform",
+      "revision": "1",
+      "title": "clorco color666/midout with uniform noise and CX gates",
+      "description": "Pinned source-native circuit generator. Middle-out uses the expanded 6.6.6 geometry with boundary spurs; static data/ancilla roles are not assumed.",
+      "family": "color",
+      "extraction": "middle_out",
+      "source_id": "clorco",
+      "kind": "generator",
+      "provider": "clorco",
+      "provider_config": {
+        "style": "midout_color_code",
+        "noise_model": "uniform",
+        "convert_to_cz": false,
+        "rounds_multiplier": 2
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full X/Z syndrome cycle; two source alternating half cycles",
+        "boundary_protocol": "Source native initialization and data measurement; source noise model is applied without boundary rewrites."
+      },
+      "noise": {
+        "id": "clorco_uniform",
+        "level": "circuit",
+        "definition": "Source gen.NoiseModel.uniform_depolarizing(p): one- and two-qubit depolarization p, idle p, reset/result flips p, and source non-demolition measurement rules."
+      },
+      "references": [
+        {
+          "id": "arxiv:2312.08813",
+          "url": "https://arxiv.org/abs/2312.08813",
+          "title": "New circuits and an open source decoder for the color code",
+          "relation": "implementation_lineage",
+          "evidence": "Author-linked repository includes both selected color schedules and a surface baseline."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "n_definition": "expanded-code data qubits, including midout boundary spurs"
+      }
+    },
+    {
+      "id": "color/666/clorco-middle-out-si1000",
+      "revision": "1",
+      "title": "clorco color666/midout with si1000 noise and CZ gates",
+      "description": "Pinned source-native circuit generator. Middle-out uses the expanded 6.6.6 geometry with boundary spurs; static data/ancilla roles are not assumed.",
+      "family": "color",
+      "extraction": "middle_out",
+      "source_id": "clorco",
+      "kind": "generator",
+      "provider": "clorco",
+      "provider_config": {
+        "style": "midout_color_code",
+        "noise_model": "si1000",
+        "convert_to_cz": true,
+        "rounds_multiplier": 2
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full X/Z syndrome cycle; two source alternating half cycles",
+        "boundary_protocol": "Source native initialization and data measurement; source noise model is applied without boundary rewrites."
+      },
+      "noise": {
+        "id": "clorco_si1000",
+        "level": "circuit",
+        "definition": "Source gen.NoiseModel.si1000(p) after source CZ compilation: two-qubit depolarization p; single-qubit/idle p/10; measurement-result flip 5p; reset flip 2p; additional idle depolarization 2p while waiting for measurement/reset."
+      },
+      "references": [
+        {
+          "id": "arxiv:2312.08813",
+          "url": "https://arxiv.org/abs/2312.08813",
+          "title": "New circuits and an open source decoder for the color code",
+          "relation": "implementation_lineage",
+          "evidence": "Author-linked repository includes both selected color schedules and a surface baseline."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "n_definition": "expanded-code data qubits, including midout boundary spurs"
+      }
+    },
+    {
+      "id": "bb/bravyi/gong-uniform",
+      "revision": "1",
+      "title": "Gong BB memory with basis-detectors",
+      "description": "Named IBM.ipynb polynomial constructions bb72=[[72,12,6]], bb144=[[144,12,12]], bb288=[[288,12,18]]. Detector layers retain only checks matching the memory basis.",
+      "family": "bb",
+      "extraction": "bravyi_interleaved",
+      "source_id": "gong",
+      "kind": "generator",
+      "provider": "gong",
+      "provider_config": {
+        "use_both": false,
+        "hzh": false
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "code_instance": {
+            "type": "string",
+            "enum": [
+              "bb72",
+              "bb144",
+              "bb288"
+            ],
+            "default": "bb72"
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "code_instance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "bb",
+        "k": 12
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full X/Z syndrome extraction cycle (num_repeat)",
+        "boundary_protocol": "Source state initialization, basis-matched first detector layer, repeated checks, and noiseless final data readout."
+      },
+      "noise": {
+        "id": "gong_source_uniform",
+        "level": "circuit",
+        "definition": "Source build_circuit sets Clifford depolarization, reset flip, measurement flip, and listed data-idle depolarization probabilities to p; exact placement is preserved. HZH=False uses source native MRX. Final data readout is noiseless."
+      },
+      "references": [
+        {
+          "id": "arxiv:2403.18901",
+          "url": "https://arxiv.org/abs/2403.18901",
+          "title": "Toward Low-latency Iterative Decoding of QLDPC Codes Under Circuit-Level Noise",
+          "relation": "implementation_lineage",
+          "evidence": "Author repository supplies build_circuit and IBM.ipynb with the named BB constructions."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "code_instances": {
+          "bb72": {
+            "n": 72,
+            "k": 12,
+            "d": 6,
+            "l": 6,
+            "m": 6,
+            "A_x_pows": [
+              3
+            ],
+            "A_y_pows": [
+              1,
+              2
+            ],
+            "B_x_pows": [
+              1,
+              2
+            ],
+            "B_y_pows": [
+              3
+            ]
+          },
+          "bb144": {
+            "n": 144,
+            "k": 12,
+            "d": 12,
+            "l": 12,
+            "m": 6,
+            "A_x_pows": [
+              3
+            ],
+            "A_y_pows": [
+              1,
+              2
+            ],
+            "B_x_pows": [
+              1,
+              2
+            ],
+            "B_y_pows": [
+              3
+            ]
+          },
+          "bb288": {
+            "n": 288,
+            "k": 12,
+            "d": 18,
+            "l": 12,
+            "m": 12,
+            "A_x_pows": [
+              3
+            ],
+            "A_y_pows": [
+              2,
+              7
+            ],
+            "B_x_pows": [
+              1,
+              2
+            ],
+            "B_y_pows": [
+              3
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "bb/bravyi/gong-uniform-all-detectors",
+      "revision": "1",
+      "title": "Gong BB memory with all-detectors",
+      "description": "Named IBM.ipynb polynomial constructions bb72=[[72,12,6]], bb144=[[144,12,12]], bb288=[[288,12,18]]. Interior detector layers include both X and Z checks.",
+      "family": "bb",
+      "extraction": "bravyi_interleaved",
+      "source_id": "gong",
+      "kind": "generator",
+      "provider": "gong",
+      "provider_config": {
+        "use_both": true,
+        "hzh": false
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "code_instance": {
+            "type": "string",
+            "enum": [
+              "bb72",
+              "bb144",
+              "bb288"
+            ],
+            "default": "bb72"
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "code_instance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "bb",
+        "k": 12
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full X/Z syndrome extraction cycle (num_repeat)",
+        "boundary_protocol": "Source state initialization, basis-matched first detector layer, repeated checks, and noiseless final data readout."
+      },
+      "noise": {
+        "id": "gong_source_uniform",
+        "level": "circuit",
+        "definition": "Source build_circuit sets Clifford depolarization, reset flip, measurement flip, and listed data-idle depolarization probabilities to p; exact placement is preserved. HZH=False uses source native MRX. Final data readout is noiseless."
+      },
+      "references": [
+        {
+          "id": "arxiv:2403.18901",
+          "url": "https://arxiv.org/abs/2403.18901",
+          "title": "Toward Low-latency Iterative Decoding of QLDPC Codes Under Circuit-Level Noise",
+          "relation": "implementation_lineage",
+          "evidence": "Author repository supplies build_circuit and IBM.ipynb with the named BB constructions."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {
+        "code_instances": {
+          "bb72": {
+            "n": 72,
+            "k": 12,
+            "d": 6,
+            "l": 6,
+            "m": 6,
+            "A_x_pows": [
+              3
+            ],
+            "A_y_pows": [
+              1,
+              2
+            ],
+            "B_x_pows": [
+              1,
+              2
+            ],
+            "B_y_pows": [
+              3
+            ]
+          },
+          "bb144": {
+            "n": 144,
+            "k": 12,
+            "d": 12,
+            "l": 12,
+            "m": 6,
+            "A_x_pows": [
+              3
+            ],
+            "A_y_pows": [
+              1,
+              2
+            ],
+            "B_x_pows": [
+              1,
+              2
+            ],
+            "B_y_pows": [
+              3
+            ]
+          },
+          "bb288": {
+            "n": 288,
+            "k": 12,
+            "d": 18,
+            "l": 12,
+            "m": 12,
+            "A_x_pows": [
+              3
+            ],
+            "A_y_pows": [
+              2,
+              7
+            ],
+            "B_x_pows": [
+              1,
+              2
+            ],
+            "B_y_pows": [
+              3
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "color/666/nvidia-superdense-nearest-neighbor",
+      "revision": "1",
+      "title": "NVIDIA superdense nearest-neighbor",
+      "description": "Own NVIDIA implementation with explicit schedule and scalar noise settings. The pinned source snapshot is not identified as the paper's numerical-run revision.",
+      "family": "color",
+      "extraction": "superdense_modified_boundary",
+      "source_id": "nvidia",
+      "kind": "generator",
+      "provider": "nvidia",
+      "provider_config": {
+        "schedule": "nearest-neighbor",
+        "add_boundary_detectors": true
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full extraction cycles including state preparation and terminal logical-measurement cycles",
+        "boundary_protocol": "n_rounds includes first state-preparation and last terminal cycle; bulk repeat count is rounds-2. noisy_init=True, noisy_meas=False, add_boundary_detectors=True; source final-boundary noise placement is preserved."
+      },
+      "noise": {
+        "id": "nvidia_scalar_uniform",
+        "level": "circuit",
+        "definition": "Source scalar constructor idle_error=sqgate_error=tqgate_error=spam_error=p; noise_model=None, gidney_style_noise=False. Source preparation/measurement flip probabilities are derived by its scalar noise implementation (including 2p/3 factors); p is not asserted equivalent to another provider's parameter."
+      },
+      "references": [
+        {
+          "id": "arxiv:2607.10058",
+          "url": "https://arxiv.org/abs/2607.10058",
+          "title": "Fast and accurate AI-based pre-decoders for color codes",
+          "relation": "implementation_lineage",
+          "evidence": "Paper links the NVIDIA generator; this record pins a later observed snapshot and explicit scalar-noise settings."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {}
+    },
+    {
+      "id": "color/666/nvidia-superdense-long-range",
+      "revision": "1",
+      "title": "NVIDIA superdense long-range",
+      "description": "Own NVIDIA implementation with explicit schedule and scalar noise settings. The pinned source snapshot is not identified as the paper's numerical-run revision. Z memory only: X memory fails source detector validation during feedback inlining and is excluded without changing source circuit logic.",
+      "family": "color",
+      "extraction": "superdense_modified_boundary",
+      "source_id": "nvidia",
+      "kind": "generator",
+      "provider": "nvidia",
+      "provider_config": {
+        "schedule": "long-range",
+        "add_boundary_detectors": true
+      },
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full extraction cycles including state preparation and terminal logical-measurement cycles",
+        "boundary_protocol": "n_rounds includes first state-preparation and last terminal cycle; bulk repeat count is rounds-2. noisy_init=True, noisy_meas=False, add_boundary_detectors=True; source final-boundary noise placement is preserved."
+      },
+      "noise": {
+        "id": "nvidia_scalar_uniform",
+        "level": "circuit",
+        "definition": "Source scalar constructor idle_error=sqgate_error=tqgate_error=spam_error=p; noise_model=None, gidney_style_noise=False. Source preparation/measurement flip probabilities are derived by its scalar noise implementation (including 2p/3 factors); p is not asserted equivalent to another provider's parameter."
+      },
+      "references": [
+        {
+          "id": "arxiv:2607.10058",
+          "url": "https://arxiv.org/abs/2607.10058",
+          "title": "Fast and accurate AI-based pre-decoders for color codes",
+          "relation": "implementation_lineage",
+          "evidence": "Paper links the NVIDIA generator; this record pins a later observed snapshot and explicit scalar-noise settings."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {}
+    },
+    {
+      "id": "color/666/color-code-stim-superdense",
+      "revision": "1",
+      "title": "color-code-stim triangular superdense memory",
+      "description": "TannerGraphBuilder and CircuitBuilder reproduce the source facade's triangular superdense_default generation sequence; decoder and plotting modules are not imported.",
+      "family": "color",
+      "extraction": "superdense",
+      "source_id": "color_code_stim",
+      "kind": "generator",
+      "provider": "color_code_stim",
+      "provider_config": {},
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10000,
+            "default": 3,
+            "description": "Catalog v0.0.0 domain; source-specific cycle definition is recorded in experiment.round_unit."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Catalog v0.0.0 benchmark domain; this is not an upstream mathematical limit."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 31,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Catalog v0.0.0 supports odd requested distance labels 3..31; representative values are covered by regression tests."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full syndrome extraction cycle",
+        "boundary_protocol": "Triangular source memory with noisy initialization, noisy final logical measurement, and noisy first extraction."
+      },
+      "noise": {
+        "id": "color_code_stim_uniform_circuit",
+        "level": "circuit",
+        "definition": "Source NoiseModel.uniform_circuit_noise(p): reset/meas/cnot/idle=p, bitflip/depol/initial_data_qubit_depol/depol1_after_cnot=0; per-operation reset/measurement/idle fields inherit p. All perfect-boundary options are False."
+      },
+      "references": [
+        {
+          "id": "arxiv:2610.35735",
+          "url": "https://arxiv.org/abs/2610.35735",
+          "title": "Decoding with alternating weighted graph sparsification for quantum low-density parity-check codes",
+          "relation": "implementation_lineage",
+          "evidence": "Appendix A names color-code-stim for superdense circuit generation; exact historical arguments and commit are not supplied."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "Namespace-only import edits to upstream Python sources; circuit generation logic is unchanged."
+      ],
+      "extensions": {}
+    },
+    {
+      "id": "bb/bravyi/blue-reference",
+      "revision": "1",
+      "title": "Blue et al. BB72/BB144 generator reference",
+      "description": "Audited source location retained for provenance. The repository has no identified redistribution license, so this release includes neither its code nor an executable wrapper.",
+      "family": "bb",
+      "extraction": "author_bb_extraction",
+      "source_id": "blue",
+      "kind": "reference",
+      "parameter_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "source-specific noisy rounds",
+        "boundary_protocol": "Author uses noiseless syndrome rounds before and after noisy rounds; exact argument contract not implemented."
+      },
+      "noise": {
+        "id": "blue_source_uniform",
+        "level": "circuit",
+        "definition": "Author circuit-level noise; this record does not materialize it."
+      },
+      "references": [
+        {
+          "id": "arxiv:2504.13043",
+          "url": "https://arxiv.org/abs/2504.13043",
+          "title": "Machine Learning Decoding of Circuit-Level Noise for Bivariate Bicycle Codes",
+          "relation": "implementation_lineage",
+          "evidence": "Author repository supplies circuit_gen.py and the paper figure notebook."
+        }
+      ],
+      "validation_profile": "parse_and_structure",
+      "paper_protocol_status": "reference_only",
+      "unavailable_reason": "No license found in the pinned source tree; no code redistribution or executable adapter in v0.0.0."
+    }
+  ]
+}

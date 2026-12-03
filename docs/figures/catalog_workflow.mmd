@@ -1,0 +1,8 @@
+flowchart TD
+    A["Recipe ID, parameters, catalog snapshot"] --> B["Resolve request"]
+    B --> G["Generator provider"]
+    B --> F["Artifact provider"]
+    G --> V["Validate circuit and metadata"]
+    F --> V
+    V --> C["CircuitBundle: Stim circuit and metadata"]
+    C --> R["Simulator: views, DEMs, sampling, decoding"]

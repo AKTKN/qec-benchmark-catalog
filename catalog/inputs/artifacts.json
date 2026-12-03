@@ -1,0 +1,4512 @@
+{
+  "schema": "source-ingestion-v1",
+  "snapshot_date": "2026-12-03",
+  "sources": [
+    {
+      "repository": "quantumlib/tesseract-decoder",
+      "revision": "e93559ae8cd6d1679acc9812805ab4f8ed564a9b",
+      "license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "naming_rules": "Comma-separated r,d,p,noise,c,q,gates fields; BB nkd contains a bracketed triple and polynomial fields. Treat the complete path as opaque after ingestion.",
+      "provenance_notes": "Published Stim artifacts. Their upstream circuit generator is not identified. This inspected source commit is not asserted to be the historical paper commit.",
+      "license_file": "licenses/tesseract-LICENSE.txt",
+      "id": "tesseract",
+      "papers": [
+        {
+          "id": "arxiv:2503.10988",
+          "url": "https://arxiv.org/abs/2503.10988",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "repository_url": "https://github.com/quantumlib/tesseract-decoder"
+    },
+    {
+      "repository": "trmue/relay",
+      "revision": "5eb5b8fc61b2169066962ef90e4a6826024b5565",
+      "license": "Apache-2.0",
+      "license_path": "LICENSE.txt",
+      "naming_rules": "Comma-separated circuit,distance,rounds,error_rate,noise_model,basis fields; BB circuit names encode n,k,d and memory basis. basis=CX describes physical gates, not memory basis.",
+      "provenance_notes": "Published Stim artifacts from the paper-linked repository. The original generating module is not identified; do not attribute these bytes to Gong based on a common schedule.",
+      "license_file": "licenses/relay-LICENSE.txt",
+      "id": "relay",
+      "papers": [
+        {
+          "id": "arxiv:2506.01779",
+          "url": "https://arxiv.org/abs/2506.01779",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "repository_url": "https://github.com/trmue/relay"
+    },
+    {
+      "repository": "oscarhiggott/PyMatching",
+      "revision": "6f63b2b9474ba0fa7e511fe52bffdce858a06984",
+      "license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "naming_rules": "benchmarks/surface_codes/<collection>/surface_code_rotated_memory_x_<distance>_<p>.stim. This snapshot selects only the both_bases collections.",
+      "provenance_notes": "Sparse Blossom benchmark artifacts. The upstream benchmark README gives Stim regeneration commands with r=d and all four generator noise probabilities set to p.",
+      "license_file": "licenses/pymatching-LICENSE.txt",
+      "id": "pymatching",
+      "papers": [
+        {
+          "id": "arxiv:2303.15933",
+          "url": "https://arxiv.org/abs/2303.15933",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "repository_url": "https://github.com/oscarhiggott/PyMatching"
+    },
+    {
+      "repository": "ionq-publications/BeamSearchDecoder",
+      "revision": "5100dc0520672ed2c5b3801f02e62eeb88bd3613",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_path": "LICENSE",
+      "naming_rules": "StimCircuit/BB[[n,k,d]],memory_<X|Z>,error_rate=<p>,syndrome_rounds=<r>.stim",
+      "provenance_notes": "Published original files. Noncommercial share-alike license retained. Remote-only in the distributable package; fetching these artifacts is subject to the source license.",
+      "license_file": "licenses/beamsearch-LICENSE.txt",
+      "id": "beamsearch",
+      "papers": [
+        {
+          "id": "arxiv:2512.07057",
+          "url": "https://arxiv.org/abs/2512.07057",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "repository_url": "https://github.com/ionq-publications/BeamSearchDecoder"
+    },
+    {
+      "repository": null,
+      "revision": "zenodo:14238944",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "naming_rules": "google_superdense_color_code_d3_d5/<dataset>/<patch>/<X|Z>/r<two-digit-rounds>/circuit_noisy_si1000.stim. Distance-three patches have location suffixes, e.g. d3_west.",
+      "provenance_notes": "Hardware-deformed superdense memory circuits in the published Google dataset. Synthetic SI1000 circuits are used in numerical decoding and network pretraining. Patch and dataset identity are retained. No arbitrary-distance generator is claimed.",
+      "id": "google",
+      "papers": [
+        {
+          "id": "arxiv:2412.14256",
+          "url": "https://arxiv.org/abs/2412.14256",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "repository_url": "https://zenodo.org/records/14238944",
+      "license_file": "licenses/google-CC-BY-4.0.txt",
+      "title": "Data for \"Scaling and logic in the color code on a superconducting quantum processor\"",
+      "creators": [
+        "Google Quantum AI"
+      ],
+      "dataset_version": "1.0.0",
+      "publication_date": "2024-12-22",
+      "doi": "10.5281/zenodo.14238944",
+      "license_copy_source": "https://github.com/spdx/license-list-data/blob/main/text/CC-BY-4.0.txt"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "bb/bravyi/tesseract-si1000",
+      "revision": "1",
+      "title": "Tesseract bravyi-cz si1000 reference circuits",
+      "family": "bb",
+      "extraction": "bravyi-cz",
+      "noise_model": "si1000",
+      "source_id": "tesseract",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of tesseract bb memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2503.10988",
+          "url": "https://arxiv.org/abs/2503.10988",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "tesseract-bb-bravyi-cz-si1000-code_instancebb144-rounds12-memory_basisx-p0.001",
+          "parameters": {
+            "code_instance": "bb144",
+            "rounds": 12,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/bivariatebicyclecodes/r=12,d=12,p=0.001,noise=si1000,c=bivariate_bicycle_X,nkd=[[144,12,12]],q=288,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim",
+          "sha256": "0fb85d45348b399f6ea71f289992559edc059213c7f2bd8ccafeb48efe4decb2",
+          "size_bytes": 76502,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/bivariatebicyclecodes/r%3D12%2Cd%3D12%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dbivariate_bicycle_X%2Cnkd%3D%5B%5B144%2C12%2C12%5D%5D%2Cq%3D288%2Ciscolored%3DTrue%2CA_poly%3Dx%5E3%2By%2By%5E2%2CB_poly%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 144,
+              "k": 12,
+              "d": 12,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 12,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 288,
+              "num_detectors": 1728,
+              "num_observables": 12,
+              "num_measurements": 1872,
+              "num_ticks": 156
+            }
+          },
+          "source_blob_sha1": "121ef7681baeddeaa8820568514c9e7adbff1b80",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-bb-bravyi-cz-si1000-code_instancebb144-rounds12-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-bb-bravyi-cz-si1000-code_instancebb144-rounds12-memory_basisz-p0.001",
+          "parameters": {
+            "code_instance": "bb144",
+            "rounds": 12,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/bivariatebicyclecodes/r=12,d=12,p=0.001,noise=si1000,c=bivariate_bicycle_Z,nkd=[[144,12,12]],q=288,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim",
+          "sha256": "9df52f6c08fba11f3ac049537e762d97f4dfc0d9fcc9c3b0ce9a5b7967d541df",
+          "size_bytes": 75647,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/bivariatebicyclecodes/r%3D12%2Cd%3D12%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dbivariate_bicycle_Z%2Cnkd%3D%5B%5B144%2C12%2C12%5D%5D%2Cq%3D288%2Ciscolored%3DTrue%2CA_poly%3Dx%5E3%2By%2By%5E2%2CB_poly%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 144,
+              "k": 12,
+              "d": 12,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 12,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 288,
+              "num_detectors": 1728,
+              "num_observables": 12,
+              "num_measurements": 1872,
+              "num_ticks": 156
+            }
+          },
+          "source_blob_sha1": "6a2b68fdf5b3f47fb614f9cf82008b80da4faa10",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-bb-bravyi-cz-si1000-code_instancebb144-rounds12-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-bb-bravyi-cz-si1000-code_instancebb288-rounds18-memory_basisx-p0.001",
+          "parameters": {
+            "code_instance": "bb288",
+            "rounds": 18,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/bivariatebicyclecodes/r=18,d=18,p=0.001,noise=si1000,c=bivariate_bicycle_X,nkd=[[288,12,18]],q=576,iscolored=True,A_poly=x^3+y^2+y^7,B_poly=y^3+x+x^2.stim",
+          "sha256": "1865c049d8414c9644eb85b5ff4e6d1c12858261d9ac62ee60ef885c8e64832e",
+          "size_bytes": 159758,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/bivariatebicyclecodes/r%3D18%2Cd%3D18%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dbivariate_bicycle_X%2Cnkd%3D%5B%5B288%2C12%2C18%5D%5D%2Cq%3D576%2Ciscolored%3DTrue%2CA_poly%3Dx%5E3%2By%5E2%2By%5E7%2CB_poly%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 288,
+              "k": 12,
+              "d": 18,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 18,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 576,
+              "num_detectors": 5184,
+              "num_observables": 12,
+              "num_measurements": 5472,
+              "num_ticks": 234
+            }
+          },
+          "source_blob_sha1": "898c7e4febb8c8009fb337a62f839dfd0ccccbc1",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-bb-bravyi-cz-si1000-code_instancebb288-rounds18-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-bb-bravyi-cz-si1000-code_instancebb288-rounds18-memory_basisz-p0.001",
+          "parameters": {
+            "code_instance": "bb288",
+            "rounds": 18,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/bivariatebicyclecodes/r=18,d=18,p=0.001,noise=si1000,c=bivariate_bicycle_Z,nkd=[[288,12,18]],q=576,iscolored=True,A_poly=x^3+y^2+y^7,B_poly=y^3+x+x^2.stim",
+          "sha256": "f084bca52464ec343e5732fcf9e674766800360bbeb411c82884aa16933d404b",
+          "size_bytes": 155765,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/bivariatebicyclecodes/r%3D18%2Cd%3D18%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dbivariate_bicycle_Z%2Cnkd%3D%5B%5B288%2C12%2C18%5D%5D%2Cq%3D576%2Ciscolored%3DTrue%2CA_poly%3Dx%5E3%2By%5E2%2By%5E7%2CB_poly%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 288,
+              "k": 12,
+              "d": 18,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 18,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 576,
+              "num_detectors": 5184,
+              "num_observables": 12,
+              "num_measurements": 5472,
+              "num_ticks": 234
+            }
+          },
+          "source_blob_sha1": "81eb05bd5580b89a78bef31611b637594dc43cbc",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-bb-bravyi-cz-si1000-code_instancebb288-rounds18-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-bb-bravyi-cz-si1000-code_instancebb72-rounds6-memory_basisx-p0.001",
+          "parameters": {
+            "code_instance": "bb72",
+            "rounds": 6,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/bivariatebicyclecodes/r=6,d=6,p=0.001,noise=si1000,c=bivariate_bicycle_X,nkd=[[72,12,6]],q=144,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim",
+          "sha256": "f21c1395413338c305e8592b64c93505de8c5392f7b07edfe71107ca4d247333",
+          "size_bytes": 36383,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/bivariatebicyclecodes/r%3D6%2Cd%3D6%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dbivariate_bicycle_X%2Cnkd%3D%5B%5B72%2C12%2C6%5D%5D%2Cq%3D144%2Ciscolored%3DTrue%2CA_poly%3Dx%5E3%2By%2By%5E2%2CB_poly%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 72,
+              "k": 12,
+              "d": 6,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 6,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 144,
+              "num_detectors": 432,
+              "num_observables": 12,
+              "num_measurements": 504,
+              "num_ticks": 78
+            }
+          },
+          "source_blob_sha1": "3490f98b0f8e57e430977ef2db5121861b4b6d79",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-bb-bravyi-cz-si1000-code_instancebb72-rounds6-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-bb-bravyi-cz-si1000-code_instancebb72-rounds6-memory_basisz-p0.001",
+          "parameters": {
+            "code_instance": "bb72",
+            "rounds": 6,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/bivariatebicyclecodes/r=6,d=6,p=0.001,noise=si1000,c=bivariate_bicycle_Z,nkd=[[72,12,6]],q=144,iscolored=True,A_poly=x^3+y+y^2,B_poly=y^3+x+x^2.stim",
+          "sha256": "ad8e873640e9df904eda417387a952ddad2084e472c37ce9efd0329f54622c42",
+          "size_bytes": 35700,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/bivariatebicyclecodes/r%3D6%2Cd%3D6%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dbivariate_bicycle_Z%2Cnkd%3D%5B%5B72%2C12%2C6%5D%5D%2Cq%3D144%2Ciscolored%3DTrue%2CA_poly%3Dx%5E3%2By%2By%5E2%2CB_poly%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 72,
+              "k": 12,
+              "d": 6,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 6,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 144,
+              "num_detectors": 432,
+              "num_observables": 12,
+              "num_measurements": 504,
+              "num_ticks": 78
+            }
+          },
+          "source_blob_sha1": "0b2d3a05ef70e2ee3d742bcf6ebd39e8f3803f28",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-bb-bravyi-cz-si1000-code_instancebb72-rounds6-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "color/666/tesseract-middle-out-si1000",
+      "revision": "1",
+      "title": "Tesseract middle-out si1000 reference circuits",
+      "family": "color",
+      "extraction": "middle-out",
+      "noise_model": "si1000",
+      "source_id": "tesseract",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of tesseract color memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2503.10988",
+          "url": "https://arxiv.org/abs/2503.10988",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "tesseract-color-middle-out-si1000-distance3-rounds3-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=si1000,c=midout_color_code_X,q=9,gates=cz.stim",
+          "sha256": "c69023338781a20e2bf40de3a1d6ec9fe68018a09dc6f6053142a9913a965418",
+          "size_bytes": 3882,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dmidout_color_code_X%2Cq%3D9%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 9,
+              "num_detectors": 12,
+              "num_observables": 1,
+              "num_measurements": 17,
+              "num_ticks": 44
+            }
+          },
+          "source_blob_sha1": "46fa5566c7e7cedc9eea09d255e18dd7de1c8c35",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-si1000-distance3-rounds3-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-si1000-distance3-rounds3-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=si1000,c=midout_color_code_Z,q=9,gates=cz.stim",
+          "sha256": "b3fb96c82af5e534ae5b3546fa393332d931f493da627e52a276099cfc29e19f",
+          "size_bytes": 3858,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dmidout_color_code_Z%2Cq%3D9%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 9,
+              "num_detectors": 12,
+              "num_observables": 1,
+              "num_measurements": 17,
+              "num_ticks": 44
+            }
+          },
+          "source_blob_sha1": "d41922e351b4283d6f70c2a1327b2f679a452177",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-si1000-distance3-rounds3-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-si1000-distance5-rounds5-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=si1000,c=midout_color_code_X,q=23,gates=cz.stim",
+          "sha256": "bfe869a68851e914bc8d68c7f5f0342f88ff07a0481a040a230cff5ae1ed99a0",
+          "size_bytes": 13597,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dmidout_color_code_X%2Cq%3D23%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 23,
+              "num_detectors": 55,
+              "num_observables": 1,
+              "num_measurements": 67,
+              "num_ticks": 74
+            }
+          },
+          "source_blob_sha1": "3f445fe1b4463aaf97ed4dc384bf507ec43902f1",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-si1000-distance5-rounds5-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-si1000-distance5-rounds5-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=si1000,c=midout_color_code_Z,q=23,gates=cz.stim",
+          "sha256": "528448daac24552ff4342816c2a07a6cdfa6b393d48b980ae2af297b8733779d",
+          "size_bytes": 13616,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dmidout_color_code_Z%2Cq%3D23%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 23,
+              "num_detectors": 55,
+              "num_observables": 1,
+              "num_measurements": 67,
+              "num_ticks": 74
+            }
+          },
+          "source_blob_sha1": "609d79c238a8ede1fc9900f4b18e9bc29b80ee5d",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-si1000-distance5-rounds5-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-si1000-distance7-rounds7-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=si1000,c=midout_color_code_X,q=43,gates=cz.stim",
+          "sha256": "1729467f3398b0845a65669f707eaaca67c69f951aae6d878ebe72c6bbae2b36",
+          "size_bytes": 24822,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dmidout_color_code_X%2Cq%3D43%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 43,
+              "num_detectors": 147,
+              "num_observables": 1,
+              "num_measurements": 169,
+              "num_ticks": 104
+            }
+          },
+          "source_blob_sha1": "c9b198af9a726c711c1ff2f367526ef588c2fdad",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-si1000-distance7-rounds7-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-si1000-distance7-rounds7-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=si1000,c=midout_color_code_Z,q=43,gates=cz.stim",
+          "sha256": "3bd70df220176ffd2b9144041bb6eedb313c6607f2d328f72a74b8ef34566dc7",
+          "size_bytes": 24808,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dmidout_color_code_Z%2Cq%3D43%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 43,
+              "num_detectors": 147,
+              "num_observables": 1,
+              "num_measurements": 169,
+              "num_ticks": 104
+            }
+          },
+          "source_blob_sha1": "abdd341199a69d097b96fdd1cf645aea8fced7ac",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-si1000-distance7-rounds7-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "color/666/tesseract-superdense-si1000",
+      "revision": "1",
+      "title": "Tesseract superdense si1000 reference circuits",
+      "family": "color",
+      "extraction": "superdense",
+      "noise_model": "si1000",
+      "source_id": "tesseract",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of tesseract color memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2503.10988",
+          "url": "https://arxiv.org/abs/2503.10988",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "tesseract-color-superdense-si1000-distance3-rounds3-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=si1000,c=superdense_color_code_X,q=13,gates=cz.stim",
+          "sha256": "051786ac729e055df75b3efc80705227e75615d78cca0b0de20894daab484fc5",
+          "size_bytes": 5134,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsuperdense_color_code_X%2Cq%3D13%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 13,
+              "num_detectors": 18,
+              "num_observables": 1,
+              "num_measurements": 25,
+              "num_ticks": 44
+            }
+          },
+          "source_blob_sha1": "0175fa57e363bc25de5119586ee5bddf8a2aec95",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-si1000-distance3-rounds3-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-si1000-distance3-rounds3-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=si1000,c=superdense_color_code_Z,q=13,gates=cz.stim",
+          "sha256": "5d28fdbc07254834401431afba285bd2b54b95f262541a3d6cf8db8c8318b57c",
+          "size_bytes": 5133,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsuperdense_color_code_Z%2Cq%3D13%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 13,
+              "num_detectors": 18,
+              "num_observables": 1,
+              "num_measurements": 25,
+              "num_ticks": 44
+            }
+          },
+          "source_blob_sha1": "95a68e9b06ab79bff909cfd343b8d06f929f8498",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-si1000-distance3-rounds3-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-si1000-distance5-rounds5-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=si1000,c=superdense_color_code_X,q=37,gates=cz.stim",
+          "sha256": "f29c5b1c743f1ad56b518b8ac4060c9ace311dc78f3cc83c4f95c9261f9ec8da",
+          "size_bytes": 13493,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsuperdense_color_code_X%2Cq%3D37%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 37,
+              "num_detectors": 90,
+              "num_observables": 1,
+              "num_measurements": 109,
+              "num_ticks": 74
+            }
+          },
+          "source_blob_sha1": "53e6a5f9b08cab28b09ec2e55818232bdfc950de",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-si1000-distance5-rounds5-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-si1000-distance5-rounds5-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=si1000,c=superdense_color_code_Z,q=37,gates=cz.stim",
+          "sha256": "2872c4cffa704321ccf086bb2c5752b73fbc8beba43b1c6a188a3ab7eea1701c",
+          "size_bytes": 13295,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsuperdense_color_code_Z%2Cq%3D37%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 37,
+              "num_detectors": 90,
+              "num_observables": 1,
+              "num_measurements": 109,
+              "num_ticks": 74
+            }
+          },
+          "source_blob_sha1": "4ac2dbea4b04e0d97199093a2aeefde3bcd3f609",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-si1000-distance5-rounds5-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-si1000-distance7-rounds7-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=si1000,c=superdense_color_code_X,q=73,gates=cz.stim",
+          "sha256": "adc311fa3b2d7dee4b93d3151a1a5fef6016e108e05e4bc98bab70a70336d483",
+          "size_bytes": 25798,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsuperdense_color_code_X%2Cq%3D73%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 73,
+              "num_detectors": 252,
+              "num_observables": 1,
+              "num_measurements": 289,
+              "num_ticks": 104
+            }
+          },
+          "source_blob_sha1": "885d5d489ef6b5e36eb05af8dc3db7d47b57755f",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-si1000-distance7-rounds7-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-si1000-distance7-rounds7-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=si1000,c=superdense_color_code_Z,q=73,gates=cz.stim",
+          "sha256": "98b1a1d14ab52a35eab60cdd65984de3cc5c8f3e0c4623bac3c4f4a386a5fdab",
+          "size_bytes": 25269,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsuperdense_color_code_Z%2Cq%3D73%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 73,
+              "num_detectors": 252,
+              "num_observables": 1,
+              "num_measurements": 289,
+              "num_ticks": 104
+            }
+          },
+          "source_blob_sha1": "dafc9e99e00ffaafd84a3e4319e979850b3e076d",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-si1000-distance7-rounds7-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "color/666/tesseract-middle-out-uniform",
+      "revision": "1",
+      "title": "Tesseract middle-out uniform reference circuits",
+      "family": "color",
+      "extraction": "middle-out",
+      "noise_model": "uniform",
+      "source_id": "tesseract",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of tesseract color memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2503.10988",
+          "url": "https://arxiv.org/abs/2503.10988",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "tesseract-color-middle-out-uniform-distance3-rounds3-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=uniform,c=midout_color_code_X,q=9,gates=all.stim",
+          "sha256": "b50217ee0e56f045dc256150952afb4c2d553661ccdb97e1a6b89576006a4b9c",
+          "size_bytes": 2661,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dmidout_color_code_X%2Cq%3D9%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 9,
+              "num_detectors": 12,
+              "num_observables": 1,
+              "num_measurements": 17,
+              "num_ticks": 23
+            }
+          },
+          "source_blob_sha1": "9753e3dad3405e362caedbfcf0e306a93ebd6309",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-uniform-distance3-rounds3-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-uniform-distance3-rounds3-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=uniform,c=midout_color_code_Z,q=9,gates=all.stim",
+          "sha256": "e107f3dace126aaa02c5ccda3ca5ce296b7281f6f8c19b3630f010b11c71dbec",
+          "size_bytes": 2637,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dmidout_color_code_Z%2Cq%3D9%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 9,
+              "num_detectors": 12,
+              "num_observables": 1,
+              "num_measurements": 17,
+              "num_ticks": 23
+            }
+          },
+          "source_blob_sha1": "3391f42128ee8e2174f83efc63aa9ac845383893",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-uniform-distance3-rounds3-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-uniform-distance5-rounds5-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=uniform,c=midout_color_code_X,q=23,gates=all.stim",
+          "sha256": "ee45e7af0d531602771db212c227e5547ed9de58843b08f29f9b8fdeeff0dbe2",
+          "size_bytes": 9007,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dmidout_color_code_X%2Cq%3D23%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 23,
+              "num_detectors": 55,
+              "num_observables": 1,
+              "num_measurements": 67,
+              "num_ticks": 39
+            }
+          },
+          "source_blob_sha1": "ed7f5a7d0b8be5146d0aae107bea2252e821f5a4",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-uniform-distance5-rounds5-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-uniform-distance5-rounds5-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=uniform,c=midout_color_code_Z,q=23,gates=all.stim",
+          "sha256": "b26159de00810984d3111c2d8cc157e79262d813c5b69a67e0a90ea13602603b",
+          "size_bytes": 9026,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dmidout_color_code_Z%2Cq%3D23%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 23,
+              "num_detectors": 55,
+              "num_observables": 1,
+              "num_measurements": 67,
+              "num_ticks": 39
+            }
+          },
+          "source_blob_sha1": "e4ddf93c5e8c9e32245fe7387568d55889824fc7",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-uniform-distance5-rounds5-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-uniform-distance7-rounds7-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=uniform,c=midout_color_code_X,q=43,gates=all.stim",
+          "sha256": "73503d17be713d27f8e3f2bcc4f9f306eb6dd6cff56e35f1c47c91659064ab2f",
+          "size_bytes": 16374,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dmidout_color_code_X%2Cq%3D43%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 43,
+              "num_detectors": 147,
+              "num_observables": 1,
+              "num_measurements": 169,
+              "num_ticks": 55
+            }
+          },
+          "source_blob_sha1": "c8a7cb1f4490e753b87297e71f633a708346e524",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-uniform-distance7-rounds7-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-middle-out-uniform-distance7-rounds7-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=uniform,c=midout_color_code_Z,q=43,gates=all.stim",
+          "sha256": "c5933e63ea334a991bd0e6f3088b28bb40e7ddb44cd6abbbc9d93b488e47acde",
+          "size_bytes": 16360,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dmidout_color_code_Z%2Cq%3D43%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "middle-out",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "rounds is the source file r field; do not equate it with another provider's full X/Z cycle count without its schedule mapping."
+            ],
+            "structure": {
+              "stim_num_qubits": 43,
+              "num_detectors": 147,
+              "num_observables": 1,
+              "num_measurements": 169,
+              "num_ticks": 55
+            }
+          },
+          "source_blob_sha1": "108c31a9af4f5869ff4b81117a8be2bd9b94ad8d",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-middle-out-uniform-distance7-rounds7-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "color/666/tesseract-superdense-uniform",
+      "revision": "1",
+      "title": "Tesseract superdense uniform reference circuits",
+      "family": "color",
+      "extraction": "superdense",
+      "noise_model": "uniform",
+      "source_id": "tesseract",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of tesseract color memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2503.10988",
+          "url": "https://arxiv.org/abs/2503.10988",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "tesseract-color-superdense-uniform-distance3-rounds3-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=uniform,c=superdense_color_code_X,q=13,gates=all.stim",
+          "sha256": "1efbf401ef58fc80c6a097c09ff6ad6e1327d7d183dd260c7a9c04b2d47b82f0",
+          "size_bytes": 3920,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dsuperdense_color_code_X%2Cq%3D13%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 13,
+              "num_detectors": 18,
+              "num_observables": 1,
+              "num_measurements": 25,
+              "num_ticks": 29
+            }
+          },
+          "source_blob_sha1": "7d81a7699961e6c9ceba6fb826e5a7e51b2afc0a",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-uniform-distance3-rounds3-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-uniform-distance3-rounds3-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=3,d=3,p=0.001,noise=uniform,c=superdense_color_code_Z,q=13,gates=all.stim",
+          "sha256": "6f76ac739429eec72a1336701b0ff8b6e81c02e438aafc433e3e20d825733498",
+          "size_bytes": 3951,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dsuperdense_color_code_Z%2Cq%3D13%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 13,
+              "num_detectors": 18,
+              "num_observables": 1,
+              "num_measurements": 25,
+              "num_ticks": 29
+            }
+          },
+          "source_blob_sha1": "a2cbd0bb52f893cf1857d697d6bbd5c71d3b6bb0",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-uniform-distance3-rounds3-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-uniform-distance5-rounds5-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=uniform,c=superdense_color_code_X,q=37,gates=all.stim",
+          "sha256": "30a3f12c1d4e13fe4495c348dd48a9bea5200635f3092ccb0ff575d417adb564",
+          "size_bytes": 10243,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dsuperdense_color_code_X%2Cq%3D37%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 37,
+              "num_detectors": 90,
+              "num_observables": 1,
+              "num_measurements": 109,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "635a217a890399af7cf1c10ef4b896792398a7d0",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-uniform-distance5-rounds5-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-uniform-distance5-rounds5-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=5,d=5,p=0.001,noise=uniform,c=superdense_color_code_Z,q=37,gates=all.stim",
+          "sha256": "a7c40381a2d854718a7aff12e2c7461a85429c681afc96251630df57c02178ce",
+          "size_bytes": 10149,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dsuperdense_color_code_Z%2Cq%3D37%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 37,
+              "num_detectors": 90,
+              "num_observables": 1,
+              "num_measurements": 109,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "c59275821a72c1cf22ea2bab8d32a8f0a4a06a60",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-uniform-distance5-rounds5-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-uniform-distance7-rounds7-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=uniform,c=superdense_color_code_X,q=73,gates=all.stim",
+          "sha256": "39a7cf9eacff968148eb51cf5ed5c2105902b6395a7795f3ee824eaeb7ce4742",
+          "size_bytes": 19632,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dsuperdense_color_code_X%2Cq%3D73%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 73,
+              "num_detectors": 252,
+              "num_observables": 1,
+              "num_measurements": 289,
+              "num_ticks": 69
+            }
+          },
+          "source_blob_sha1": "bc80a3d36c5efe726bcdc693c824e8426849e3fe",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-uniform-distance7-rounds7-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-color-superdense-uniform-distance7-rounds7-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/colorcodes/r=7,d=7,p=0.001,noise=uniform,c=superdense_color_code_Z,q=73,gates=all.stim",
+          "sha256": "86882913081a2a8114e25b1f7d8fa74aa1de98050c672712fc1cca29684ccb51",
+          "size_bytes": 19315,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/colorcodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Duniform%2Cc%3Dsuperdense_color_code_Z%2Cq%3D73%2Cgates%3Dall.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 37,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 73,
+              "num_detectors": 252,
+              "num_observables": 1,
+              "num_measurements": 289,
+              "num_ticks": 69
+            }
+          },
+          "source_blob_sha1": "1f40b5f8456baf4f4e1d4cf6054d1d72de5d686b",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-color-superdense-uniform-distance7-rounds7-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "surface/rotated/tesseract-si1000",
+      "revision": "1",
+      "title": "Tesseract zn-cz si1000 reference circuits",
+      "family": "surface",
+      "extraction": "zn-cz",
+      "noise_model": "si1000",
+      "source_id": "tesseract",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of tesseract surface memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2503.10988",
+          "url": "https://arxiv.org/abs/2503.10988",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "tesseract-surface-zn-cz-si1000-distance3-rounds3-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/surfacecodes/r=3,d=3,p=0.001,noise=si1000,c=surface_code_X,q=17,gates=cz.stim",
+          "sha256": "2e8f285bbb38d27f8d9ee81cb9ed112d8a594dfc39d835690fc4fd7a6a49fccb",
+          "size_bytes": 4851,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/surfacecodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsurface_code_X%2Cq%3D17%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 9,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 17,
+              "num_detectors": 24,
+              "num_observables": 1,
+              "num_measurements": 33,
+              "num_ticks": 29
+            }
+          },
+          "source_blob_sha1": "13fe7db12d264161f8f575f347f8c556a4a2a68d",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-surface-zn-cz-si1000-distance3-rounds3-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-surface-zn-cz-si1000-distance3-rounds3-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 3,
+            "rounds": 3,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/surfacecodes/r=3,d=3,p=0.001,noise=si1000,c=surface_code_Z,q=17,gates=cz.stim",
+          "sha256": "6326cdd837bd096c937feefcb9fa8e37b79d3a7495baca127674b44d90a4eae2",
+          "size_bytes": 4842,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/surfacecodes/r%3D3%2Cd%3D3%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsurface_code_Z%2Cq%3D17%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 9,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 3,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 17,
+              "num_detectors": 24,
+              "num_observables": 1,
+              "num_measurements": 33,
+              "num_ticks": 29
+            }
+          },
+          "source_blob_sha1": "8f494f37346f019d44f43a61b21f6f1a424efa3e",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-surface-zn-cz-si1000-distance3-rounds3-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-surface-zn-cz-si1000-distance5-rounds5-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/surfacecodes/r=5,d=5,p=0.001,noise=si1000,c=surface_code_X,q=49,gates=cz.stim",
+          "sha256": "9a310e57d044c9cf87dc210a7a29e7540f5e925b5d346b4738a64126d4075792",
+          "size_bytes": 13223,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/surfacecodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsurface_code_X%2Cq%3D49%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 25,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 49,
+              "num_detectors": 120,
+              "num_observables": 1,
+              "num_measurements": 145,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "7c0fed73ae8916cd5ae343a25456f968af72c2a6",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-surface-zn-cz-si1000-distance5-rounds5-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-surface-zn-cz-si1000-distance5-rounds5-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/surfacecodes/r=5,d=5,p=0.001,noise=si1000,c=surface_code_Z,q=49,gates=cz.stim",
+          "sha256": "50d986f57c2f3d55ca8a35a1283d31076e3f5e8a5a568ead838707d7539affb7",
+          "size_bytes": 13201,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/surfacecodes/r%3D5%2Cd%3D5%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsurface_code_Z%2Cq%3D49%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 25,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 49,
+              "num_detectors": 120,
+              "num_observables": 1,
+              "num_measurements": 145,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "2ef4bc2c1f96b26a7acd4c268ad4b200df52a4aa",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-surface-zn-cz-si1000-distance5-rounds5-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-surface-zn-cz-si1000-distance7-rounds7-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/surfacecodes/r=7,d=7,p=0.001,noise=si1000,c=surface_code_X,q=97,gates=cz.stim",
+          "sha256": "f29a934657d0219f6f4e43e7e3b753178dee66cd96d2a9011a56712f44f8bf76",
+          "size_bytes": 25636,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/surfacecodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsurface_code_X%2Cq%3D97%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 49,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 97,
+              "num_detectors": 336,
+              "num_observables": 1,
+              "num_measurements": 385,
+              "num_ticks": 69
+            }
+          },
+          "source_blob_sha1": "7a1851f8c7035873c1bac08661d32873dce07e51",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-surface-zn-cz-si1000-distance7-rounds7-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "tesseract-surface-zn-cz-si1000-distance7-rounds7-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "testdata/surfacecodes/r=7,d=7,p=0.001,noise=si1000,c=surface_code_Z,q=97,gates=cz.stim",
+          "sha256": "ee591178862be7933ad2f5c88216e279b7e8205ac599a1728b7a6b873739cc8d",
+          "size_bytes": 25618,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/quantumlib/tesseract-decoder/e93559ae8cd6d1679acc9812805ab4f8ed564a9b/testdata/surfacecodes/r%3D7%2Cd%3D7%2Cp%3D0.001%2Cnoise%3Dsi1000%2Cc%3Dsurface_code_Z%2Cq%3D97%2Cgates%3Dcz.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 49,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cz",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "tesseract/si1000",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 97,
+              "num_detectors": 336,
+              "num_observables": 1,
+              "num_measurements": 385,
+              "num_ticks": 69
+            }
+          },
+          "source_blob_sha1": "d14e14234b572d6f807c3cd11400716f4cec6969",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/tesseract-surface-zn-cz-si1000-distance7-rounds7-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bb/bravyi/relay-uniform",
+      "revision": "1",
+      "title": "Relay bravyi-cx uniform reference circuits",
+      "family": "bb",
+      "extraction": "bravyi-cx",
+      "noise_model": "uniform",
+      "source_id": "relay",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of relay bb memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2506.01779",
+          "url": "https://arxiv.org/abs/2506.01779",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "relay-bb-bravyi-cx-uniform-code_instancebb144-rounds12-memory_basisx-p0.001",
+          "parameters": {
+            "code_instance": "bb144",
+            "rounds": 12,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/bicycle_bivariate/circuit=bicycle_bivariate_144_12_12_memory_X,distance=12,rounds=12,error_rate=0.001,noise_model=uniform_circuit,basis=CX,A=x^3+y+y^2,B=y^3+x+x^2.stim",
+          "sha256": "a354a0bff24ac02d0f37bc63f28072063da2592c6115d8b900728b4789d0c06b",
+          "size_bytes": 511820,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/bicycle_bivariate/circuit%3Dbicycle_bivariate_144_12_12_memory_X%2Cdistance%3D12%2Crounds%3D12%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX%2CA%3Dx%5E3%2By%2By%5E2%2CB%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 144,
+              "k": 12,
+              "d": 12,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 12,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 288,
+              "num_detectors": 1728,
+              "num_observables": 12,
+              "num_measurements": 1872,
+              "num_ticks": 132
+            }
+          },
+          "source_blob_sha1": "f513892b9acdaf791d15830374fb66711c3cd5e9",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-bb-bravyi-cx-uniform-code_instancebb144-rounds12-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-bb-bravyi-cx-uniform-code_instancebb144-rounds12-memory_basisz-p0.001",
+          "parameters": {
+            "code_instance": "bb144",
+            "rounds": 12,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/bicycle_bivariate/circuit=bicycle_bivariate_144_12_12_memory_Z,distance=12,rounds=12,error_rate=0.001,noise_model=uniform_circuit,basis=CX,A=x^3+y+y^2,B=y^3+x+x^2.stim",
+          "sha256": "97ed68e3859e10ebdfd0a13c5c6abd623084ee1bd11d88287af6a67abfdd24f2",
+          "size_bytes": 511669,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/bicycle_bivariate/circuit%3Dbicycle_bivariate_144_12_12_memory_Z%2Cdistance%3D12%2Crounds%3D12%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX%2CA%3Dx%5E3%2By%2By%5E2%2CB%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 144,
+              "k": 12,
+              "d": 12,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 12,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 288,
+              "num_detectors": 1728,
+              "num_observables": 12,
+              "num_measurements": 1872,
+              "num_ticks": 132
+            }
+          },
+          "source_blob_sha1": "eaf47ba20c56123a5b95a8a3e09c5a8d4f2c0fe6",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-bb-bravyi-cx-uniform-code_instancebb144-rounds12-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-bb-bravyi-cx-uniform-code_instancebb288-rounds18-memory_basisx-p0.001",
+          "parameters": {
+            "code_instance": "bb288",
+            "rounds": 18,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/bicycle_bivariate/circuit=bicycle_bivariate_288_12_18_memory_X,distance=18,rounds=18,error_rate=0.001,noise_model=uniform_circuit,basis=CX,A=x^3+y^2+y^7,B=y^3+x+x^2.stim",
+          "sha256": "b5ab21f9890519a0424519fab7d5f47b5c5567822de9b80a13d2e2bbff41c924",
+          "size_bytes": 1557945,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/bicycle_bivariate/circuit%3Dbicycle_bivariate_288_12_18_memory_X%2Cdistance%3D18%2Crounds%3D18%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX%2CA%3Dx%5E3%2By%5E2%2By%5E7%2CB%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 288,
+              "k": 12,
+              "d": 18,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 18,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 576,
+              "num_detectors": 5184,
+              "num_observables": 12,
+              "num_measurements": 5472,
+              "num_ticks": 198
+            }
+          },
+          "source_blob_sha1": "5a8fc6c4c1e221bf4159acb8e11bf80c8aab5623",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-bb-bravyi-cx-uniform-code_instancebb288-rounds18-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-bb-bravyi-cx-uniform-code_instancebb288-rounds18-memory_basisz-p0.001",
+          "parameters": {
+            "code_instance": "bb288",
+            "rounds": 18,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/bicycle_bivariate/circuit=bicycle_bivariate_288_12_18_memory_Z,distance=18,rounds=18,error_rate=0.001,noise_model=uniform_circuit,basis=CX,A=x^3+y^2+y^7,B=y^3+x+x^2.stim",
+          "sha256": "a3db859824a1acfd8b09c90d3df3ad67f4e57314b0cfa8233efaf988d771a236",
+          "size_bytes": 1557556,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/bicycle_bivariate/circuit%3Dbicycle_bivariate_288_12_18_memory_Z%2Cdistance%3D18%2Crounds%3D18%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX%2CA%3Dx%5E3%2By%5E2%2By%5E7%2CB%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 288,
+              "k": 12,
+              "d": 18,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 18,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 576,
+              "num_detectors": 5184,
+              "num_observables": 12,
+              "num_measurements": 5472,
+              "num_ticks": 198
+            }
+          },
+          "source_blob_sha1": "8c30fe4b3fd640d94658b468f154ea29c79e369a",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-bb-bravyi-cx-uniform-code_instancebb288-rounds18-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-bb-bravyi-cx-uniform-code_instancebb72-rounds6-memory_basisx-p0.001",
+          "parameters": {
+            "code_instance": "bb72",
+            "rounds": 6,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/bicycle_bivariate/circuit=bicycle_bivariate_72_12_6_memory_X,distance=6,rounds=6,error_rate=0.001,noise_model=uniform_circuit,basis=CX,A=x^3+y+y^2,B=y^3+x+x^2.stim",
+          "sha256": "e0d4b7113ff3c1cc26ea195ca5bf5040983d8825eb76cc3b721826d27fe31122",
+          "size_bytes": 124799,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/bicycle_bivariate/circuit%3Dbicycle_bivariate_72_12_6_memory_X%2Cdistance%3D6%2Crounds%3D6%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX%2CA%3Dx%5E3%2By%2By%5E2%2CB%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 72,
+              "k": 12,
+              "d": 6,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 6,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 144,
+              "num_detectors": 432,
+              "num_observables": 12,
+              "num_measurements": 504,
+              "num_ticks": 66
+            }
+          },
+          "source_blob_sha1": "dba73432e642ab6048129731e3d637a1851da8d5",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-bb-bravyi-cx-uniform-code_instancebb72-rounds6-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-bb-bravyi-cx-uniform-code_instancebb72-rounds6-memory_basisz-p0.001",
+          "parameters": {
+            "code_instance": "bb72",
+            "rounds": 6,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/bicycle_bivariate/circuit=bicycle_bivariate_72_12_6_memory_Z,distance=6,rounds=6,error_rate=0.001,noise_model=uniform_circuit,basis=CX,A=x^3+y+y^2,B=y^3+x+x^2.stim",
+          "sha256": "5e5079477fe9692cb3dabce25114ca96e57b43dd9bc1faf6ba130593dafc976b",
+          "size_bytes": 124797,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/bicycle_bivariate/circuit%3Dbicycle_bivariate_72_12_6_memory_Z%2Cdistance%3D6%2Crounds%3D6%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX%2CA%3Dx%5E3%2By%2By%5E2%2CB%3Dy%5E3%2Bx%2Bx%5E2.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 72,
+              "k": 12,
+              "d": 6,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 6,
+              "round_unit": "upstream_round",
+              "extraction": "bravyi-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 144,
+              "num_detectors": 432,
+              "num_observables": 12,
+              "num_measurements": 504,
+              "num_ticks": 66
+            }
+          },
+          "source_blob_sha1": "c75d822683dc9963b7a30b0b608a67bebd95c2b0",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-bb-bravyi-cx-uniform-code_instancebb72-rounds6-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "surface/rotated/relay-uniform",
+      "revision": "1",
+      "title": "Relay zn-cx uniform reference circuits",
+      "family": "surface",
+      "extraction": "zn-cx",
+      "noise_model": "uniform",
+      "source_id": "relay",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of relay surface memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2506.01779",
+          "url": "https://arxiv.org/abs/2506.01779",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "relay-surface-zn-cx-uniform-distance5-rounds5-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/surface/circuit=rotated_surface_code_memory_X,distance=5,rounds=5,error_rate=0.001,noise_model=uniform_circuit,basis=CX.stim",
+          "sha256": "b076dc54598e08b497c16bf2183822ad66520344acd256115649df34045840e5",
+          "size_bytes": 6924,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/surface/circuit%3Drotated_surface_code_memory_X%2Cdistance%3D5%2Crounds%3D5%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 25,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 64,
+              "num_detectors": 120,
+              "num_observables": 1,
+              "num_measurements": 145,
+              "num_ticks": 35
+            }
+          },
+          "source_blob_sha1": "65c427ae479eecef1513449b332f29db64e47efd",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-surface-zn-cx-uniform-distance5-rounds5-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-surface-zn-cx-uniform-distance7-rounds7-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/surface/circuit=rotated_surface_code_memory_X,distance=7,rounds=7,error_rate=0.001,noise_model=uniform_circuit,basis=CX.stim",
+          "sha256": "52297970d3454c5866a085f459f394412d79b6b86a581213435e70b60dc89dbd",
+          "size_bytes": 13451,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/surface/circuit%3Drotated_surface_code_memory_X%2Cdistance%3D7%2Crounds%3D7%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 49,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 118,
+              "num_detectors": 336,
+              "num_observables": 1,
+              "num_measurements": 385,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "1d8e275c71fcbcf1d4791716375fd009da30a801",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-surface-zn-cx-uniform-distance7-rounds7-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-surface-zn-cx-uniform-distance9-rounds9-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 9,
+            "rounds": 9,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/surface/circuit=rotated_surface_code_memory_X,distance=9,rounds=9,error_rate=0.001,noise_model=uniform_circuit,basis=CX.stim",
+          "sha256": "fe44f36cfb0cb70e3550fed86fb2893877e016fd8e0691f55f1a0d205f82706b",
+          "size_bytes": 23355,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/surface/circuit%3Drotated_surface_code_memory_X%2Cdistance%3D9%2Crounds%3D9%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 81,
+              "k": 1,
+              "d": 9,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 9,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 188,
+              "num_detectors": 720,
+              "num_observables": 1,
+              "num_measurements": 801,
+              "num_ticks": 63
+            }
+          },
+          "source_blob_sha1": "2fd699736a80223ddb267c7a7ed603fa6ccf7594",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-surface-zn-cx-uniform-distance9-rounds9-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-surface-zn-cx-uniform-distance5-rounds5-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/surface/circuit=rotated_surface_code_memory_Z,distance=5,rounds=5,error_rate=0.001,noise_model=uniform_circuit,basis=CX.stim",
+          "sha256": "37154e8696c93875e299452ad55c081d6bd2087f38753ca76244a26ac62f2443",
+          "size_bytes": 6909,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/surface/circuit%3Drotated_surface_code_memory_Z%2Cdistance%3D5%2Crounds%3D5%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 25,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 64,
+              "num_detectors": 120,
+              "num_observables": 1,
+              "num_measurements": 145,
+              "num_ticks": 35
+            }
+          },
+          "source_blob_sha1": "042c4e1137e294d72fee79284f396b7465327708",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-surface-zn-cx-uniform-distance5-rounds5-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-surface-zn-cx-uniform-distance7-rounds7-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/surface/circuit=rotated_surface_code_memory_Z,distance=7,rounds=7,error_rate=0.001,noise_model=uniform_circuit,basis=CX.stim",
+          "sha256": "288fb8b2b980056d498a9c286276c9a9d11cf6e59910e912b48ce35b2728ab37",
+          "size_bytes": 13440,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/surface/circuit%3Drotated_surface_code_memory_Z%2Cdistance%3D7%2Crounds%3D7%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 49,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 118,
+              "num_detectors": 336,
+              "num_observables": 1,
+              "num_measurements": 385,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "68a3457eeed40cf6faafeafdb804fac6baf53f6a",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-surface-zn-cx-uniform-distance7-rounds7-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "relay-surface-zn-cx-uniform-distance9-rounds9-memory_basisz-p0.001",
+          "parameters": {
+            "distance": 9,
+            "rounds": 9,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "tests/testdata/surface/circuit=rotated_surface_code_memory_Z,distance=9,rounds=9,error_rate=0.001,noise_model=uniform_circuit,basis=CX.stim",
+          "sha256": "88788a71c3aa46db01c7f5eaba7f714f2418258af6336a477f40ec36d6b937f9",
+          "size_bytes": 23349,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/trmue/relay/5eb5b8fc61b2169066962ef90e4a6826024b5565/tests/testdata/surface/circuit%3Drotated_surface_code_memory_Z%2Cdistance%3D9%2Crounds%3D9%2Cerror_rate%3D0.001%2Cnoise_model%3Duniform_circuit%2Cbasis%3DCX.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 81,
+              "k": 1,
+              "d": 9,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 9,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "relay/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 188,
+              "num_detectors": 720,
+              "num_observables": 1,
+              "num_measurements": 801,
+              "num_ticks": 63
+            }
+          },
+          "source_blob_sha1": "80d407bc5a6d77bd8a14d4e38f5e5df803b02e4e",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/relay-surface-zn-cx-uniform-distance9-rounds9-memory_basisz-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "surface/rotated/pymatching-uniform",
+      "revision": "1",
+      "title": "Pymatching zn-cx uniform reference circuits",
+      "family": "surface",
+      "extraction": "zn-cx",
+      "noise_model": "uniform",
+      "source_id": "pymatching",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of pymatching surface memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2303.15933",
+          "url": "https://arxiv.org/abs/2303.15933",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "pymatching-surface-zn-cx-uniform-distance5-rounds5-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.001_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_5_0.001.stim",
+          "sha256": "867ba3ba1f432111269cc6f7cfdcd9449c6935a9f9f3820e89348e74bb1e8207",
+          "size_bytes": 6810,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/oscarhiggott/PyMatching/6f63b2b9474ba0fa7e511fe52bffdce858a06984/benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.001_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_5_0.001.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 25,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "pymatching/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 64,
+              "num_detectors": 120,
+              "num_observables": 1,
+              "num_measurements": 145,
+              "num_ticks": 35
+            }
+          },
+          "source_blob_sha1": "7a54f2cf1aa8e1305687cde7876cccb6b2bcb920",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/pymatching-surface-zn-cx-uniform-distance5-rounds5-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "pymatching-surface-zn-cx-uniform-distance7-rounds7-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.001_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_7_0.001.stim",
+          "sha256": "378879e0ca7737bcfc8e4faf890e3382926cb8d964f45b317526d3ae3e9e191a",
+          "size_bytes": 13576,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/oscarhiggott/PyMatching/6f63b2b9474ba0fa7e511fe52bffdce858a06984/benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.001_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_7_0.001.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 49,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "pymatching/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 118,
+              "num_detectors": 336,
+              "num_observables": 1,
+              "num_measurements": 385,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "488b0a7b2803bd6551e3f9da6e5ebe1df827a9eb",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/pymatching-surface-zn-cx-uniform-distance7-rounds7-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "pymatching-surface-zn-cx-uniform-distance9-rounds9-memory_basisx-p0.001",
+          "parameters": {
+            "distance": 9,
+            "rounds": 9,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.001_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_9_0.001.stim",
+          "sha256": "7a53a4413ca9591043208918e80ad19f87c5fbef9f272f3e1ba09f26bd54eb72",
+          "size_bytes": 24155,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/oscarhiggott/PyMatching/6f63b2b9474ba0fa7e511fe52bffdce858a06984/benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.001_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_9_0.001.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 81,
+              "k": 1,
+              "d": 9,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 9,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "pymatching/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 188,
+              "num_detectors": 720,
+              "num_observables": 1,
+              "num_measurements": 801,
+              "num_ticks": 63
+            }
+          },
+          "source_blob_sha1": "71de7ca3c50b585515395ef4dcc33a5bc1c22b8c",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/pymatching-surface-zn-cx-uniform-distance9-rounds9-memory_basisx-p0.001.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "pymatching-surface-zn-cx-uniform-distance5-rounds5-memory_basisx-p0.005",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "p": 0.005
+          },
+          "upstream_path": "benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.005_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_5_0.005.stim",
+          "sha256": "205562fcd5bdf9de9ec513fd72742c132deb624011b0daf6cd28053ad147a381",
+          "size_bytes": 6810,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/oscarhiggott/PyMatching/6f63b2b9474ba0fa7e511fe52bffdce858a06984/benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.005_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_5_0.005.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 25,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "pymatching/uniform",
+              "level": "circuit",
+              "p": 0.005,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 64,
+              "num_detectors": 120,
+              "num_observables": 1,
+              "num_measurements": 145,
+              "num_ticks": 35
+            }
+          },
+          "source_blob_sha1": "7e0849dd073765ed3446f4b494a557d9075423e2",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/pymatching-surface-zn-cx-uniform-distance5-rounds5-memory_basisx-p0.005.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "pymatching-surface-zn-cx-uniform-distance7-rounds7-memory_basisx-p0.005",
+          "parameters": {
+            "distance": 7,
+            "rounds": 7,
+            "memory_basis": "X",
+            "p": 0.005
+          },
+          "upstream_path": "benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.005_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_7_0.005.stim",
+          "sha256": "2da488f9d239d673677b0b490eaf330c5b13479f24604801ab0c2fabcc9adfaa",
+          "size_bytes": 13576,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/oscarhiggott/PyMatching/6f63b2b9474ba0fa7e511fe52bffdce858a06984/benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.005_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_7_0.005.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 49,
+              "k": 1,
+              "d": 7,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 7,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "pymatching/uniform",
+              "level": "circuit",
+              "p": 0.005,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 118,
+              "num_detectors": 336,
+              "num_observables": 1,
+              "num_measurements": 385,
+              "num_ticks": 49
+            }
+          },
+          "source_blob_sha1": "02ea043bce19d2d7ba8baac00d712a79871e7311",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/pymatching-surface-zn-cx-uniform-distance7-rounds7-memory_basisx-p0.005.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "pymatching-surface-zn-cx-uniform-distance9-rounds9-memory_basisx-p0.005",
+          "parameters": {
+            "distance": 9,
+            "rounds": 9,
+            "memory_basis": "X",
+            "p": 0.005
+          },
+          "upstream_path": "benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.005_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_9_0.005.stim",
+          "sha256": "ce22ed974499c311f9859f188de0896af5228cda3c5ebe62fb7864fbd1a3ee38",
+          "size_bytes": 24155,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/oscarhiggott/PyMatching/6f63b2b9474ba0fa7e511fe52bffdce858a06984/benchmarks/surface_codes/surface_code_rotated_memory_x_p_0.005_d_5_7_9_13_17_23_29_39_50_both_bases/surface_code_rotated_memory_x_9_0.005.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "surface",
+              "n": 81,
+              "k": 1,
+              "d": 9,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 9,
+              "round_unit": "upstream_round",
+              "extraction": "zn-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "pymatching/uniform",
+              "level": "circuit",
+              "p": 0.005,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 188,
+              "num_detectors": 720,
+              "num_observables": 1,
+              "num_measurements": 801,
+              "num_ticks": 63
+            }
+          },
+          "source_blob_sha1": "b80d83f818cd7ba389defd54d0f411570af53b95",
+          "license": "Apache-2.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/pymatching-surface-zn-cx-uniform-distance9-rounds9-memory_basisx-p0.005.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": true,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bb/bravyi/beamsearch-uniform",
+      "revision": "1",
+      "title": "Beamsearch published-cx uniform reference circuits",
+      "family": "bb",
+      "extraction": "published-cx",
+      "noise_model": "uniform",
+      "source_id": "beamsearch",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of beamsearch bb memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2512.07057",
+          "url": "https://arxiv.org/abs/2512.07057",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "beamsearch-bb-published-cx-uniform-code_instancebb144-rounds12-memory_basisx-p0.001",
+          "parameters": {
+            "code_instance": "bb144",
+            "rounds": 12,
+            "memory_basis": "X",
+            "p": 0.001
+          },
+          "upstream_path": "StimCircuit/BB[[144,12,12]],memory_X,error_rate=0.001,syndrome_rounds=12.stim",
+          "sha256": "6628d4483489cd8ea792da846274e8e245c7168c3560bf4c5e1cd2b3fb736dc3",
+          "size_bytes": 219987,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/ionq-publications/BeamSearchDecoder/5100dc0520672ed2c5b3801f02e62eeb88bd3613/StimCircuit/BB%5B%5B144%2C12%2C12%5D%5D%2Cmemory_X%2Cerror_rate%3D0.001%2Csyndrome_rounds%3D12.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 144,
+              "k": 12,
+              "d": 12,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 12,
+              "round_unit": "upstream_round",
+              "extraction": "published-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "beamsearch/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 288,
+              "num_detectors": 936,
+              "num_observables": 12,
+              "num_measurements": 1872,
+              "num_ticks": 97
+            }
+          },
+          "source_blob_sha1": null,
+          "license": "CC-BY-NC-SA-4.0",
+          "redistribution": "remote-only",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": false,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "beamsearch-bb-published-cx-uniform-code_instancebb144-rounds12-memory_basisz-p0.001",
+          "parameters": {
+            "code_instance": "bb144",
+            "rounds": 12,
+            "memory_basis": "Z",
+            "p": 0.001
+          },
+          "upstream_path": "StimCircuit/BB[[144,12,12]],memory_Z,error_rate=0.001,syndrome_rounds=12.stim",
+          "sha256": "106f45471003ecdf6d843ea3b9da45d2f0a766716569a9fababaacbcdeb356db",
+          "size_bytes": 219613,
+          "locator": {
+            "kind": "url",
+            "url": "https://raw.githubusercontent.com/ionq-publications/BeamSearchDecoder/5100dc0520672ed2c5b3801f02e62eeb88bd3613/StimCircuit/BB%5B%5B144%2C12%2C12%5D%5D%2Cmemory_Z%2Cerror_rate%3D0.001%2Csyndrome_rounds%3D12.stim"
+          },
+          "metadata": {
+            "code": {
+              "family": "bb",
+              "n": 144,
+              "k": 12,
+              "d": 12,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 12,
+              "round_unit": "upstream_round",
+              "extraction": "published-cx",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "beamsearch/uniform",
+              "level": "circuit",
+              "p": 0.001,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions."
+            ],
+            "structure": {
+              "stim_num_qubits": 288,
+              "num_detectors": 936,
+              "num_observables": 12,
+              "num_measurements": 1872,
+              "num_ticks": 97
+            }
+          },
+          "source_blob_sha1": null,
+          "license": "CC-BY-NC-SA-4.0",
+          "redistribution": "remote-only",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": false,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    },
+    {
+      "id": "color/666/google-superdense-si1000",
+      "revision": "1",
+      "title": "Google superdense si1000 reference circuits",
+      "family": "color",
+      "extraction": "superdense",
+      "noise_model": "si1000",
+      "source_id": "google",
+      "kind": "artifact",
+      "description": "Finite, immutable selection of google color memory circuits. Only listed parameter combinations are available.",
+      "papers": [
+        {
+          "id": "arxiv:2412.14256",
+          "url": "https://arxiv.org/abs/2412.14256",
+          "relation": "provides_artifacts"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": "google-color-superdense-si1000-distance5-rounds5-memory_basisx-datasetdataset_2-patchd5",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "X",
+            "dataset": "dataset_2",
+            "patch": "d5"
+          },
+          "upstream_path": "google_superdense_color_code_d3_d5/dataset_2/d5/X/r05/circuit_noisy_si1000.stim",
+          "sha256": "e38b9b5e3100c36cf8248f8e1446a0f6fef6d2d07fcb592f4af663907077a87d",
+          "size_bytes": 31998,
+          "locator": {
+            "kind": "zip_member",
+            "url": "https://zenodo.org/records/14238944/files/google_superdense_color_code_d3_d5.zip",
+            "member": "google_superdense_color_code_d3_d5/dataset_2/d5/X/r05/circuit_noisy_si1000.stim",
+            "header_offset": 92767040,
+            "compressed_size": 1911,
+            "compression_method": 8,
+            "size_bytes": 31998,
+            "archive_checksum": "md5:a17f410331ddddcf8b786cd9da2e456d",
+            "archive_record": "https://zenodo.org/records/14238944"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "google/si1000",
+              "level": "circuit",
+              "p": null,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "The published README does not declare a single scalar p. The embedded noise instructions are retained and p is not an adjustable parameter."
+            ],
+            "structure": {
+              "stim_num_qubits": 41,
+              "num_detectors": 90,
+              "num_observables": 1,
+              "num_measurements": 109,
+              "num_ticks": 134
+            }
+          },
+          "source_blob_sha1": null,
+          "license": "CC-BY-4.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/google-color-superdense-si1000-distance5-rounds5-memory_basisx-datasetdataset_2-patchd5.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": false,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "google-color-superdense-si1000-distance5-rounds5-memory_basisz-datasetdataset_2-patchd5",
+          "parameters": {
+            "distance": 5,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "dataset": "dataset_2",
+            "patch": "d5"
+          },
+          "upstream_path": "google_superdense_color_code_d3_d5/dataset_2/d5/Z/r05/circuit_noisy_si1000.stim",
+          "sha256": "1d0e4ef2f6fe464a26cdb5bea48dbceccb4c8a7de5b1ceda9514ed1be9aa4925",
+          "size_bytes": 31911,
+          "locator": {
+            "kind": "zip_member",
+            "url": "https://zenodo.org/records/14238944/files/google_superdense_color_code_d3_d5.zip",
+            "member": "google_superdense_color_code_d3_d5/dataset_2/d5/Z/r05/circuit_noisy_si1000.stim",
+            "header_offset": 41868889,
+            "compressed_size": 1877,
+            "compression_method": 8,
+            "size_bytes": 31911,
+            "archive_checksum": "md5:a17f410331ddddcf8b786cd9da2e456d",
+            "archive_record": "https://zenodo.org/records/14238944"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 19,
+              "k": 1,
+              "d": 5,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "google/si1000",
+              "level": "circuit",
+              "p": null,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "The published README does not declare a single scalar p. The embedded noise instructions are retained and p is not an adjustable parameter."
+            ],
+            "structure": {
+              "stim_num_qubits": 41,
+              "num_detectors": 90,
+              "num_observables": 1,
+              "num_measurements": 109,
+              "num_ticks": 133
+            }
+          },
+          "source_blob_sha1": null,
+          "license": "CC-BY-4.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/google-color-superdense-si1000-distance5-rounds5-memory_basisz-datasetdataset_2-patchd5.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": false,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "google-color-superdense-si1000-distance3-rounds5-memory_basisx-datasetdataset_2-patchd3_west",
+          "parameters": {
+            "distance": 3,
+            "rounds": 5,
+            "memory_basis": "X",
+            "dataset": "dataset_2",
+            "patch": "d3_west"
+          },
+          "upstream_path": "google_superdense_color_code_d3_d5/dataset_2/d3_west/X/r05/circuit_noisy_si1000.stim",
+          "sha256": "a87144bdf1f9c039967934b1ff804a2c9c7e575490962c22723796f816937e7c",
+          "size_bytes": 13715,
+          "locator": {
+            "kind": "zip_member",
+            "url": "https://zenodo.org/records/14238944/files/google_superdense_color_code_d3_d5.zip",
+            "member": "google_superdense_color_code_d3_d5/dataset_2/d3_west/X/r05/circuit_noisy_si1000.stim",
+            "header_offset": 125689136,
+            "compressed_size": 817,
+            "compression_method": 8,
+            "size_bytes": 13715,
+            "archive_checksum": "md5:a17f410331ddddcf8b786cd9da2e456d",
+            "archive_record": "https://zenodo.org/records/14238944"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "X",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "google/si1000",
+              "level": "circuit",
+              "p": null,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "The published README does not declare a single scalar p. The embedded noise instructions are retained and p is not an adjustable parameter."
+            ],
+            "structure": {
+              "stim_num_qubits": 16,
+              "num_detectors": 30,
+              "num_observables": 1,
+              "num_measurements": 37,
+              "num_ticks": 134
+            }
+          },
+          "source_blob_sha1": null,
+          "license": "CC-BY-4.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/google-color-superdense-si1000-distance3-rounds5-memory_basisx-datasetdataset_2-patchd3_west.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": false,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        },
+        {
+          "id": "google-color-superdense-si1000-distance3-rounds5-memory_basisz-datasetdataset_2-patchd3_west",
+          "parameters": {
+            "distance": 3,
+            "rounds": 5,
+            "memory_basis": "Z",
+            "dataset": "dataset_2",
+            "patch": "d3_west"
+          },
+          "upstream_path": "google_superdense_color_code_d3_d5/dataset_2/d3_west/Z/r05/circuit_noisy_si1000.stim",
+          "sha256": "4119c45280ac680c12f8fde28f7bac68fbdfe800f5e0d9227387fadde8b9f6de",
+          "size_bytes": 13661,
+          "locator": {
+            "kind": "zip_member",
+            "url": "https://zenodo.org/records/14238944/files/google_superdense_color_code_d3_d5.zip",
+            "member": "google_superdense_color_code_d3_d5/dataset_2/d3_west/Z/r05/circuit_noisy_si1000.stim",
+            "header_offset": 112700004,
+            "compressed_size": 790,
+            "compression_method": 8,
+            "size_bytes": 13661,
+            "archive_checksum": "md5:a17f410331ddddcf8b786cd9da2e456d",
+            "archive_record": "https://zenodo.org/records/14238944"
+          },
+          "metadata": {
+            "code": {
+              "family": "color",
+              "n": 7,
+              "k": 1,
+              "d": 3,
+              "distance_evidence": "reported",
+              "n_definition": "data qubits in the stated code, excluding syndrome ancillas"
+            },
+            "experiment": {
+              "kind": "memory",
+              "memory_basis": "Z",
+              "rounds": 5,
+              "round_unit": "upstream_round",
+              "extraction": "superdense",
+              "boundary_protocol": "as_published"
+            },
+            "noise": {
+              "id": "google/si1000",
+              "level": "circuit",
+              "p": null,
+              "definition": "embedded upstream Stim instructions"
+            },
+            "detector_semantics": {
+              "status": "unclassified",
+              "basis_mapping": null
+            },
+            "notes": [
+              "Scientific labels were transcribed from the pinned source path and associated documentation. Circuit syntax and structural counts are independently validated.",
+              "Detector basis/color meanings are not inferred from generic coordinate positions.",
+              "The published README does not declare a single scalar p. The embedded noise instructions are retained and p is not an adjustable parameter."
+            ],
+            "structure": {
+              "stim_num_qubits": 16,
+              "num_detectors": 30,
+              "num_observables": 1,
+              "num_measurements": 37,
+              "num_ticks": 133
+            }
+          },
+          "source_blob_sha1": null,
+          "license": "CC-BY-4.0",
+          "redistribution": "bundled-unmodified",
+          "bundled_path": "artifacts/google-color-superdense-si1000-distance3-rounds5-memory_basisz-datasetdataset_2-patchd3_west.stim",
+          "validation": {
+            "source_bytes": "verified",
+            "git_blob_sha1_verified": false,
+            "parse": "pass",
+            "serialization_roundtrip": "pass",
+            "sha256": "pass",
+            "strict_raw_dem": "pass",
+            "sample_shapes": "pass",
+            "noiseless_detections": "pass"
+          }
+        }
+      ]
+    }
+  ]
+}

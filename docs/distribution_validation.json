@@ -1,0 +1,1105 @@
+{
+  "package_version": "0.0.0",
+  "python": "3.12.16",
+  "snapshot_id": "tier-s-0.0.0",
+  "snapshot_sha256": "2045d34feef4dbe1c66f3657c13cf76fb882c39cc58cb4e66b0a7dbe355a1400",
+  "installation": "distribution installed into an independent environment",
+  "network_enabled": true,
+  "recipe_counts": {
+    "artifact": 11,
+    "reference": 2,
+    "generator": 12
+  },
+  "passed_by_mode": {
+    "remote": 2,
+    "generated": 12,
+    "bundled": 58
+  },
+  "results": [
+    {
+      "recipe_id": "bb/bravyi/beamsearch-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "rounds": 12,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "remote",
+      "circuit_sha256": "96f4bb6a68f50a131f545c8f13f047df832aeb56d85c271d01f60b78db263e26",
+      "source_sha256": "6628d4483489cd8ea792da846274e8e245c7168c3560bf4c5e1cd2b3fb736dc3",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/beamsearch-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "rounds": 12,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "remote",
+      "circuit_sha256": "87bd4f3d9d30ea2c88c0b6bfcd2ca6bed662a1d2dde7d3a4a786047d24658119",
+      "source_sha256": "106f45471003ecdf6d843ea3b9da45d2f0a766716569a9fababaacbcdeb356db",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "code_instance": "bb72"
+      },
+      "mode": "generated",
+      "circuit_sha256": "854d7dd76fc9b21de497a0082b7a1868cc37d580620ff07dd2c2e56ad62060be",
+      "source_sha256": null,
+      "provider_version": "sha256:fdbee82302aff44be94e0f18263b7dea042803d2608dd8c148f8800b427bd832",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/gong-uniform-all-detectors",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "code_instance": "bb72"
+      },
+      "mode": "generated",
+      "circuit_sha256": "51e5ee6666cccbd8a6c611cb963d970d70f668d31072e473ba56deace42e735f",
+      "source_sha256": null,
+      "provider_version": "sha256:fdbee82302aff44be94e0f18263b7dea042803d2608dd8c148f8800b427bd832",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/relay-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "rounds": 12,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "b52abcf6105868c3953a78f07b8d5942d740b21ee444a8c9b688d30b531fe87d",
+      "source_sha256": "a354a0bff24ac02d0f37bc63f28072063da2592c6115d8b900728b4789d0c06b",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/relay-uniform",
+      "parameters": {
+        "code_instance": "bb144",
+        "rounds": 12,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "e8174ca4ced67c201d6bb20a3cfbde4f07b1da581ee778429f227ae5f4e9125a",
+      "source_sha256": "97ed68e3859e10ebdfd0a13c5c6abd623084ee1bd11d88287af6a67abfdd24f2",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/relay-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "rounds": 18,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "092f7d3805c3c0d921b868b71de41863d29b7904caf2e21edae7b6d593740556",
+      "source_sha256": "b5ab21f9890519a0424519fab7d5f47b5c5567822de9b80a13d2e2bbff41c924",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/relay-uniform",
+      "parameters": {
+        "code_instance": "bb288",
+        "rounds": 18,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "da0f9e25c8f387966611d85f8c21d3d7ec49a9a2223e59a7d47d5bdff7b414a6",
+      "source_sha256": "a3db859824a1acfd8b09c90d3df3ad67f4e57314b0cfa8233efaf988d771a236",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/relay-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "rounds": 6,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "f2e5308ac82865b91251ffa9d31e02adc20a27440cb33acc799c63ba83c87225",
+      "source_sha256": "e0d4b7113ff3c1cc26ea195ca5bf5040983d8825eb76cc3b721826d27fe31122",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/relay-uniform",
+      "parameters": {
+        "code_instance": "bb72",
+        "rounds": 6,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "f2377bbe91e7f9e1ac3fae2b5de3fcd98c4189b67b324b97b4935d01a2705fd6",
+      "source_sha256": "5e5079477fe9692cb3dabce25114ca96e57b43dd9bc1faf6ba130593dafc976b",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/tesseract-si1000",
+      "parameters": {
+        "code_instance": "bb144",
+        "rounds": 12,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "eeefb8919c037922ea9702302b4c5409998368d1749c28bed19880df0905ce22",
+      "source_sha256": "0fb85d45348b399f6ea71f289992559edc059213c7f2bd8ccafeb48efe4decb2",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/tesseract-si1000",
+      "parameters": {
+        "code_instance": "bb144",
+        "rounds": 12,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "5a8f230025fdcbb519cef76681c8d7802ee12378fd99776d4e37b2ace696449e",
+      "source_sha256": "9df52f6c08fba11f3ac049537e762d97f4dfc0d9fcc9c3b0ce9a5b7967d541df",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/tesseract-si1000",
+      "parameters": {
+        "code_instance": "bb288",
+        "rounds": 18,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "ca10b7968993a582bbc849815713762cbf4348fdbf4086f91419a6e21dc129ee",
+      "source_sha256": "1865c049d8414c9644eb85b5ff4e6d1c12858261d9ac62ee60ef885c8e64832e",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/tesseract-si1000",
+      "parameters": {
+        "code_instance": "bb288",
+        "rounds": 18,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "df858c6475ec25fdd4961ba1a95faaf4138e1d91d0f21593ab96fffa8064f404",
+      "source_sha256": "f084bca52464ec343e5732fcf9e674766800360bbeb411c82884aa16933d404b",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/tesseract-si1000",
+      "parameters": {
+        "code_instance": "bb72",
+        "rounds": 6,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "d9abb44ff982afa33bf500c268a1e733707544e80dad9001f0a6be6dcf44d8b5",
+      "source_sha256": "f21c1395413338c305e8592b64c93505de8c5392f7b07edfe71107ca4d247333",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "bb/bravyi/tesseract-si1000",
+      "parameters": {
+        "code_instance": "bb72",
+        "rounds": 6,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "7d84a2d7b60ddff8c3096643dc4143e7174eb4e5aae7c0d35bd20a4d7a2951b2",
+      "source_sha256": "ad8e873640e9df904eda417387a952ddad2084e472c37ce9efd0329f54622c42",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-si1000",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "38cf73f2db9dcca1d8413f8bc408945f07a4a067887117512519a588571949fe",
+      "source_sha256": null,
+      "provider_version": "sha256:f05307bb96128760bc0cc1d8fe996969489bc7dd5937754af883308228c71f2c",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/clorco-middle-out-uniform",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "7409457a658bdd8b2c06095708d8729b59d306b408bcf9e94adcef26e5e56e32",
+      "source_sha256": null,
+      "provider_version": "sha256:f05307bb96128760bc0cc1d8fe996969489bc7dd5937754af883308228c71f2c",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-si1000",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "be204cc526b52043003febf976d6f41cb80df3996835aeec621d12db4d2181c7",
+      "source_sha256": null,
+      "provider_version": "sha256:f05307bb96128760bc0cc1d8fe996969489bc7dd5937754af883308228c71f2c",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/clorco-superdense-uniform",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "c91e1ff75c78f47fcaf880d5d117a4b69e46736257390ea70fa88441ce52abd3",
+      "source_sha256": null,
+      "provider_version": "sha256:f05307bb96128760bc0cc1d8fe996969489bc7dd5937754af883308228c71f2c",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/color-code-stim-superdense",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "0e1b341609e1b277411df49fddb0967300a1dbab8b8b5046faa868044e590e15",
+      "source_sha256": null,
+      "provider_version": "sha256:0b2f4cb197fa461d6e1492e41fda194422b0eb159e090cf1885adb0a46bef615",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/google-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "dataset": "dataset_2",
+        "patch": "d5"
+      },
+      "mode": "bundled",
+      "circuit_sha256": "a332dee697584909b6726d38f6af1108d1396c33d6491654c90bfde1bb490807",
+      "source_sha256": "e38b9b5e3100c36cf8248f8e1446a0f6fef6d2d07fcb592f4af663907077a87d",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/google-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "dataset": "dataset_2",
+        "patch": "d5"
+      },
+      "mode": "bundled",
+      "circuit_sha256": "d82735a41458e5d5b1c7386ee048a0a4cec2aabca802fb4fd80405914bfe4e9c",
+      "source_sha256": "1d0e4ef2f6fe464a26cdb5bea48dbceccb4c8a7de5b1ceda9514ed1be9aa4925",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/google-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 5,
+        "memory_basis": "X",
+        "dataset": "dataset_2",
+        "patch": "d3_west"
+      },
+      "mode": "bundled",
+      "circuit_sha256": "0cd88e81c79588d078ed7bb165ce7bc2f29a050fd5ff6772177ba6747bab4982",
+      "source_sha256": "a87144bdf1f9c039967934b1ff804a2c9c7e575490962c22723796f816937e7c",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/google-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "dataset": "dataset_2",
+        "patch": "d3_west"
+      },
+      "mode": "bundled",
+      "circuit_sha256": "a697b42cbfd7b13d3516b263009412af39aa75a466020d7624c2cdcecdf8e1d4",
+      "source_sha256": "4119c45280ac680c12f8fde28f7bac68fbdfe800f5e0d9227387fadde8b9f6de",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-long-range",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "8c3793ae147c3ff8976fe724b69d8c090ea3730291b98cf00dd284cd7247c0c0",
+      "source_sha256": null,
+      "provider_version": "sha256:544bb311a9f548fecd0ffc327cda280a8608113298a28762f9d574c2007bcf61",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/nvidia-superdense-nearest-neighbor",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "264015f2630a28bd43f7ad1f74db33fddb533a896a32ff7c157f67b129d0eee2",
+      "source_sha256": null,
+      "provider_version": "sha256:544bb311a9f548fecd0ffc327cda280a8608113298a28762f9d574c2007bcf61",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "f04a17a9004b2e16fa4ba830c05622f0900ef259ae75132b0d0f200b8c9c1b9a",
+      "source_sha256": "c69023338781a20e2bf40de3a1d6ec9fe68018a09dc6f6053142a9913a965418",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "57eaad78c5672b221cd9e60cc13d068143cac9079143ac18f1cc84087a2101b7",
+      "source_sha256": "b3fb96c82af5e534ae5b3546fa393332d931f493da627e52a276099cfc29e19f",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "45fdf4ffef5bf63bcd338da889b501f20000d2cd01283c788e2211514adb9bbf",
+      "source_sha256": "bfe869a68851e914bc8d68c7f5f0342f88ff07a0481a040a230cff5ae1ed99a0",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "00fbbd89006d4f38a657c4500a80a517f5370f34143cd5f2ea183d5e0d8a5863",
+      "source_sha256": "528448daac24552ff4342816c2a07a6cdfa6b393d48b980ae2af297b8733779d",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-si1000",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "9715a79768e7bf91df5be913066c2c537d3ec984426945ffef629a98f0456e36",
+      "source_sha256": "1729467f3398b0845a65669f707eaaca67c69f951aae6d878ebe72c6bbae2b36",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-si1000",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "c83ee3c7d9ba674edcefa25e2f8ce068db38df6200e9efe7b1feac62fe88e56d",
+      "source_sha256": "3bd70df220176ffd2b9144041bb6eedb313c6607f2d328f72a74b8ef34566dc7",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "57fe80717d4e5884ea93f9d171eaa17c8c692e93e970fe63f21aab7974af79ea",
+      "source_sha256": "b50217ee0e56f045dc256150952afb4c2d553661ccdb97e1a6b89576006a4b9c",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-uniform",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "82af0f31f74b4d0d4f2fc91e30f16edbd17da5f6c1f112d86a8344471971473e",
+      "source_sha256": "e107f3dace126aaa02c5ccda3ca5ce296b7281f6f8c19b3630f010b11c71dbec",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "d17d8ee1d70fc60ee6eed0377c8cef9b8d5d9cad349da5e22604b1792d5bb47d",
+      "source_sha256": "ee45e7af0d531602771db212c227e5547ed9de58843b08f29f9b8fdeeff0dbe2",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "802cb12a98a7ddb616f92737098a64f504c1b26cbd95995fa86e220ce69f8b84",
+      "source_sha256": "b26159de00810984d3111c2d8cc157e79262d813c5b69a67e0a90ea13602603b",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "b5446a43b517e6d64cf1518fffff60ab62b2b7d90a71af25cbc77e623343de10",
+      "source_sha256": "73503d17be713d27f8e3f2bcc4f9f306eb6dd6cff56e35f1c47c91659064ab2f",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-middle-out-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "212243e3ea1aba569ce70edf681484a07f6bb45217388740cc3934b2797c76f3",
+      "source_sha256": "c5933e63ea334a991bd0e6f3088b28bb40e7ddb44cd6abbbc9d93b488e47acde",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "6e9599b6beee04c8f4f7b6c769b45e64769953a2b239b2a250b583eaa351de91",
+      "source_sha256": "051786ac729e055df75b3efc80705227e75615d78cca0b0de20894daab484fc5",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "e168707d4a5c39e3e83bbae402711f3fcb7581d21df4a0d543a49f0569c6f5ac",
+      "source_sha256": "5d28fdbc07254834401431afba285bd2b54b95f262541a3d6cf8db8c8318b57c",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "8dee22e378c2f6ea71aa053326bdee9f2b5f97307f5ae89fc9809736ae0ddeb1",
+      "source_sha256": "f29c5b1c743f1ad56b518b8ac4060c9ace311dc78f3cc83c4f95c9261f9ec8da",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "3adbda9781a931c4771426e7d2b7a119d634c1b565657afd4fbc787441f39ba7",
+      "source_sha256": "2872c4cffa704321ccf086bb2c5752b73fbc8beba43b1c6a188a3ab7eea1701c",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-si1000",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "da487d665b1f026a6b4396d4e5009b29857eaa481d6168a4cdeac2bfc1b6e622",
+      "source_sha256": "adc311fa3b2d7dee4b93d3151a1a5fef6016e108e05e4bc98bab70a70336d483",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-si1000",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "6f3d1dc36d0b2963eea915677f5dce5757610cbc8a50e690d7034d0e74e3e896",
+      "source_sha256": "98b1a1d14ab52a35eab60cdd65984de3cc5c8f3e0c4623bac3c4f4a386a5fdab",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "e0847fa14b90c018e05be247285aab79d6211bb96ebb7798c685b559377d8698",
+      "source_sha256": "1efbf401ef58fc80c6a097c09ff6ad6e1327d7d183dd260c7a9c04b2d47b82f0",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-uniform",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "144642b6e0b30856847650adb06f24ce85965b1f3fcc5b86eaa02fa0712a2ae3",
+      "source_sha256": "6f76ac739429eec72a1336701b0ff8b6e81c02e438aafc433e3e20d825733498",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "4688ed5dcc75849ebdbceca772f04643ef3025967fc8b2df0783840bb619120f",
+      "source_sha256": "30a3f12c1d4e13fe4495c348dd48a9bea5200635f3092ccb0ff575d417adb564",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "c15bf24a539f5a0ed9a2d4e7f76553fb06af430c3ab1b7772b6ac6e1aac10696",
+      "source_sha256": "a7c40381a2d854718a7aff12e2c7461a85429c681afc96251630df57c02178ce",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "1219e5f58e7a1475ce54af3ac74bff52154fc4760fc0c4ef8a47475f88e30ddb",
+      "source_sha256": "39a7cf9eacff968148eb51cf5ed5c2105902b6395a7795f3ee824eaeb7ce4742",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "color/666/tesseract-superdense-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "f9d204440b5177bf1529867b09e18615429edb1434a872092fefe9e9c553ddf3",
+      "source_sha256": "86882913081a2a8114e25b1f7d8fa74aa1de98050c672712fc1cca29684ccb51",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-si1000-cz",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "aee3de1fbd9fb12f909c64dd547b8e1e0eba7a55773959b3618e16fbee893616",
+      "source_sha256": null,
+      "provider_version": "sha256:f05307bb96128760bc0cc1d8fe996969489bc7dd5937754af883308228c71f2c",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/clorco-uniform-cx",
+      "parameters": {
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001,
+        "distance": 3
+      },
+      "mode": "generated",
+      "circuit_sha256": "9e8d37dbc71b0d5afa436620982d2c2f8f784132cedf6f279b6b95e232673493",
+      "source_sha256": null,
+      "provider_version": "sha256:f05307bb96128760bc0cc1d8fe996969489bc7dd5937754af883308228c71f2c",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/pymatching-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "d50a533f90eae47ab70b1ee86689d7f2739305563b864cf66243c79b03f6471c",
+      "source_sha256": "867ba3ba1f432111269cc6f7cfdcd9449c6935a9f9f3820e89348e74bb1e8207",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/pymatching-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "6e311e046a995de22cb43db662a15b7d336a7338f9579357c3e61fc7360d3daf",
+      "source_sha256": "378879e0ca7737bcfc8e4faf890e3382926cb8d964f45b317526d3ae3e9e191a",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/pymatching-uniform",
+      "parameters": {
+        "distance": 9,
+        "rounds": 9,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "1abc8b40c49048e30777bb2b54c23496e9561a9c36c5e3f602f53a630c972b6f",
+      "source_sha256": "7a53a4413ca9591043208918e80ad19f87c5fbef9f272f3e1ba09f26bd54eb72",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/pymatching-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.005
+      },
+      "mode": "bundled",
+      "circuit_sha256": "bd5f4b3be41b86ae40d1eb86a33a7436d86c3da48331b2c0e764922f8dfefbe5",
+      "source_sha256": "205562fcd5bdf9de9ec513fd72742c132deb624011b0daf6cd28053ad147a381",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/pymatching-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.005
+      },
+      "mode": "bundled",
+      "circuit_sha256": "8459284cbec4f6ba57fa0ec5f0d6256456c440aa0c6ca6068256bb7a1cbabe67",
+      "source_sha256": "2da488f9d239d673677b0b490eaf330c5b13479f24604801ab0c2fabcc9adfaa",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/pymatching-uniform",
+      "parameters": {
+        "distance": 9,
+        "rounds": 9,
+        "memory_basis": "X",
+        "p": 0.005
+      },
+      "mode": "bundled",
+      "circuit_sha256": "cdc3f89ee0b5e95f3908f346e5079cfc706e9b13517b23bc0cc20e7eaa1c355f",
+      "source_sha256": "ce22ed974499c311f9859f188de0896af5228cda3c5ebe62fb7864fbd1a3ee38",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/relay-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "68d609d37a4cb6513cfc595614879b3e6cc1ad76a1b5c1793315b7e7b238e14f",
+      "source_sha256": "b076dc54598e08b497c16bf2183822ad66520344acd256115649df34045840e5",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/relay-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "9f6faaa310eb8c337ce8ea000b6364f88464210025f6ecbf6c60d1c45427cd0b",
+      "source_sha256": "52297970d3454c5866a085f459f394412d79b6b86a581213435e70b60dc89dbd",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/relay-uniform",
+      "parameters": {
+        "distance": 9,
+        "rounds": 9,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "6cbdd7c19f80281e18ec5e156d8c0536ca0551ab7e9a9ab90220f923129a9486",
+      "source_sha256": "fe44f36cfb0cb70e3550fed86fb2893877e016fd8e0691f55f1a0d205f82706b",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/relay-uniform",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "8bc956d3f53b1c04fb7e5e36df10161aa66d75130a8f775b958d31dea7b8f688",
+      "source_sha256": "37154e8696c93875e299452ad55c081d6bd2087f38753ca76244a26ac62f2443",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/relay-uniform",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "78e5f6a080e8bad9b6af876c54e5b46a34cafa80f83e7d71e22c93298018cff6",
+      "source_sha256": "288fb8b2b980056d498a9c286276c9a9d11cf6e59910e912b48ce35b2728ab37",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/relay-uniform",
+      "parameters": {
+        "distance": 9,
+        "rounds": 9,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "f4dc3821efa0e2b8d298a4889594fe367f18a8fbf3e87981bfb30cbcec0bfbad",
+      "source_sha256": "88788a71c3aa46db01c7f5eaba7f714f2418258af6336a477f40ec36d6b937f9",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/stim-uniform",
+      "parameters": {
+        "distance": 3,
+        "rounds": 1,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "generated",
+      "circuit_sha256": "c44e3e040b4a8a5f942e32f7ac60506a8ab55d8ddcf548c6ae226966b838ad99",
+      "source_sha256": null,
+      "provider_version": "sha256:3d5523a165c7297d1bd7cee391d0759d9b6c57efdfaccd4a355260ef7eac098e",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/tesseract-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "b4285858e45ec8ef6766d868d741893d45e7ceef8aef45040fc4db1be8773a23",
+      "source_sha256": "2e8f285bbb38d27f8d9ee81cb9ed112d8a594dfc39d835690fc4fd7a6a49fccb",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/tesseract-si1000",
+      "parameters": {
+        "distance": 3,
+        "rounds": 3,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "aee3de1fbd9fb12f909c64dd547b8e1e0eba7a55773959b3618e16fbee893616",
+      "source_sha256": "6326cdd837bd096c937feefcb9fa8e37b79d3a7495baca127674b44d90a4eae2",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/tesseract-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "39e8183e740b8f53d276d64d2e6eae99ffc57a697f31d479ab2413498e4fc2bc",
+      "source_sha256": "9a310e57d044c9cf87dc210a7a29e7540f5e925b5d346b4738a64126d4075792",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/tesseract-si1000",
+      "parameters": {
+        "distance": 5,
+        "rounds": 5,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "08b188848a67b0508bbc1be52bcbe759ef6a2215cc627e120181e35285e0b195",
+      "source_sha256": "50d986f57c2f3d55ca8a35a1283d31076e3f5e8a5a568ead838707d7539affb7",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/tesseract-si1000",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "X",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "eaec3887d99775775f2f77bd8b92486016653c5cca79bb8237cf61cd67b9dd09",
+      "source_sha256": "f29a934657d0219f6f4e43e7e3b753178dee66cd96d2a9011a56712f44f8bf76",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    },
+    {
+      "recipe_id": "surface/rotated/tesseract-si1000",
+      "parameters": {
+        "distance": 7,
+        "rounds": 7,
+        "memory_basis": "Z",
+        "p": 0.001
+      },
+      "mode": "bundled",
+      "circuit_sha256": "1a0c17cd67335d50ab31d95cdc6a8a6481b1193a6fc1dcbeb4ff4c8c72ed42c5",
+      "source_sha256": "ee591178862be7933ad2f5c88216e279b7e8205ac599a1728b7a6b873739cc8d",
+      "provider_version": "builtin-artifact-loader/0.0.0",
+      "status": "passed",
+      "portable_replay": "passed"
+    }
+  ],
+  "skipped_remote": []
+}
