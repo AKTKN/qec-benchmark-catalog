@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software together with the upstream references recorded for the circuits you use."
 type: software
 title: "qec-benchmark-catalog"
-version: 0.0.0
+version: 0.0.1
 date-released: 2026-12-03
 authors:
   - name: "qec-benchmark-catalog contributors"

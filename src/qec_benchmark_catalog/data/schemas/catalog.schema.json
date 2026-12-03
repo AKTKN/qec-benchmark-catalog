@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "QEC benchmark catalog catalog 0.1.0",
+  "title": "QEC benchmark catalog catalog 0.2.0",
   "type": "object",
   "properties": {
     "schema_version": {
-      "const": "0.1.0"
+      "const": "0.2.0"
     },
     "catalog_id": {
       "const": "qec-benchmark-catalog"
@@ -168,7 +168,11 @@
             "enum": [
               "surface",
               "color",
-              "bb"
+              "bb",
+              "hypergraph_product",
+              "lifted_product",
+              "generalized_bicycle",
+              "mitten"
             ]
           },
           "extraction": {
@@ -360,18 +364,39 @@
                 },
                 "validation": {
                   "type": "object"
+                },
+                "format": {
+                  "enum": [
+                    "stim",
+                    "dem",
+                    "matrix",
+                    "schedule",
+                    "csv",
+                    "npz"
+                  ]
                 }
               },
               "required": [
                 "id",
                 "parameters",
-                "sha256",
                 "size_bytes",
                 "locator",
                 "metadata",
                 "license"
               ],
-              "additionalProperties": false
+              "additionalProperties": false,
+              "anyOf": [
+                {
+                  "required": [
+                    "sha256"
+                  ]
+                },
+                {
+                  "required": [
+                    "source_blob_sha1"
+                  ]
+                }
+              ]
             }
           },
           "validation_profile": {
@@ -468,6 +493,133 @@
         "type": "string",
         "minLength": 1
       }
+    },
+    "paper_data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "parameters": {
+            "type": "object"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "locator": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "upstream_path": {
+                "type": "string"
+              },
+              "archive": {
+                "type": "object",
+                "properties": {
+                  "member": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "header_offset": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "compressed_size": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "crc32": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "archive_checksum": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "member",
+                  "header_offset",
+                  "compressed_size"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "additionalProperties": false
+          },
+          "bundled_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metadata": {
+            "type": "object"
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1
+          },
+          "redistribution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_blob_sha1": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "validation": {
+            "type": "object"
+          },
+          "format": {
+            "enum": [
+              "stim",
+              "dem",
+              "matrix",
+              "schedule",
+              "csv",
+              "npz"
+            ]
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "parameters",
+          "size_bytes",
+          "locator",
+          "metadata",
+          "license",
+          "source_id"
+        ],
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "required": [
+              "sha256"
+            ]
+          },
+          {
+            "required": [
+              "source_blob_sha1"
+            ]
+          }
+        ]
+      }
     }
   },
   "required": [
@@ -479,7 +631,8 @@
     "description",
     "sources",
     "recipes",
-    "notes"
+    "notes",
+    "paper_data"
   ],
   "additionalProperties": false
 }

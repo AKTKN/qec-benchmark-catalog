@@ -6,7 +6,10 @@ import math
 from importlib.resources import files
 from typing import Any
 
-import stim
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    import stim
 from jsonschema import Draft202012Validator, validators
 from jsonschema.exceptions import SchemaError as JsonSchemaError
 from referencing import Registry
@@ -41,13 +44,16 @@ def parameter_errors(schema: dict, parameters: dict) -> list:
         raise SchemaError(f"Unresolvable local parameter-schema reference: {exc}") from exc
 
 
-def schema_document(name: str) -> dict:
+def schema_document(name: str, version: str = "0.2.0") -> dict:
+    if version not in ("0.1.0", "0.2.0"):
+        raise SchemaError(f"Unsupported schema version {version!r}")
+    filename = f"{name}-0.1.0.schema.json" if version == "0.1.0" else f"{name}.schema.json"
     return json.loads(files("qec_benchmark_catalog").joinpath(
-        "data", "schemas", f"{name}.schema.json").read_text(encoding="utf-8"))
+        "data", "schemas", filename).read_text(encoding="utf-8"))
 
 
 def validate_document(document: dict, name: str) -> None:
-    validator = Draft202012Validator(schema_document(name))
+    validator = Draft202012Validator(schema_document(name, document.get("schema_version", "0.2.0")))
     errors = sorted(validator.iter_errors(document), key=lambda e: str(list(e.path)))
     if errors:
         details = "; ".join(f"{'.'.join(map(str, e.path)) or '$'}: {e.message}"
@@ -60,6 +66,11 @@ def validate_catalog(document: dict) -> None:
     sources = {source["id"]: source for source in document["sources"]}
     if len(sources) != len(document["sources"]):
         raise SchemaError("Source IDs must be unique")
+    paper_ids: set[str] = set()
+    for record in document.get("paper_data", []):
+        if record["id"] in paper_ids or record["source_id"] not in sources:
+            raise SchemaError("Duplicate paper-data ID or unknown paper-data source")
+        paper_ids.add(record["id"])
     recipes: set[str] = set()
     for recipe in document["recipes"]:
         if recipe["id"] in recipes:
@@ -92,9 +103,10 @@ def validate_catalog(document: dict) -> None:
 def circuit_checks(circuit: stim.Circuit, structure: dict[str, Any], *,
                    strict_dem: bool = False) -> list[dict]:
     """Check ordering-sensitive metadata and optionally exact DEM conversion."""
+    import stim
     checks = [{"name": "stim_parse", "status": "passed", "stim_version": stim.__version__}]
     if circuit.num_detectors <= 0 or circuit.num_observables <= 0:
-        raise IntegrityError("A Tier S memory circuit must have detectors and logical observables")
+        raise IntegrityError("A memory circuit must have detectors and logical observables")
     for field_name, expected in (("detector_bases", circuit.num_detectors),
                                  ("observable_labels", circuit.num_observables)):
         values = structure.get(field_name)

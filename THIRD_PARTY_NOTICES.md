@@ -83,3 +83,7 @@ Exported metadata retains source identity, pinned revision, source license,
 paper references and artifact location. Preserve these fields when sharing
 benchmark inputs or results. Cite the original construction and circuit source
 along with the catalog snapshot used to retrieve it.
+
+## Additional sources in 0.0.1
+
+The source records and pinned upstream locators in `catalog/inputs/extended.json` are authoritative for the newly indexed data. Bundled QUITS classical matrices are distributed under the original MIT notice (Mingyu Kang); bundled Malcolm SHYPS CSVs are distributed under the original MIT notice (Photonic Inc.). Both notices are included in `data/licenses`. The optional native QUITS dependency retains its upstream license. Bicycle Race data are CC BY 4.0; Yarn is MIT; dist-m4ri is GPL-2.0-only. Newly indexed large source files are not redistributed in this archive: they are retrieved into the user's local cache under their respective upstream terms. No third-party license is changed by this catalog.

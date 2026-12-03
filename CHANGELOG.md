@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.1 — rebuilt distribution
+
+- Expand to 19 sources and 93 recipes, including source-qualified HGP, LP, GB and Mitten presets.
+- Add DEM-only result types, companion paper-data access, and verified source prefetch.
+- Schema 0.2.0; preserve 0.1.0 portable lock reading.
+- Preserve resolved provider noise parameters.
+- See `docs/reconstruction.md` for recovery differences and verification scope.
+
 ## 0.0.0 — 2026-12-03
 
 Initial source-aware circuit catalog for Tier S quantum-memory benchmarks.

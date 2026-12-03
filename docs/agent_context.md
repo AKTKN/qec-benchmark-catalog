@@ -65,3 +65,7 @@ Keep README examples executable and keep the source inventory synchronized with 
 The intended `qec-decoder-sim` seam is circuit preparation: obtain the bundle once, preserve its metadata in the run manifest, and let the runtime build decoder-specific views and DEMs. No modification to that external repository is required for this catalog's initial release.
 
 See [the integration contract](qec_decoder_sim.md). Inspect the actual runtime checkout before implementing an adapter; historical snapshots and accepted plans do not establish its latest state.
+
+## 0.0.1 recovery contract
+
+The new presets in `catalog/inputs/extended.json` bind source revisions and protocol options. The merged catalog is generated with `tools/build_catalog.py`. QUITS uses a separately installed pinned native generator, and Yarn uses verified matrix and gate-schedule inputs. Large new source files are remote/cache-backed in the recovered distribution. Never represent indexed bytes as locally validated circuit outputs. Read `reconstruction.md` for actual evidence.

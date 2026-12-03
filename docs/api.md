@@ -151,3 +151,7 @@ qec-catalog --offline validate prepared/example/lock.json --strict-dem
 `validate` without a lock checks the selected snapshot; with a lock, it checks the exported bundle. Global `--snapshot`, `--cache-dir`, and `--offline` options precede the command. `fetch` also accepts `--offline` after its recipe argument.
 
 The Python API is the preferred integration point for a simulator. The CLI is useful for preparing inspectable inputs and automating data acquisition in scripts.
+
+## 0.0.1 additions
+
+`Catalog.load` and `Catalog.load_lock` return `CircuitBundle | DemBundle`. `DemBundle.dem` is a `stim.DetectorErrorModel`; a `DemOnlyWarning` is emitted on each load, including cache and portable replay. `Catalog.paper_data(source=None)` lists companion records; `fetch_paper_data(id, destination=None)` returns verified bytes or writes an explicitly selected file. `Catalog.prefetch(source=None, recipe_id=None, include_paper_data=True)` verifies source bytes without generating circuits. See `presets.md` and `reconstruction.md`.

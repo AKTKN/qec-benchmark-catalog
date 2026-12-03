@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qec-benchmark-catalog"
-version = "0.0.0"
+version = "0.0.1"
 description = "Versioned, source-qualified Stim circuits for quantum error-correction benchmarks"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -24,6 +24,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+quits = ["quits @ git+https://github.com/mkangquantum/quits.git@159ab39b614a061ee84c961831b7aab6350898e5", "networkx==3.4.2"]
 dev = ["pytest>=7", "build>=1", "ruff>=0.8"]
 
 [project.scripts]

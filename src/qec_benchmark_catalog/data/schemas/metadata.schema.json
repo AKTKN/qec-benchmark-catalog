@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "QEC benchmark catalog metadata 0.1.0",
+  "title": "QEC benchmark catalog metadata 0.2.0",
   "type": "object",
   "properties": {
     "schema_version": {
-      "const": "0.1.0"
+      "const": "0.2.0"
     },
     "identity": {
       "type": "object",
@@ -33,7 +33,11 @@
           "enum": [
             "surface",
             "color",
-            "bb"
+            "bb",
+            "hypergraph_product",
+            "lifted_product",
+            "generalized_bicycle",
+            "mitten"
           ]
         },
         "source_id": {
@@ -137,10 +141,6 @@
     "structure": {
       "type": "object",
       "properties": {
-        "num_qubits": {
-          "type": "integer",
-          "minimum": 0
-        },
         "num_detectors": {
           "type": "integer",
           "minimum": 0
@@ -149,12 +149,25 @@
           "type": "integer",
           "minimum": 0
         },
+        "num_qubits": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
         "num_measurements": {
-          "type": "integer",
+          "type": [
+            "integer",
+            "null"
+          ],
           "minimum": 0
         },
         "num_ticks": {
-          "type": "integer",
+          "type": [
+            "integer",
+            "null"
+          ],
           "minimum": 0
         },
         "data_qubit_ids": {
@@ -431,8 +444,33 @@
           ]
         },
         "circuit_sha256": {
-          "type": "string",
-          "pattern": "^[0-9a-f]{64}$"
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dem_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_blob_sha1": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{40}$"
         },
         "serialization": {
           "type": "object",
@@ -474,6 +512,8 @@
         "source_locator",
         "artifact_id",
         "circuit_sha256",
+        "dem_sha256",
+        "source_blob_sha1",
         "serialization",
         "resolved_generation",
         "dependency_versions",
@@ -546,11 +586,19 @@
         },
         "strict_raw_dem": {
           "type": "boolean"
+        },
+        "has_circuit": {
+          "type": "boolean"
+        },
+        "has_dem": {
+          "type": "boolean"
         }
       },
       "required": [
         "detector_basis_labels",
-        "strict_raw_dem"
+        "strict_raw_dem",
+        "has_circuit",
+        "has_dem"
       ],
       "additionalProperties": false
     },

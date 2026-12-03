@@ -30,6 +30,14 @@ def main(argv: list[str] | None = None) -> int:
     group.add_argument("--params-file", type=Path)
     fetch.add_argument("--output", required=True, type=Path)
     fetch.add_argument("--offline", dest="fetch_offline", action="store_true")
+    prefetch = commands.add_parser("prefetch", help="Retrieve and verify all selected source bytes")
+    prefetch.add_argument("--source")
+    prefetch.add_argument("--recipe")
+    prefetch.add_argument("--no-paper-data", action="store_true")
+    paper = commands.add_parser("paper-data", help="List or download companion paper datasets")
+    paper.add_argument("--source")
+    paper.add_argument("--id")
+    paper.add_argument("--output", type=Path)
     validate = commands.add_parser("validate", help="Validate the snapshot or an exported bundle")
     validate.add_argument("lock", nargs="?", help="Exported lock.json")
     validate.add_argument("--strict-dem", action="store_true")
@@ -56,6 +64,15 @@ def main(argv: list[str] | None = None) -> int:
             lock_path = bundle.export(args.output)
             result = {"lock": str(lock_path), "identity": bundle.metadata.identity,
                       "circuit_sha256": bundle.metadata.provenance["circuit_sha256"]}
+        elif args.command == "prefetch":
+            result = catalog.prefetch(source=args.source, recipe_id=args.recipe, include_paper_data=not args.no_paper_data)
+        elif args.command == "paper-data":
+            if args.id:
+                if args.output is None:
+                    raise ValueError("--id requires --output")
+                result = {"path": str(catalog.fetch_paper_data(args.id, args.output))}
+            else:
+                result = catalog.paper_data(source=args.source)
         else:
             if args.lock:
                 result = catalog.validate(catalog.load_lock(args.lock), strict_dem=args.strict_dem)

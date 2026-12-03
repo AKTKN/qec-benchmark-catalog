@@ -6,7 +6,7 @@ Read `README.md`, `docs/agent_context.md`, and the documentation relevant to the
 
 ## Scope
 
-This repository supplies source-aware Stim circuits and metadata. Its initial scope is Tier S memory experiments: rotated CSS surface, 6.6.6 color superdense/middle-out, and BB72/BB144/BB288 under circuit-level noise. Keep source variants separately identifiable.
+This repository supplies source-aware Stim circuits, published DEMs, and paper data. It covers rotated surface, color, BB, HGP/SHYPS, LP, GB, and Mitten memory benchmarks. Keep source variants separately identifiable. Named presets fix scientific conditions internally; do not add unnecessary user-facing controls. DEM-only data must never be converted into a fictitious physical circuit.
 
 Sampling, decoding, scheduling, and benchmark result storage belong to consumers such as `qec-decoder-sim`. Keep integrations at the circuit-preparation boundary. User instructions define the current task scope.
 

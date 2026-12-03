@@ -81,3 +81,7 @@ Unknown scientific quantities use explicit null values or documented absence. In
 `CircuitBundle.export()` writes a lock containing the complete resolved request and the delivered circuit/metadata file identities. Loading it checks the supported schema, request digest, file digests, identity consistency, and circuit structure. A lock is a local, self-contained prepared-input record; `load_lock()` does not execute its embedded recipe.
 
 Use the API to create locks. Hand-editing a lock or its associated metadata invalidates its recorded identities. Consumer transformations should be recorded as newly derived inputs with their own provenance.
+
+## Schema 0.2.0
+
+Adds HGP, LP, GB and Mitten families, artifact formats, optional Git blob identities, companion data, DEM-only structure and capability flags. `has_dem` indicates a directly returned published DEM, while `strict_raw_dem` indicates a successfully checked circuit-to-DEM conversion. Physical circuit fields are null for DEM-only records. Old 0.1.0 schemas are retained for portable replay.

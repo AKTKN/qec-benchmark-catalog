@@ -7,6 +7,7 @@ No decoder benchmark or large Monte Carlo workload is performed.
 from __future__ import annotations
 
 import argparse
+import importlib.metadata
 import json
 import platform
 from collections import Counter
@@ -45,6 +46,16 @@ def main() -> None:
         for info in catalog.search():
             recipe = info.to_dict()
             if info.kind == "generator":
+                if not args.network and any(not x.get("bundled_path") for x in recipe.get("provider_config", {}).get("inputs", {}).values()):
+                    skipped.append({"recipe_id":info.id,"reason":"remote generator inputs"})
+                    continue
+                if recipe.get("provider") == "quits_preset":
+                    try:
+                        importlib.metadata.version("quits")
+                    except importlib.metadata.PackageNotFoundError:
+                        if args.network: raise
+                        skipped.append({"recipe_id":info.id,"reason":"optional QUITS dependency absent"})
+                        continue
                 selections = [(example_parameters(recipe), "generated")]
             else:
                 selections = []
@@ -58,9 +69,10 @@ def main() -> None:
                 bundle = catalog.load(info.id, **parameters)
                 export_path = bundle.export(root / "exports" / str(len(results)))
                 replay = qbc.Catalog.open(offline=True).load_lock(export_path)
-                if replay.circuit != bundle.circuit or replay.metadata.to_dict() != bundle.metadata.to_dict():
+                payload = "dem" if isinstance(bundle, qbc.DemBundle) else "circuit"
+                if getattr(replay,payload) != getattr(bundle,payload) or replay.metadata.to_dict() != bundle.metadata.to_dict():
                     raise AssertionError("Portable replay changed the installed result")
-                if not bundle.metadata.capabilities["strict_raw_dem"]:
+                if payload == "circuit" and not bundle.metadata.capabilities["strict_raw_dem"]:
                     raise AssertionError("Release circuit did not pass strict raw DEM conversion")
                 results.append({"recipe_id": info.id, "parameters": parameters, "mode": mode,
                     "circuit_sha256": bundle.metadata.provenance["circuit_sha256"],

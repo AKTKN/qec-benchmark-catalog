@@ -10,6 +10,8 @@ from ..errors import IntegrityError, ProviderError
 from ..models import ProviderOutput
 
 _BUILTINS = {
+    "quits_preset": "qec_benchmark_catalog.providers.quits_preset",
+    "yarn_preset": "qec_benchmark_catalog.providers.yarn_preset",
     "stim": "qec_benchmark_catalog.providers.stim_builtin",
     "clorco": "qec_benchmark_catalog.providers.clorco",
     "gong": "qec_benchmark_catalog.providers.gong",

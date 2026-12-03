@@ -43,3 +43,7 @@ The minimal runtime change is a preparation adapter that accepts the catalog bun
 The historical public `qec-decoder-sim` snapshot inspected during the design audit was commit `cea5670142301cf832a17da05586929034068dd0`. Its circuit-building seam and detector-coordinate conventions informed this contract. The current runtime checkout must be inspected before implementing its adapter; this document does not assert the state of a later checkout.
 
 Source: [AKTKN/qec-decoder-sim](https://github.com/AKTKN/qec-decoder-sim).
+
+## Published DEM input
+
+Dispatch on `isinstance(bundle, DemBundle)` before accessing `.circuit`. Circuit bundles can use the simulator's normal sampling/view/DEM pipeline. A DEM-only bundle supports only a DEM-aware decoder evaluation or DEM sampling pipeline; do not reconstruct a physical circuit or assume unknown detector-basis mappings. Save the portable lock and metadata with the benchmark outputs.

@@ -52,3 +52,7 @@ An artifact may reside inside a released archive. Its provenance includes both t
 ## Shared HPC filesystems
 
 Prepare a finite set of circuits before launching workers. Give each physical condition one exported bundle or a reference to a shared prepared object. Avoid source downloads, generator invocations, and per-shot files inside the simulation loop. Node-local scratch and a durable experiment directory can be managed by the consuming simulator.
+
+## Preparing new presets
+
+Use `qec-catalog prefetch --source SOURCE` or `--recipe RECIPE` with a persistent cache. It fetches and verifies source bytes, including generator inputs. QUITS also requires `pip install '.[quits]'` before offline execution. `prefetch` does not run a circuit generator or claim that its output passes scientific validation.

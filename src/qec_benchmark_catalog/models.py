@@ -6,7 +6,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Mapping
 
-import stim
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    import stim
 
 from ._util import atomic_write, digest_bytes, json_bytes, verify_digest
 from .errors import IntegrityError
@@ -94,6 +97,42 @@ class CircuitBundle:
         if self.source_bytes is not None:
             payloads["source.stim"] = self.source_bytes
         # Publish the lock last so its presence marks a complete portable bundle.
+        payloads["lock.json"] = json_bytes(lock)
+        for name, data in payloads.items():
+            destination = directory / name
+            if destination.exists() and destination.read_bytes() != data:
+                raise IntegrityError(f"Export would overwrite different content: {destination}")
+        for name, data in payloads.items():
+            if not (directory / name).exists():
+                atomic_write(directory / name, data)
+        return directory / "lock.json"
+
+
+class DemOnlyWarning(UserWarning):
+    """Published data provide a detector error model, not a physical circuit."""
+
+
+@dataclass
+class DemBundle:
+    """A published Stim DetectorErrorModel; intentionally no circuit attribute."""
+
+    dem: stim.DetectorErrorModel
+    metadata: CircuitMetadata
+    lock: dict[str, Any] = field(repr=False)
+    source_bytes: bytes | None = field(default=None, repr=False)
+
+    def export(self, directory: str | Path) -> Path:
+        directory = Path(directory)
+        dem_data = str(self.dem).encode("utf-8")
+        verify_digest(dem_data, self.metadata.provenance["dem_sha256"], "DEM")
+        meta_data = json_bytes(self.metadata.to_dict())
+        lock = deepcopy(self.lock)
+        lock.update(dem_file="model.dem", metadata_file="metadata.json",
+                    metadata_sha256=digest_bytes(meta_data))
+        payloads = {"model.dem": dem_data, "metadata.json": meta_data}
+        if self.source_bytes is not None:
+            verify_digest(self.source_bytes, self.metadata.provenance["source_sha256"], "original source")
+            payloads["source.dem"] = self.source_bytes
         payloads["lock.json"] = json_bytes(lock)
         for name, data in payloads.items():
             destination = directory / name

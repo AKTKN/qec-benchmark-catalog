@@ -153,10 +153,14 @@ def main() -> None:
         data = json.loads(references_path.read_text())
         sources.extend(source(s) for s in data["sources"])
         recipes.extend(data["recipes"])
+    extended = json.loads((INPUT / "extended.json").read_text())
+    sources.extend(extended["sources"])
+    recipes.extend(extended["recipes"])
     snapshot = {
-        "schema_version": "0.1.0", "catalog_id": "qec-benchmark-catalog",
-        "snapshot_id": "tier-s-0.0.0", "release_version": "0.0.0", "created": "2026-12-03",
-        "description": "Source-qualified Tier S circuit-level quantum-memory datasets: rotated CSS surface, 6.6.6 superdense/middle-out color, and BB72/144/288.",
+        "schema_version": "0.2.0", "catalog_id": "qec-benchmark-catalog",
+        "snapshot_id": "catalog-0.0.1", "release_version": "0.0.1", "created": "2026-12-03",
+        "description": "Source-qualified circuit-level quantum-memory benchmarks and published detector error models.",
+        "paper_data": sorted(extended["paper_data"], key=lambda x: x["id"]),
         "sources": sorted(sources, key=lambda x: x["id"]),
         "recipes": sorted(recipes, key=lambda x: x["id"]),
         "notes": ["Artifact selections are finite; generator recipes declare parameter domains.",

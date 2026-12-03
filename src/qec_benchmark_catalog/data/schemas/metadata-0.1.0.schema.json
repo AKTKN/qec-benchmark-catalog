@@ -1,0 +1,577 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QEC benchmark catalog metadata 0.1.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "identity": {
+      "type": "object",
+      "properties": {
+        "recipe_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "request_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "family": {
+          "enum": [
+            "surface",
+            "color",
+            "bb"
+          ]
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "generator",
+            "artifact"
+          ]
+        }
+      },
+      "required": [
+        "recipe_id",
+        "recipe_revision",
+        "snapshot_id",
+        "snapshot_sha256",
+        "request_id",
+        "family",
+        "source_id",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "parameters": {
+      "type": "object"
+    },
+    "code": {
+      "type": "object",
+      "properties": {
+        "n": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "k": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "d": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "experiment": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "memory"
+        },
+        "round_unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "boundary_protocol": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "round_unit",
+        "boundary_protocol"
+      ]
+    },
+    "extraction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "noise": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level": {
+          "const": "circuit"
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "level",
+        "definition"
+      ]
+    },
+    "structure": {
+      "type": "object",
+      "properties": {
+        "num_qubits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "num_detectors": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "num_observables": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "num_measurements": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "num_ticks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "data_qubit_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true
+        },
+        "x_ancilla_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true
+        },
+        "z_ancilla_ids": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "uniqueItems": true
+        },
+        "detector_bases": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "enum": [
+              "X",
+              "Y",
+              "Z",
+              null
+            ]
+          }
+        },
+        "observable_labels": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "detector_semantics": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "num_qubits",
+        "num_detectors",
+        "num_observables",
+        "num_measurements",
+        "num_ticks",
+        "detector_bases",
+        "observable_labels"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revision": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revision_kind": {
+              "enum": [
+                "git_commit",
+                "package_release",
+                "dataset_release"
+              ]
+            },
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_file": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "naming_rules": {
+              "type": "string"
+            },
+            "provenance_notes": {
+              "type": "string"
+            },
+            "references": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "url": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "relation": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "evidence": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "id",
+                  "url",
+                  "relation"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "entrypoints": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "extensions": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "url",
+            "revision",
+            "revision_kind",
+            "license",
+            "provenance_notes"
+          ],
+          "additionalProperties": false,
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "revision_kind": {
+                    "const": "git_commit"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "revision": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{40}$"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "provider_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provider_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "environment": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "source_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_locator": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "upstream_path": {
+                  "type": "string"
+                },
+                "archive": {
+                  "type": "object",
+                  "properties": {
+                    "member": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "header_offset": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "compressed_size": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "crc32": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "archive_checksum": {
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "member",
+                    "header_offset",
+                    "compressed_size"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "url"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "artifact_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "circuit_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "serialization": {
+          "type": "object",
+          "properties": {
+            "method": {
+              "type": "string",
+              "minLength": 1
+            },
+            "stim_version": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "method",
+            "stim_version"
+          ],
+          "additionalProperties": false
+        },
+        "resolved_generation": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "dependency_versions": {
+          "type": "object"
+        },
+        "transformations": {
+          "type": "array"
+        }
+      },
+      "required": [
+        "source",
+        "provider_id",
+        "provider_version",
+        "environment",
+        "source_sha256",
+        "source_locator",
+        "artifact_id",
+        "circuit_sha256",
+        "serialization",
+        "resolved_generation",
+        "dependency_versions",
+        "transformations"
+      ],
+      "additionalProperties": false
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "relation"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "paper_protocol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "numerical_reproduction": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "checks",
+        "paper_protocol",
+        "numerical_reproduction"
+      ],
+      "additionalProperties": false
+    },
+    "capabilities": {
+      "type": "object",
+      "properties": {
+        "detector_basis_labels": {
+          "type": "boolean"
+        },
+        "strict_raw_dem": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "detector_basis_labels",
+        "strict_raw_dem"
+      ],
+      "additionalProperties": false
+    },
+    "extensions": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "identity",
+    "parameters",
+    "code",
+    "experiment",
+    "extraction",
+    "noise",
+    "structure",
+    "provenance",
+    "references",
+    "validation",
+    "capabilities",
+    "extensions"
+  ],
+  "additionalProperties": false
+}

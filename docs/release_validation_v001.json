@@ -1,0 +1,20 @@
+{
+  "release_version": "0.0.1",
+  "status": "reconstructed_static_validation_passed_runtime_validation_pending",
+  "checks": {
+    "source_count": 19,
+    "recipes": {"generator": 35, "artifact": 56, "reference": 2},
+    "fixed_selections": 130,
+    "bundled_stim_circuits": 58,
+    "bundled_classical_matrices": 3,
+    "bundled_paper_csv": 12,
+    "bundled_source_integrity_verified": 73,
+    "paper_data_records": 15,
+    "static_pytest": {"passed": 19, "file": "tests/test_recovered_catalog.py"}
+  },
+  "limitations": [
+    "Original 0.0.1 archive and commit not recovered; this is a reconstruction.",
+    "Stim unavailable; full circuit, DEM, generator, and portable replay tests not executed.",
+    "Additional upstream files require network-enabled prefetch."
+  ]
+}

@@ -5,3 +5,4 @@
 src/qec_benchmark_catalog/_vendor/** -text
 src/qec_benchmark_catalog/data/artifacts/** -text
 src/qec_benchmark_catalog/data/licenses/** -text
+src/qec_benchmark_catalog/data/paper_data/** -text whitespace=cr-at-eol

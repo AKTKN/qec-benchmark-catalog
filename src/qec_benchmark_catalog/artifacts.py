@@ -1,6 +1,7 @@
 """Pinned downloads and byte-addressed cache, with optional ZIP range access."""
 from __future__ import annotations
 
+import hashlib
 import struct
 import re
 import urllib.error
@@ -18,7 +19,7 @@ def _http_bytes(url: str, *, headers: dict | None = None, limit: int = MAX_ARTIF
                 require_range: bool = False) -> bytes:
     if not url.startswith("https://"):
         raise SourceUnavailableError("Remote artifact locators must use HTTPS")
-    request = urllib.request.Request(url, headers={"User-Agent": "qec-benchmark-catalog/0.0.0",
+    request = urllib.request.Request(url, headers={"User-Agent": "qec-benchmark-catalog/0.0.1",
                                                    **(headers or {})})
     try:
         with urllib.request.urlopen(request, timeout=45) as response:
@@ -33,7 +34,7 @@ def _http_bytes(url: str, *, headers: dict | None = None, limit: int = MAX_ARTIF
     except (urllib.error.URLError, OSError) as exc:
         raise SourceUnavailableError(f"Cannot retrieve pinned artifact {url}: {exc}") from exc
     if len(data) > limit:
-        raise SourceUnavailableError(f"Artifact exceeds the {limit}-byte download bound")
+        raise IntegrityError(f"Artifact exceeds the expected {limit}-byte length")
     return data
 
 
@@ -77,10 +78,35 @@ def _zip_member(locator: dict) -> bytes:
     return data
 
 
+def verify_source_bytes(data: bytes, artifact: dict) -> None:
+    """Check all pinned digests and byte length before accepting source bytes."""
+    if artifact.get("sha256"):
+        verify_digest(data, artifact["sha256"], artifact["id"])
+    if artifact.get("source_blob_sha1"):
+        header = f"blob {len(data)}\0".encode("ascii")
+        actual = hashlib.sha1(header + data).hexdigest()
+        if actual != artifact["source_blob_sha1"]:
+            raise IntegrityError(f"Git blob SHA1 mismatch for {artifact['id']}")
+    if not (artifact.get("sha256") or artifact.get("source_blob_sha1")):
+        raise IntegrityError("Artifact has no pinned digest")
+    if len(data) != artifact["size_bytes"]:
+        raise IntegrityError(f"Byte length mismatch for {artifact['id']}")
+
+
+def source_cache_path(artifact: dict, cache_dir: Path) -> Path:
+    # Preserve 0.0.0 cache names for Stim files.
+    key = artifact.get("sha256") or ("git-" + artifact.get("source_blob_sha1", ""))
+    if not re.fullmatch(r"(?:[a-f0-9]{64}|git-[a-f0-9]{40})", key):
+        raise IntegrityError("Invalid source digest")
+    fmt = artifact.get("format", "stim")
+    if fmt not in ("stim", "dem", "matrix", "schedule", "csv", "npz"):
+        raise IntegrityError("Unsupported source format")
+    return cache_dir / "sources" / f"{key}.{fmt}"
+
+
 def obtain_artifact(artifact: dict, *, data_root: Path, cache_dir: Path,
                     offline: bool) -> tuple[bytes, str]:
-    expected = artifact["sha256"]
-    cached = cache_dir / "sources" / f"{expected}.stim"
+    cached = source_cache_path(artifact, cache_dir)
     bundled = artifact.get("bundled_path")
     locations = [(cached, "cache")]
     if bundled:
@@ -88,16 +114,12 @@ def obtain_artifact(artifact: dict, *, data_root: Path, cache_dir: Path,
     for path, origin in locations:
         if path.is_file():
             data = path.read_bytes()
-            verify_digest(data, expected, str(path))
-            if len(data) != artifact["size_bytes"]:
-                raise IntegrityError(f"Byte length mismatch for {artifact['id']}")
+            verify_source_bytes(data, artifact)
             return data, origin
     if offline:
-        raise OfflineError(f"Artifact {artifact['id']} is not bundled or cached (SHA256 {expected})")
+        raise OfflineError(f"Artifact {artifact['id']} is not bundled or cached; run prefetch online first")
     locator = artifact["locator"]
-    data = _zip_member(locator) if locator.get("archive") else _http_bytes(locator["url"])
-    verify_digest(data, expected, artifact["id"])
-    if len(data) != artifact["size_bytes"]:
-        raise IntegrityError(f"Byte length mismatch for {artifact['id']}")
+    data = _zip_member(locator) if locator.get("archive") else _http_bytes(locator["url"], limit=artifact["size_bytes"])
+    verify_source_bytes(data, artifact)
     atomic_write(cached, data)
     return data, "downloaded"
