@@ -11,7 +11,7 @@ def test_inventory():
     c = Catalog.open(offline=True)
     assert __version__ == '0.0.1'
     assert len(c.snapshot()['sources']) == 19
-    assert Counter(r.kind for r in c.search(include_reference=True)) == {'generator':35,'artifact':56,'reference':2}
+    assert Counter(r.kind for r in c.search(include_reference=True)) == {'generator':36,'artifact':56,'reference':2}
     assert sum(len(r.get('artifacts',[])) for r in c.snapshot()['recipes']) == 130
     assert len(c.paper_data()) == 15
 

@@ -6,7 +6,7 @@ select the bundle type through the public API and preserve the source metadata.
 
 ![Circuit retrieval and consumption](figures/catalog_workflow.svg)
 
-The figure describes the package boundary. The final simulator step is a consumer integration, not a claim that a particular released version of `qec-decoder-sim` already calls this package.
+The figure shows the package boundary and the consumer integration described below.
 
 ## Preparation boundary
 
@@ -17,6 +17,10 @@ inputs again. Export the selected bundle and carry its digest, metadata, and
 lock into the benchmark manifest. `Catalog.open(offline=True).load_lock(path)`
 verifies the exported files locally, without consulting the preparation
 environment or regenerating the payload.
+
+The lock embeds the original recipe, source, provider version and snapshot
+digest. A new bundled recipe changes the digest used when resolving a fresh
+request. Previously exported locks verify against their embedded identities.
 
 `qec-catalog fetch` reports `payload_kind` (`circuit` or `dem`) and
 `payload_sha256`. Circuit consumers can also read the existing `circuit_sha256`
@@ -40,12 +44,37 @@ The circuit's physical identity and a decoder's detector selection are separate 
 
 Use the provider's detector semantics when available. The ordered
 `structure.detector_bases` may contain X, Y, Z, and null. A null table indicates
-that the source supplies no classifications. The pinned Clorco provider
-identifies its fourth coordinate as the Chromobius color and basis coordinate.
+that the source supplies no classifications. The pinned Clorco provider and
+the Lee tri-optimal recipe supply the Chromobius color and basis coordinate.
 If the source lacks authority for a requested classification, require an
 explicit consumer mapping or select the full-detector view.
 
 Logical-only error mechanisms must remain present after a detector projection. The catalog's provenance should be retained alongside the view mapping and DEM conversion options.
+
+### Lee tri-optimal full detector view
+
+With a simulator version that recognizes `color/666/color-code-stim-tri-optimal`,
+prepare the full detector view from the [exported catalog lock](sources.md#lee-tri-optimal-memory).
+The simulator verifies the recipe and pinned source identity, then checks the
+basis labels against the returned circuit coordinates in detector ID order.
+
+```python
+from qec_decoder_sim.dem_manager import DemMatrixSpec
+from qec_decoder_sim.inputs import SourceSpec, prepare_source, prepare_view
+
+source = prepare_source(
+    SourceSpec("portable_bundle", lock="prepared/lee-tri-optimal/lock.json"),
+    offline=True,
+)
+view = prepare_view(
+    source, "full", color_coordinates=True,
+    preprocessing=DemMatrixSpec(input_dem="raw", merge_policy="none"),
+)
+```
+
+The full view uses the raw DEM and keeps the circuit's detector and observable
+order. Chromobius compatibility also depends on the error mechanisms and
+excitation structure of the supplied DEM. See the [Chromobius API reference](https://github.com/quantumlib/chromobius/blob/main/doc/chromobius_api_reference.md).
 
 ## DEM preparation
 
@@ -53,13 +82,15 @@ The catalog supplies the circuit used to derive a DEM. Record the actual Stim ve
 
 For the accepted surface-memory baseline, the physical model uses an undecomposed DEM with `decompose_errors=False`, `approximate_disjoint_errors=False`, and `allow_gauge_detectors=False`. Other recipes can expose their tested capabilities, while each consumer chooses and records the conversion it actually uses.
 
-## Integration work
+## Integration boundary
 
-The minimal runtime change is a preparation adapter that accepts the catalog bundle, passes its `stim.Circuit` into the existing preparation pipeline, and persists its metadata. The adapter must not couple circuit selection to a decoder implementation, worker scheduler, or analysis framework. The catalog's own generator dependencies are declared in `pyproject.toml`.
+The simulator's preparation adapter accepts a verified catalog bundle and
+passes its payload and metadata to the existing preparation pipeline. The
+catalog's generator dependencies are declared in `pyproject.toml`.
 
-The historical public `qec-decoder-sim` snapshot inspected during the design audit was commit `cea5670142301cf832a17da05586929034068dd0`. Its circuit-building seam and detector-coordinate conventions informed this contract. The current runtime checkout must be inspected before implementing its adapter; this document does not assert the state of a later checkout.
-
-Source: [AKTKN/qec-decoder-sim](https://github.com/AKTKN/qec-decoder-sim).
+The design audit used `qec-decoder-sim` commit
+`cea5670142301cf832a17da05586929034068dd0` for the original circuit-building
+and coordinate contracts. See the [simulator source](https://github.com/AKTKN/qec-decoder-sim).
 
 ## Published DEM input
 

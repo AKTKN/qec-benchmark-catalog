@@ -5967,6 +5967,89 @@
       "extensions": {}
     },
     {
+      "id": "color/666/color-code-stim-tri-optimal",
+      "revision": "1",
+      "title": "color-code-stim triangular tri-optimal memory",
+      "description": "The pinned Lee builder uses the tri_optimal space-multiplexed schedule. Detector annotations use Chromobius basis and color coordinates.",
+      "family": "color",
+      "extraction": "tri_optimal",
+      "source_id": "color_code_stim",
+      "kind": "generator",
+      "provider": "color_code_stim_tri_optimal",
+      "provider_config": {},
+      "parameter_schema": {
+        "type": "object",
+        "properties": {
+          "rounds": {
+            "type": "integer",
+            "minimum": 1,
+            "default": 3,
+            "description": "Number of full syndrome extraction cycles."
+          },
+          "memory_basis": {
+            "type": "string",
+            "enum": [
+              "X",
+              "Z"
+            ],
+            "default": "Z"
+          },
+          "p": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01,
+            "default": 0.001,
+            "description": "Scalar in the catalog's uniform circuit-noise domain for Lee memory circuits."
+          },
+          "distance": {
+            "type": "integer",
+            "minimum": 3,
+            "not": {
+              "multipleOf": 2
+            },
+            "default": 3,
+            "description": "Odd triangular patch distance."
+          }
+        },
+        "required": [
+          "rounds",
+          "memory_basis",
+          "p",
+          "distance"
+        ],
+        "additionalProperties": false
+      },
+      "code": {
+        "family": "color",
+        "k": 1
+      },
+      "experiment": {
+        "kind": "memory",
+        "round_unit": "full syndrome extraction cycle",
+        "boundary_protocol": "Triangular source memory with noisy initialization, noisy final logical measurement, and noisy first extraction."
+      },
+      "noise": {
+        "id": "color_code_stim_uniform_circuit",
+        "level": "circuit",
+        "definition": "Source NoiseModel.uniform_circuit_noise(p) sets reset, measurement, CNOT and idle rates to p. The provider records the resulting per-operation probabilities. All perfect-boundary options are False."
+      },
+      "references": [
+        {
+          "id": "doi:10.22331/q-2025-01-27-1609",
+          "url": "https://doi.org/10.22331/q-2025-01-27-1609",
+          "title": "Color code decoder with improved scaling for correcting circuit-level noise",
+          "relation": "implementation_lineage",
+          "evidence": "The pinned source cites this paper for its space-multiplexed circuits and concatenated decoder. The catalog records the current source snapshot and explicit arguments."
+        }
+      ],
+      "validation_profile": "strict_raw_dem",
+      "paper_protocol_status": "source_snapshot_with_explicit_arguments",
+      "transformations": [
+        "color-code-stim-to-chromobius/v1 maps DETECTOR coordinates (x,y,t,pauli,color) to (x,y,t,color+3*(pauli==2)) before DEM extraction."
+      ],
+      "extensions": {}
+    },
+    {
       "id": "color/666/google-superdense-si1000",
       "revision": "1",
       "title": "Google superdense si1000 reference circuits",

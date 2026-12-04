@@ -9,12 +9,12 @@ The catalog keeps each implementation or released-data source identifiable. A fa
 | [Stim](https://github.com/quantumlib/Stim) | Rotated CSS surface memory | Built-in X/Z memory generator; the four public noise arguments are set to `p`. |
 | [Chromobius / clorco](https://github.com/quantumlib/chromobius) | Surface, 6.6.6 superdense, 6.6.6 middle-out | Uniform-CX and SI1000-CZ recipes preserve the source's noise implementation and gate compilation. |
 | [SlidingWindowDecoder](https://github.com/gongaa/SlidingWindowDecoder) | BB72, BB144, BB288 | Pinned Gong generator, named constructions, basis-only and all-check detector variants. |
-| [color-code-stim](https://github.com/seokhyung-lee/color-code-stim) | 6.6.6 superdense | `superdense_default` construction with the source's uniform circuit-noise model. |
+| [color-code-stim](https://github.com/seokhyung-lee/color-code-stim) | 6.6.6 superdense and tri-optimal | Separate `superdense_default` and `tri_optimal` recipes with the source's uniform circuit-noise model. |
 | [NVIDIA Ising-Decoding](https://github.com/NVIDIA/Ising-Decoding) | 6.6.6 superdense | Separate schedule variants with source-specific boundary construction and noise placement. |
 
 Vendored code is isolated under the package's private namespace. Its upstream revision, files, licenses, and modifications are documented in [`_vendor/UPSTREAM.json`](../src/qec_benchmark_catalog/_vendor/UPSTREAM.json) and the adjacent notices. The imported circuit constructors are independent of installing their upstream decoding or machine-learning applications.
 
-The generated recipe IDs are:
+Common generator recipes include the following.
 
 | Recipe ID | Memory bases | Minimum rounds |
 | --- | --- | ---: |
@@ -26,12 +26,13 @@ The generated recipe IDs are:
 | `color/666/clorco-middle-out-uniform` | X, Z | 1 |
 | `color/666/clorco-middle-out-si1000` | X, Z | 1 |
 | `color/666/color-code-stim-superdense` | X, Z | 1 |
+| `color/666/color-code-stim-tri-optimal` | X, Z | 1 |
 | `color/666/nvidia-superdense-nearest-neighbor` | X, Z | 2 |
 | `color/666/nvidia-superdense-long-range` | Z | 2 |
 | `bb/bravyi/gong-uniform` | X, Z | 1 |
 | `bb/bravyi/gong-uniform-all-detectors` | X, Z | 1 |
 
-The generator schemas define this release's accepted parameter domains. Distance-based recipes accept odd distance labels from 3 through 31, while BB recipes select one of the three named constructions. The round unit remains source-specific; the common parameter name does not normalize all protocols to identical boundaries. Inspect `describe(recipe_id).parameter_schema` for the complete bounds and defaults.
+The generator schemas define the accepted parameter domains. Distance-based recipes in the initial snapshot accept odd distance labels from 3 through 31. Gong's BB recipes select one of three named constructions. Inspect `describe(recipe_id).parameter_schema` for the bounds and defaults of the selected recipe. The round unit and boundary conventions are source-specific.
 
 Representative implementation references are [New circuits and an open source decoder for the color code](https://arxiv.org/abs/2312.08813) for clorco, [Toward Low-latency Iterative Decoding of QLDPC Codes Under Circuit-Level Noise](https://arxiv.org/abs/2403.18901) for Gong, and [Fast and accurate AI-based pre-decoders for color codes](https://arxiv.org/abs/2607.10058) for NVIDIA. The color-code-stim source is identified in Appendix A of [Decoding with alternating weighted graph sparsification for quantum low-density parity-check codes](https://arxiv.org/abs/2610.35735). The source records specify the evidence and observed implementation revisions used here.
 
@@ -54,6 +55,25 @@ The color-code-stim and NVIDIA sources are separate implementations. Their bound
 The NVIDIA source counts its preparation and final logical-measurement extraction cycles within `n_rounds`. Its recipe metadata preserves that unit and the source's final-boundary noise behavior.
 
 The NVIDIA long-range recipe supports Z memory. Its pinned source's X-memory construction fails detector/reset consistency checks during feedback inlining, so the catalog rejects that basis through its parameter schema. The nearest-neighbor recipe supports both X and Z memory.
+
+### Lee tri-optimal memory
+
+`color/666/color-code-stim-tri-optimal` uses the catalog provider `color_code_stim_tri_optimal` and the existing `color_code_stim` source pinned at `0eb35935c1e5ff30ba3db9def30a9d35bca2f16d`. The vendored Lee builders and MIT notice are recorded in the [upstream manifest](../src/qec_benchmark_catalog/_vendor/UPSTREAM.json). See the [pinned Lee facade](https://github.com/seokhyung-lee/color-code-stim/blob/0eb35935c1e5ff30ba3db9def30a9d35bca2f16d/src/color_code_stim/color_code.py) and the [space-multiplexed circuit paper](https://doi.org/10.22331/q-2025-01-27-1609).
+
+Choose an odd distance of at least 3, one or more full syndrome extraction cycles, X or Z memory, and a uniform circuit noise strength `p` from 0 to 0.01 inclusive. The defaults are distance 3, three rounds, Z memory and `p=0.001`. The builder uses `circuit_type="tri"`, `d2=distance`, `superdense_circuit=False` and all source detectors. Initialization, final measurement and the first extraction use the source noise settings. The metadata records the resolved `tri_optimal` CNOT sequence, constructor arguments, per-operation noise parameters and `logical_X` or `logical_Z` observable label.
+
+Fetch and verify a portable Z-memory example offline after installing the catalog with its generator dependencies.
+
+```sh
+qec-catalog --offline fetch color/666/color-code-stim-tri-optimal \
+  --params '{"distance":5,"rounds":5,"memory_basis":"Z","p":0.001}' \
+  --output prepared/lee-tri-optimal
+qec-catalog --offline validate prepared/lee-tri-optimal/lock.json --strict-dem
+```
+
+The `color-code-stim-to-chromobius/v1` transformation converts the source `DETECTOR(x,y,t,pauli,color)` annotations to `DETECTOR(x,y,t,basis_color)` before DEM generation. The source encodes X and Z as Pauli values 0 and 2 and red, green and blue as color values 0, 1 and 2. The new fourth coordinate encodes red, green and blue X as 0, 1 and 2 and red, green and blue Z as 3, 4 and 5. The transform preserves detector ID order, measurement-record targets, observable annotations, qubit coordinates and the physical instruction sequence. It retains `REPEAT` blocks and spatial or time coordinate shifts. It rejects nonzero shifts in coordinate dimensions four and higher and rejects missing, invalid or non-CSS basis/color annotations. See the [Chromobius coordinate specification](https://github.com/quantumlib/chromobius/blob/main/doc/chromobius_api_reference.md).
+
+The `structure` record includes `detector_coordinate_convention`, `source_detector_coordinate_convention` and `detector_bases` in detector ID order. `provenance.resolved_generation.detector_coordinate_transformation` records the transformation version. The recipe uses the `strict_raw_dem` validation profile with error decomposition, disjoint-error approximation and gauge detectors disabled. One-round memory contains boundary detectors in its memory basis.
 
 ## Fixed-artifact inventory
 

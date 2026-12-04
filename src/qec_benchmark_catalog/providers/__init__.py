@@ -17,11 +17,13 @@ _BUILTINS = {
     "gong": "qec_benchmark_catalog.providers.gong",
     "nvidia": "qec_benchmark_catalog.providers.nvidia",
     "color_code_stim": "qec_benchmark_catalog.providers.color_code_stim",
+    "color_code_stim_tri_optimal": "qec_benchmark_catalog.providers.color_code_stim_tri_optimal",
 }
 _REGISTERED: dict[str, tuple[Callable, str]] = {}
 _VENDOR_ROOT = Path(__file__).resolve().parents[1] / "_vendor"
 _VENDOR_NAMES = {"clorco": "chromobius", "gong": "gong", "nvidia": "nvidia",
-                 "color_code_stim": "color_code_stim"}
+                 "color_code_stim": "color_code_stim",
+                 "color_code_stim_tri_optimal": "color_code_stim"}
 
 
 def _verified_vendor_identity(name: str) -> dict | None:

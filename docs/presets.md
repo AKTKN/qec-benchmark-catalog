@@ -33,6 +33,7 @@ Source-specific names bind the scientific protocol. The user supplies only the d
 | `color/666/clorco-superdense-si1000` | clorco | variable, 1, variable | superdense | variable | variable | generator |
 | `color/666/clorco-superdense-uniform` | clorco | variable, 1, variable | superdense | variable | variable | generator |
 | `color/666/color-code-stim-superdense` | color_code_stim | variable, 1, variable | superdense | variable | variable | generator |
+| `color/666/color-code-stim-tri-optimal` | color_code_stim | variable, 1, variable | tri_optimal | variable | X, Z | generator |
 | `color/666/google-superdense-si1000` | google | variable, variable, variable | superdense | variable | variable | artifact |
 | `color/666/nvidia-superdense-long-range` | nvidia | variable, 1, variable | superdense_modified_boundary | variable | variable | generator |
 | `color/666/nvidia-superdense-nearest-neighbor` | nvidia | variable, 1, variable | superdense_modified_boundary | variable | variable | generator |
