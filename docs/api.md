@@ -1,6 +1,6 @@
 # Public Python API
 
-The public entry point is `import qec_benchmark_catalog as qbc`. This page documents the version 0.0.0 interface.
+The public entry point is `import qec_benchmark_catalog as qbc`.
 
 ## `Catalog.open`
 
@@ -12,7 +12,12 @@ catalog = qbc.Catalog.open(
 )
 ```
 
-`snapshot=None`, `snapshot="bundled"`, and `snapshot="tier-s-0.0.0"` select this release's bundled snapshot. A local JSON path opens an external snapshot; relative bundled-artifact paths are resolved beneath that file's directory. `cache_dir` chooses the writable preparation cache. Its default is `QEC_BENCHMARK_CATALOG_CACHE` when that environment variable is set, or `~/.cache/qec-benchmark-catalog` otherwise.
+`snapshot=None` and `snapshot="bundled"` select the current bundled snapshot.
+Use `snapshot="tier-s-0.0.0"` for the earlier bundled inventory. A local JSON
+path opens an external snapshot, with relative artifacts resolved against its
+directory. Specify `cache_dir` to override the writable preparation cache. Its
+default is `QEC_BENCHMARK_CATALOG_CACHE` when set, or
+`~/.cache/qec-benchmark-catalog`.
 
 `offline=True` prohibits network retrieval; local generation, bundled artifacts, cached artifacts, and exported locks remain usable when their required inputs are available.
 
@@ -57,7 +62,11 @@ request = catalog.resolve(recipe_id, **parameters)
 bundle = catalog.materialize(request)
 ```
 
-`resolve()` validates the parameter names, types, domains, and supported combinations and returns a `ResolvedRequest`, without generating or downloading a circuit. Resolving a generator may import its installed provider to identify its implementation. `materialize()` uses that resolved request to obtain a `CircuitBundle` and verifies that the snapshot, provider, and environment still match.
+`resolve()` validates the parameters and returns a `ResolvedRequest`. Resolving
+a generator may import its installed provider to identify its implementation.
+`materialize()` verifies the snapshot, provider, and environment, then obtains
+the `CircuitBundle` or `DemBundle`. A verified prepared cache hit avoids
+retrieving generator inputs.
 
 Defaulted values are resolved before the request identity is recorded. Count parameters require Python integers; booleans and integral floats are rejected. Numeric noise values must be finite. Unsupported parameters, missing required values, ambiguous selections, and unavailable fixed instances are errors.
 
@@ -67,7 +76,8 @@ Defaulted values are resolved before the request identity is recorded. Count par
 bundle = catalog.load(recipe_id, **parameters)
 ```
 
-Convenience operation equivalent to resolving then materializing. Generator and artifact recipes return the same public type. Repeated requests can reuse verified cached preparation results.
+Convenience operation equivalent to resolving then materializing. The delivered
+payload determines the public bundle type.
 
 ## `CircuitBundle`
 

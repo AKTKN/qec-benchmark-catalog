@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .catalog import Catalog
 from .errors import CatalogError
+from .models import DemBundle
 from .validation import validate_catalog
 
 
@@ -23,7 +24,7 @@ def main(argv: list[str] | None = None) -> int:
     listing.add_argument("--include-reference", action="store_true")
     for name in ("describe", "available"):
         commands.add_parser(name).add_argument("recipe")
-    fetch = commands.add_parser("fetch", help="Generate or fetch and export a circuit bundle")
+    fetch = commands.add_parser("fetch", help="Generate or fetch and export a circuit or DEM bundle")
     fetch.add_argument("recipe")
     group = fetch.add_mutually_exclusive_group()
     group.add_argument("--params", default=None, help="JSON object of exact parameters")
@@ -62,8 +63,13 @@ def main(argv: list[str] | None = None) -> int:
                 raise ValueError("--params must be a JSON object")
             bundle = catalog.load(args.recipe, **params)
             lock_path = bundle.export(args.output)
+            provenance = bundle.metadata.provenance
+            kind = "dem" if isinstance(bundle, DemBundle) else "circuit"
             result = {"lock": str(lock_path), "identity": bundle.metadata.identity,
-                      "circuit_sha256": bundle.metadata.provenance["circuit_sha256"]}
+                      "payload_kind": kind, "payload_sha256": provenance[f"{kind}_sha256"],
+                      "circuit_sha256": provenance["circuit_sha256"]}
+            if kind == "dem":
+                result["dem_sha256"] = provenance["dem_sha256"]
         elif args.command == "prefetch":
             result = catalog.prefetch(source=args.source, recipe_id=args.recipe, include_paper_data=not args.no_paper_data)
         elif args.command == "paper-data":

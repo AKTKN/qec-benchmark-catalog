@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Reuse verified prepared instances before acquiring generator inputs.
+- Report the payload kind and digest when exporting a circuit or DEM through the CLI.
+
 ## 0.0.1 — rebuilt distribution
 
 - Expand to 19 sources and 93 recipes, including source-qualified HGP, LP, GB and Mitten presets.

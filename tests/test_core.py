@@ -129,8 +129,9 @@ def test_cache_reuse_avoids_provider_execution(catalog, monkeypatch):
     bundle = catalog.load(BASELINE, **PARAMS)
     import qec_benchmark_catalog.providers.stim_builtin as module
     def fail(*args):
-        raise AssertionError("provider executed despite prepared cache")
+        raise AssertionError("provider execution or input acquisition despite prepared cache")
     monkeypatch.setattr(module, "build", fail)
+    monkeypatch.setattr(catalog, "_provider_inputs", fail)
     assert catalog.load(BASELINE, **PARAMS).circuit == bundle.circuit
 
 
@@ -179,7 +180,10 @@ def test_cli_discovery_fetch_validate(tmp_path):
     assert BASELINE in [r["id"] for r in json.loads(listed.stdout)]
     fetched = subprocess.run(base + ["fetch", BASELINE, "--params", json.dumps(PARAMS),
         "--output", str(tmp_path / "bundle")], capture_output=True, text=True, check=True)
-    lock = json.loads(fetched.stdout)["lock"]
+    exported = json.loads(fetched.stdout)
+    assert exported["payload_kind"] == "circuit"
+    assert exported["payload_sha256"] == exported["circuit_sha256"]
+    lock = exported["lock"]
     checked = subprocess.run(base + ["validate", lock, "--strict-dem"], capture_output=True, text=True, check=True)
     assert any(c["name"] == "strict_raw_dem" for c in json.loads(checked.stdout))
     failed = subprocess.run(base + ["fetch", BASELINE, "--params", '{"p":0.001}',

@@ -178,7 +178,6 @@ class Catalog:
         if expected != value:
             raise IntegrityError("Resolved request was changed or its provider environment differs")
         recipe, source, params = value["recipe"], value["source"], value["parameters"]
-        inputs = self._provider_inputs(recipe) if recipe["kind"] == "generator" else {}
         if recipe.get("provider") == "quits_preset":
             from .providers.quits_preset import _verify_quits
             _verify_quits(recipe["provider_config"]["upstream_commit"])
@@ -188,7 +187,7 @@ class Catalog:
             if cached.metadata.identity["request_id"] != value["request_id"]:
                 raise IntegrityError("Cached instance has the wrong request identity")
             return cached
-        recipe, source, params = value["recipe"], value["source"], value["parameters"]
+        inputs = self._provider_inputs(recipe) if recipe["kind"] == "generator" else {}
         source_bytes = None
         artifact = value["artifact"]
         is_dem = bool(artifact and artifact.get("format") == "dem")

@@ -1,6 +1,8 @@
 # Consumer contract and qec-decoder-sim integration
 
-`qec-benchmark-catalog` is an independent circuit supplier. Its common output is a Stim circuit with a resolved metadata record. A consumer should not need source-specific filenames, upstream function names, or archive layouts.
+`qec-benchmark-catalog` is an independent source supplier. It returns a
+`CircuitBundle` or a `DemBundle` with a resolved metadata record. Consumers
+select the bundle type through the public API and preserve the source metadata.
 
 ![Circuit retrieval and consumption](figures/catalog_workflow.svg)
 
@@ -8,7 +10,17 @@ The figure describes the package boundary. The final simulator step is a consume
 
 ## Preparation boundary
 
-Resolve and materialize the selected circuit once per physical experimental condition. Preserve the resolved metadata and circuit digest in the run manifest. Workers consume the prepared circuit; source retrieval and circuit generation must not be repeated for each shot or execution chunk.
+Resolve and materialize the selected input once per physical experimental
+condition with `Catalog.resolve()` and `Catalog.materialize()`. The verified
+prepared-instance cache can supply a previous result without acquiring generator
+inputs again. Export the selected bundle and carry its digest, metadata, and
+lock into the benchmark manifest. `Catalog.open(offline=True).load_lock(path)`
+verifies the exported files locally, without consulting the preparation
+environment or regenerating the payload.
+
+`qec-catalog fetch` reports `payload_kind` (`circuit` or `dem`) and
+`payload_sha256`. Circuit consumers can also read the existing `circuit_sha256`
+field.
 
 The calling application chooses its catalog snapshot explicitly for a reproducible run. A resumed run uses the resolved circuit and source identities saved in the original manifest.
 
@@ -26,7 +38,12 @@ The calling application chooses its catalog snapshot explicitly for a reproducib
 
 The circuit's physical identity and a decoder's detector selection are separate records. If the simulator constructs an X-only or Z-only view, it should preserve the physical gates, noise, resets, measurements, and logical observable definitions while recording the detector mapping it changes.
 
-Use the provider's detector semantics when available. An arbitrary source's coordinate tuple is not a universal basis encoding. If the metadata does not establish a requested classification, require an explicit consumer mapping or select the full-detector view.
+Use the provider's detector semantics when available. The ordered
+`structure.detector_bases` may contain X, Y, Z, and null. A null table indicates
+that the source supplies no classifications. The pinned Clorco provider
+identifies its fourth coordinate as the Chromobius color and basis coordinate.
+If the source lacks authority for a requested classification, require an
+explicit consumer mapping or select the full-detector view.
 
 Logical-only error mechanisms must remain present after a detector projection. The catalog's provenance should be retained alongside the view mapping and DEM conversion options.
 
@@ -46,4 +63,8 @@ Source: [AKTKN/qec-decoder-sim](https://github.com/AKTKN/qec-decoder-sim).
 
 ## Published DEM input
 
-Dispatch on `isinstance(bundle, DemBundle)` before accessing `.circuit`. Circuit bundles can use the simulator's normal sampling/view/DEM pipeline. A DEM-only bundle supports only a DEM-aware decoder evaluation or DEM sampling pipeline; do not reconstruct a physical circuit or assume unknown detector-basis mappings. Save the portable lock and metadata with the benchmark outputs.
+Read `DemBundle.dem` as the delivered statistical model. A DEM bundle has null
+physical qubit and measurement counts. Sample its complete model and preserve
+separator-correlated events, logical-only mechanisms, and observable order in
+decoder-side transformations. Circuit-to-DEM decomposition requires a circuit
+payload.
